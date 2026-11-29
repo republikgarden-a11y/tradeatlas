@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-11-28T17:53:03.038876+00:00",
-  "lastSuccess": "2026-11-28T17:53:03.038876+00:00",
+  "attemptedAt": "2026-11-29T09:04:16.117504+00:00",
+  "lastSuccess": "2026-11-29T09:04:16.117504+00:00",
   "status": "partial",
   "sources": [
     {
@@ -10,14 +10,14 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-28T17:53:03.038876+00:00"
+      "checkedAt": "2026-11-29T09:04:16.117504+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-11-28T17:53:03.038876+00:00",
+      "checkedAt": "2026-11-29T09:04:16.117504+00:00",
       "error": "HTTP 415"
     },
     {
@@ -25,52 +25,87 @@
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-11-28T17:53:03.038876+00:00"
+      "checkedAt": "2026-11-29T09:04:16.117504+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-28T17:53:03.038876+00:00"
+      "checkedAt": "2026-11-29T09:04:16.117504+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-11-28T17:53:03.038876+00:00"
+      "checkedAt": "2026-11-29T09:04:16.117504+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-11-28T17:53:03.038876+00:00"
+      "checkedAt": "2026-11-29T09:04:16.117504+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-28T17:53:03.038876+00:00"
+      "checkedAt": "2026-11-29T09:04:16.117504+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-28T17:53:03.038876+00:00"
+      "checkedAt": "2026-11-29T09:04:16.117504+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-28T17:53:03.038876+00:00"
+      "checkedAt": "2026-11-29T09:04:16.117504+00:00"
     }
   ],
   "items": [
+    {
+      "id": "24eaa7662f59be912718",
+      "title": "Trichome-Studie: Zuckerblätter haben rund 50 Prozent weniger THC und CBD als Blüten",
+      "url": "https://www.hanf-magazin.com/wissenschaft/studien/trichome-studie-zuckerblaetter-haben-rund-50-prozent-weniger-thc-und-cbd-als-blueten/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-11-29T07:00:00+00:00",
+      "collectedAt": "2026-11-29T09:04:16.117504+00:00",
+      "excerpt": "Eine neue Studie im Journal of Cannabis Research zeigt: Langstielige Drüsenhaare sitzen auf Blüten und Zuckerblättern, nicht auf Fächerblättern. Der THC- und CBD-Gehalt folgt diesem Muster. Der Beitrag Trichome-Studie…",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ccb05d67514e963cfd76.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-makroaufnahme-von-cannabistrichomen-mit-featured-84026.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "7dcd8df1257ea54295eb00adf9e4e63361f133005914928dd93efe6b7eb703d2",
+        "sourceTitle": "Trichome-Studie: Zuckerblätter haben rund 50 Prozent weniger THC und CBD als Blüten",
+        "sourceExcerpt": "Eine neue Studie im Journal of Cannabis Research zeigt: Langstielige Drüsenhaare sitzen auf Blüten und Zuckerblättern, nicht auf Fächerblättern. Der THC- und CBD-Gehalt folgt diesem Muster. Der Beitrag Trichome-Studie…",
+        "title": "Étude sur les trichomes : les feuilles à sucres contiennent environ 50 % moins de THC et de CBD que les fleurs",
+        "excerpt": "Une nouvelle étude publiée dans le Journal of Cannabis Research révèle que les trichomes longs se trouvent sur les fleurs et les feuilles à sucres, pas sur les feuilles à pétiole. La teneur en THC et en CBD suit ce modèle […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-11-29T09:04:18.650038+00:00"
+      }
+    },
     {
       "id": "98f42b5d071a543c4b11",
       "title": "Cannabis-Genlabor in Schlieren: Was Puregene erforscht und wo das Moratorium die Grenze zieht",
@@ -8893,9 +8928,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 218,
-    "eligible": 218,
+    "available": 219,
+    "eligible": 219,
     "status": "ok",
-    "updatedAt": "2026-11-28T17:53:05.364220+00:00"
+    "updatedAt": "2026-11-29T09:04:18.650038+00:00"
   }
 }
