@@ -1,76 +1,231 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-11-30T09:41:28.511017+00:00",
-  "lastSuccess": "2026-11-30T09:41:28.511017+00:00",
-  "status": "partial",
+  "attemptedAt": "2026-11-30T13:31:30.817491+00:00",
+  "lastSuccess": "2026-11-30T13:31:30.817491+00:00",
+  "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-11-30T09:41:28.511017+00:00"
+      "count": 1,
+      "checkedAt": "2026-11-30T13:31:30.817491+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-11-30T09:41:28.511017+00:00"
+      "checkedAt": "2026-11-30T13:31:30.817491+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-11-30T09:41:28.511017+00:00",
-      "error": "TimeoutError"
+      "ok": true,
+      "count": 4,
+      "checkedAt": "2026-11-30T13:31:30.817491+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-30T09:41:28.511017+00:00"
+      "checkedAt": "2026-11-30T13:31:30.817491+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-11-30T09:41:28.511017+00:00"
+      "checkedAt": "2026-11-30T13:31:30.817491+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-11-30T09:41:28.511017+00:00"
+      "count": 1,
+      "checkedAt": "2026-11-30T13:31:30.817491+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-30T09:41:28.511017+00:00"
+      "checkedAt": "2026-11-30T13:31:30.817491+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-11-30T09:41:28.511017+00:00"
+      "count": 1,
+      "checkedAt": "2026-11-30T13:31:30.817491+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-30T09:41:28.511017+00:00"
+      "checkedAt": "2026-11-30T13:31:30.817491+00:00"
     }
   ],
   "items": [
+    {
+      "id": "4e91ccb2c2f1bf6f86bc",
+      "title": "Wisconsin Democrats Weigh Options For Marijuana And Hemp Legislation In Caucus Meeting",
+      "url": "https://www.marijuanamoment.net/wisconsin-democrats-weigh-options-for-marijuana-and-hemp-legislation-in-caucus-meeting/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-11-30T13:22:17+00:00",
+      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
+      "excerpt": "Wisconsin’s new top senator says lawmakers are actively considering multiple paths forward for marijuana and hemp legislation, and recently discussed the issue behind closed doors at a recent caucus meeting. Sen. Dianne…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9677e072b4ea68ccfff5.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-sky-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0428c1693d52225f34533ac734ae5832be2d3d98dd1db0b382f539afc9ee7aef",
+        "sourceTitle": "Wisconsin Democrats Weigh Options For Marijuana And Hemp Legislation In Caucus Meeting",
+        "sourceExcerpt": "Wisconsin’s new top senator says lawmakers are actively considering multiple paths forward for marijuana and hemp legislation, and recently discussed the issue behind closed doors at a recent caucus meeting. Sen. Dianne…",
+        "title": "Les démocrates du Wisconsin évaluent les options pour la législation sur la marijuana et le chanvre lors d'une réunion du caucus",
+        "excerpt": "Le nouveau premier sénateur du Wisconsin a déclaré que les législateurs envisageaient activement de multiples voies pour la législation sur la marijuana et le chanvre, et ont récemment discuté de la question à huis clos lors d'une récente réunion du caucus […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-11-30T13:31:34.050335+00:00"
+      }
+    },
+    {
+      "id": "fe2b58e1634d52e819ad",
+      "title": "Notes from a Scaling Healthcare Business: Regulation is the Engine, Not the Obstacle",
+      "url": "https://businessofcannabis.com/notes-from-a-scaling-healthcare-business-regulation-is-the-engine-not-the-obstacle/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-11-30T12:04:32+00:00",
+      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
+      "excerpt": "In the third and final part of this Notes from a Scaling Health Care Business series, Graham Woodward, Chief Medical Officer at Releaf, takes Business of Cannabis through the suppliers, regulators and professional…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-af7401df2e223617988c.webp",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/11/BofC-Main-Images-43.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a146dfc33178845758e02647b9f7cacd87e8835cc357defb0943b4f3a3073f27",
+        "sourceTitle": "Notes from a Scaling Healthcare Business: Regulation is the Engine, Not the Obstacle",
+        "sourceExcerpt": "In the third and final part of this Notes from a Scaling Health Care Business series, Graham Woodward, Chief Medical Officer at Releaf, takes Business of Cannabis through the suppliers, regulators and professional…",
+        "title": "Notes d'une entreprise de soins de santé à grande échelle: la réglementation est le moteur, pas l'obstacle",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-11-30T13:31:34.050335+00:00"
+      }
+    },
+    {
+      "id": "8c6c1840e9524adea735",
+      "title": "Italie : le budget 2027 prévoit la légalisation du cannabis assortie d’une taxe de 37%",
+      "url": "https://www.newsweed.fr/italie-budget-2027-legalisation-cannabis/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-11-30T11:14:07+00:00",
+      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
+      "excerpt": "L’Italie pourrait relancer le débat sur la légalisation du cannabis par le biais d’un vecteur législatif inattendu : son budget 2027. Plusieurs amendements déposés à la Chambre des députés italienne proposent de mettre…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5805db34be2cffadf37a.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/italie-projet-legalisation-cannabis.jpg"
+    },
+    {
+      "id": "5bc8881e56d0e285866e",
+      "title": "GOP senators float hemp product compromise (Newsletter: November 30, 2026)",
+      "url": "https://www.marijuanamoment.net/gop-senators-float-hemp-product-compromise-newsletter-november-30-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-11-30T11:12:53+00:00",
+      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
+      "excerpt": "NH marijuana & psychedelics bills for 2027; Cannabis trademark dispute op-ed; MN continued hemp sales; WI legalization & criminal justice reform Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+      "topics": [
+        "Lois & société",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-10457cc4ceb08206fc3b.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/elsa-olofsson-2HGA_mHtPtg-unsplash-1-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e5979607866cd209de59a868593db360580e54ca676291d17bfcbf909027a3b5",
+        "sourceTitle": "GOP senators float hemp product compromise (Newsletter: November 30, 2026)",
+        "sourceExcerpt": "NH marijuana & psychedelics bills for 2027; Cannabis trademark dispute op-ed; MN continued hemp sales; WI legalization & criminal justice reform Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+        "title": "Les sénateurs du GOP font flotter un compromis sur les produits du chanvre (Newsletter: 30 novembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-11-30T13:31:34.050335+00:00"
+      }
+    },
+    {
+      "id": "536d80bbc993e35f80eb",
+      "title": "‘Don’t Use Our Pain to Make Profit’: Cannabis Health Symposium London – Part Two",
+      "url": "https://cannabishealthnews.co.uk/2026/11/30/dont-use-our-pain-to-make-profit-cannabis-health-symposium-london-part-two/",
+      "source": "Cannabis Health",
+      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-11-30T11:00:10+00:00",
+      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
+      "excerpt": "From the debate over cannabis and psychosis and the role of real-world evidence to gaps in women’s health research and calls for better patient care, we round up the key discussions from the afternoon sessions at the…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-271684d546e0925cd9e9.webp",
+      "credit": "Cannabis Health · image de l’article",
+      "imageSource": "https://cannabishealthnews.co.uk/wp-content/uploads/2026/11/london-hero-scaled-1.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "99e5b545603b6f6a5c2a302b67fdbd99296601c54a87602cac67c53b38700d6e",
+        "sourceTitle": "‘Don’t Use Our Pain to Make Profit’: Cannabis Health Symposium London – Part Two",
+        "sourceExcerpt": "From the debate over cannabis and psychosis and the role of real-world evidence to gaps in women’s health research and calls for better patient care, we round up the key discussions from the afternoon sessions at the…",
+        "title": "« N’utilisez pas notre douleur pour faire du profit »: Cannabis Health Symposium London – Deuxième partie",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-11-30T13:31:34.050335+00:00"
+      }
+    },
     {
       "id": "89c56475d7ef88fc1a1a",
       "title": "Cannabis cultivé à domicile : la puissance varie du simple au douze",
@@ -126,6 +281,39 @@
       }
     },
     {
+      "id": "af70c325da5f8608c884",
+      "title": "Legalizing Marijuana In Wisconsin Is Essential—But It’s Far From The Only Criminal Justice Reform The State Needs (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-11-29T15:16:17+00:00",
+      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
+      "excerpt": "“Treating cannabis legalization as the primary—or only—priority for transforming the system would represent a profound failure of political courage.” By Mark Rice, WISDOM via Wisconsin Watch For years, many politicians…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-ab701a68557a21a3303d.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/01/Stock-13.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e8d508f862e0885390c494019320261926f1e9cfe94cf3597f665631937b50de",
+        "sourceTitle": "Legalizing Marijuana In Wisconsin Is Essential—But It’s Far From The Only Criminal Justice Reform The State Needs (Op-Ed)",
+        "sourceExcerpt": "“Treating cannabis legalization as the primary—or only—priority for transforming the system would represent a profound failure of political courage.” By Mark Rice, WISDOM via Wisconsin Watch For years, many politicians…",
+        "title": "La légalisation de la marijuana dans le Wisconsin est essentielle – mais c’est loin d’être la seule réforme de la justice pénale dont l’État a besoin",
+        "excerpt": "Traiter la légalisation du cannabis comme la première – ou la seule – priorité pour transformer le système représenterait un échec profond du courage politique […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-11-30T13:31:34.050335+00:00"
+      }
+    },
+    {
       "id": "2dc5399fca4b0434b90b",
       "title": "Cannabis médical : la France vise janvier pour le décret",
       "url": "https://lecannabiste.com/cannabis-medical-la-france-vise-janvier-pour-le-decret/",
@@ -152,9 +340,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 1,
-    "eligible": 1,
+    "available": 6,
+    "eligible": 6,
     "status": "ok",
-    "updatedAt": "2026-11-30T09:41:54.266990+00:00"
+    "updatedAt": "2026-11-30T13:31:34.050335+00:00"
   }
 }
