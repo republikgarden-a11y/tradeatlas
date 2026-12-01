@@ -1,13 +1,37 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-11-30T09:48:40Z",
-  "last_success": "2026-11-30T09:48:40Z",
+  "checked_at": "2026-12-01T10:56:29Z",
+  "last_success": "2026-12-01T10:56:29Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 0,
+  "new_items": 3,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1owT3NkLXpBSGZtSVRlLW8yZ05Oak8td09FVkpKY1VwUHlET0hlcUxEVWxCdkhRQ2xxUkxSc1FnclA3NThUUEg3RVphYTZrMUtxN0NUYlZhRWx3TS05a3VoNlRSYlAwYURDRDlVUnJNelhheVBPU3N5T2FwZlNNM2Y5Nmw1ME14YzM5ckZBa2k2RUZ0c1VUbGZ2cGdKcmZxNVE5QjBiWnFpdw?oc=5",
+      "title": "Republic Technologies Announces 2026 Meeting Approvals - TipRanks",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TipRanks",
+      "published_at": "2026-12-01T02:07:27Z",
+      "first_seen": "2026-12-01T10:56:29Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByX215ME1KRzkxYUh4UnBXb0NGb0oxVFBIMEpBMFFJN1M5aUp5UkYwQzQwUWlVZWVHZlBibEtVUDZaQW5wZGVvTHg4eEdlOUpVdWJTNWZoMDZvYnZDNk1IRldfNF9uaGoxNG5z?oc=5",
+      "title": "A$AP Rocky Is Bringing Back the Diamond Cigarette Case - Natural Diamond Council",
+      "topic": "Vape & accessoires",
+      "domain": "Natural Diamond Council",
+      "published_at": "2026-11-30T20:15:48Z",
+      "first_seen": "2026-12-01T10:56:29Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWd1clNBQW1YZmJoeEQzZEgtMk1hM3pQaHoyQl9uOEFtdEczTkJhOWZNZzgtYTZsVlZnaEp6SThPSmprZ1hkU2FEek03QmNtT2JHY3B0QzhWMzRjMFhLWUFBTnlMb3Z1NTk4a1BxNUtYWV9BbmpPRFlKSHRYem9iZlpkWjI?oc=5",
+      "title": "The Best Cannabis Stocking Stuffers for Christmas 2026: 7 Gifts Your Favorite Stoner Will Actually Love - stupidDOPE",
+      "topic": "Vape & accessoires",
+      "domain": "stupidDOPE",
+      "published_at": "2026-11-30T17:15:20Z",
+      "first_seen": "2026-12-01T10:56:29Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9XWDFvUWppMUl3WU9CZkNjSjdZWHVPeElFdDF4Z29wVnI3ZGdyNXk4WUgtQ3FhaTFzZzFj?oc=5",
       "title": "Opening date revealed for Mexican bar and restaurant in former Wright's Café unit - Howl.Link",
