@@ -1,75 +1,269 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-01T10:47:52.554203+00:00",
-  "lastSuccess": "2026-12-01T10:47:52.554203+00:00",
-  "status": "ok",
+  "attemptedAt": "2026-12-01T14:16:28.123810+00:00",
+  "lastSuccess": "2026-12-01T14:16:28.123810+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-01T14:16:28.123810+00:00",
+      "error": "HTTP 415"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
+      "count": 9,
+      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
+      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
+      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
+      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
+      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
     }
   ],
   "items": [
+    {
+      "id": "5b43aaa5d8597fd7ddf1",
+      "title": "Dutch Health Minister Faces MPs Over Bedrocan’s Collapse, Refuses Restart Route",
+      "url": "https://businessofcannabis.com/dutch-health-minister-faces-mps-over-bedrocans-collapse-refuses-restart-route/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-01T14:01:09+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "Bedrocan’s imminent revival and its ability to restart production of Bedrolite before stocks run out have been dealt a significant blow, as the Dutch Minister of Health refused to entertain the amendment of a crucial…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1a33317e9b8c539cfd68.webp",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-13.56.35-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "43b91680ac7cb32aeee2ecb728b1891063a9e90ff4b9cffdaf76704ec8091f17",
+        "sourceTitle": "Dutch Health Minister Faces MPs Over Bedrocan’s Collapse, Refuses Restart Route",
+        "sourceExcerpt": "Bedrocan’s imminent revival and its ability to restart production of Bedrolite before stocks run out have been dealt a significant blow, as the Dutch Minister of Health refused to entertain the amendment of a crucial…",
+        "title": "Le ministre néerlandais de la Santé fait face à l'effondrement de Bedrocan et refuse de reprendre la route",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "e062e1933f26f173a759",
+      "title": "Federal Health Officials Defend Trump’s Hemp CBD Medicare Coverage Plan In New Court Brief",
+      "url": "https://www.marijuanamoment.net/federal-health-officials-defend-trumps-hemp-cbd-medicare-coverage-plan-in-new-court-brief/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T13:51:12+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "Federal health officials are arguing in a recently filed court brief that a coalition of anti-marijuana groups and a cannabis-focused biopharmaceutical corporation do not have legal standing to bring a lawsuit…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7bb0ba05fd16c3f6e4c7.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/02/cbd-infos-tCZVzr9TvxQ-unsplash-1-e1739542301633.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4fbbdacd313802f80144e845b12e0ba92de646349a280c00dd32d8e27553b9c8",
+        "sourceTitle": "Federal Health Officials Defend Trump’s Hemp CBD Medicare Coverage Plan In New Court Brief",
+        "sourceExcerpt": "Federal health officials are arguing in a recently filed court brief that a coalition of anti-marijuana groups and a cannabis-focused biopharmaceutical corporation do not have legal standing to bring a lawsuit…",
+        "title": "Les responsables fédéraux de la santé défendent le plan de couverture de l'assurance-maladie du chanvre de Trump dans un nouveau mémoire",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "e0169b7cc9e476d99d08",
+      "title": "Medical Marijuana Company Petitions Feds To Let Hospitals Administer It Without Being Punished",
+      "url": "https://www.marijuanamoment.net/medical-marijuana-company-petitions-feds-to-let-hospitals-administer-it-without-being-punished/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T13:09:58+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "A marijuana company is formally petitioning federal agencies to create a safe harbor for hospitals, hospices and skilled nursing facilities to be able to manage and administer medical cannabis for registered patients…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-cf8fcffb34f18e7448fa.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-hand-leaf-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ba5f32cba3da3a3c079fc7fb6ea09bafddd3a06d071ff97f9225307e1460441d",
+        "sourceTitle": "Medical Marijuana Company Petitions Feds To Let Hospitals Administer It Without Being Punished",
+        "sourceExcerpt": "A marijuana company is formally petitioning federal agencies to create a safe harbor for hospitals, hospices and skilled nursing facilities to be able to manage and administer medical cannabis for registered patients…",
+        "title": "Une société de marijuana médicale pétitionne le gouvernement fédéral pour que les hôpitaux l'administrent sans être punis",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "083c751373499556f65c",
+      "title": "UK-EU food safety deal gives approved CBD products until late 2029 in Great Britain",
+      "url": "https://hemptoday.net/british-cbd-makers-get-a-window-to-secure-approvals-before-eu-food-rules-take-hold/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T12:58:11+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "CBD foods and supplements that win final approval before March 1, 2028, can be sold in Great Britain through Oct. 31, 2029, under a UK deal with the European Union. […]",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7308b4c47ba4494f924f.png",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/FSA-CBD-By-the-numbers.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ec58ba0f4330517e4bf2b9128821110823f177ae2f9c4da565f712167b85f4cb",
+        "sourceTitle": "UK-EU food safety deal gives approved CBD products until late 2029 in Great Britain",
+        "sourceExcerpt": "CBD foods and supplements that win final approval before March 1, 2028, can be sold in Great Britain through Oct. 31, 2029, under a UK deal with the European Union. […]",
+        "title": "L'accord sur la sécurité alimentaire entre le Royaume-Uni et l'UE donne des produits approuvés au CBD jusqu'à la fin de 2029 en Grande-Bretagne",
+        "excerpt": "Les aliments et les suppléments de CBD qui obtiennent l’approbation finale avant le 1er mars 2028 peuvent être vendus en Grande-Bretagne jusqu’au 31 octobre 2029, dans le cadre d’un accord britannique avec l’Union européenne […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "f1cd62939d4b1e94bdcb",
+      "title": "Senator pushes to ban hemp while celebrating tobacco (Newsletter: December 1, 2026)",
+      "url": "https://www.marijuanamoment.net/senator-pushes-to-ban-hemp-while-celebrating-tobacco-newsletter-december-1-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T11:12:17+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "WI Dems talk marijuana & hemp options; IN senator previews medical cannabis bill; Kaiser & CA medical marijuana patient discrimination Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-401883cde458c80f800a.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/esteban-lopez-346906-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "1a7583467e712667cc605ada09685f285add6ae756446e7b0ebb99d38472ac55",
+        "sourceTitle": "Senator pushes to ban hemp while celebrating tobacco (Newsletter: December 1, 2026)",
+        "sourceExcerpt": "WI Dems talk marijuana & hemp options; IN senator previews medical cannabis bill; Kaiser & CA medical marijuana patient discrimination Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+        "title": "Un sénateur pousse à interdire le chanvre tout en célébrant le tabac (Newsletter: 1er décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "da6f53a4a3e7e81a6e36",
+      "title": "L’Agence Mondiale Anti-dopage retire le CBN et le CBG de sa liste des substances interdites",
+      "url": "https://www.newsweed.fr/lagence-mondiale-anti-dopage-retire-le-cbn-et-le-cbg-de-sa-liste-des-substances-interdites/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-01T11:05:07+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "À compter du 1er janvier 2027, l’ Agence mondiale antidopage (AMA) restreindra la portée de ses restrictions concernant les cannabinoïdes, en retirant retirera plusieurs composés naturels du cannabis de sa liste des…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f47c002a85feb935aed9.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/liste-substances-dopantes-2027.jpg"
+    },
     {
       "id": "28e6485d5be8971f78fa",
       "title": "Joint oder Vaporizer: was in der Glut verloren geht und was im Dampf ankommt",
@@ -119,8 +313,8 @@
         "Chanvre"
       ],
       "kind": "Article",
-      "image": "",
-      "credit": "",
+      "image": "assets/live-a04d4ae8501011e66891.jpg",
+      "credit": "Ganjapreneur · image de l’article",
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "en",
@@ -134,7 +328,8 @@
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-01T10:48:06.461594+00:00"
-      }
+      },
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/whitehouse.jpg"
     },
     {
       "id": "819eaf1a21124aedcf57",
@@ -152,8 +347,8 @@
         "Santé & recherche"
       ],
       "kind": "Article",
-      "image": "",
-      "credit": "",
+      "image": "assets/live-a08481c07de63c43bed7.jpg",
+      "credit": "Ganjapreneur · image de l’article",
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "en",
@@ -167,7 +362,8 @@
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-01T10:48:06.461594+00:00"
-      }
+      },
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/tennessee-limited-bill.jpg"
     },
     {
       "id": "70f904d92271100946da",
@@ -184,8 +380,8 @@
         "Lois & société"
       ],
       "kind": "Article",
-      "image": "",
-      "credit": "",
+      "image": "assets/live-ed3afba1c8257bb42ea8.jpg",
+      "credit": "Ganjapreneur · image de l’article",
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "en",
@@ -199,7 +395,8 @@
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-01T10:48:06.461594+00:00"
-      }
+      },
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/policebaggy.jpg"
     },
     {
       "id": "bca919ca5ca7ac6b2821",
@@ -654,7 +851,7 @@
     },
     {
       "id": "c99ef2e63c3ea283ead1",
-      "title": "Buds and Beats 2027 in Zürich: Zwei Tage Cannabis-Festival in der Halle 622",
+      "title": "Buds and Beats 2027 in Zürich ist abgesagt: Das war geplant",
       "url": "https://www.hanf-magazin.com/termine/buds-and-beats-2027-zuerich-halle-622/",
       "source": "Hanf Magazin",
       "sourceFeed": "https://www.hanf-magazin.com/feed/",
@@ -664,7 +861,6 @@
       "collectedAt": "2026-11-30T09:41:28.511017+00:00",
       "excerpt": "Am 28. und 29. Mai 2027 findet das Buds and Beats Festival in der Halle 622 in Zuerich statt, erstmals ueber zwei Tage. Zonen, Zutritt ab 18, Rabattcode und was Gaeste aus Deutschland und Oesterreich zur Einfuhr wissen…",
       "topics": [
-        "Chanvre",
         "Culture"
       ],
       "kind": "Article",
@@ -674,16 +870,16 @@
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "de",
-        "sourceHash": "0a22a39fd58ee70fd34a07e9b47aab671412d2f2e2c8bcda338e4dbd1cfe8f28",
-        "sourceTitle": "Buds and Beats 2027 in Zürich: Zwei Tage Cannabis-Festival in der Halle 622",
+        "sourceHash": "8393eee42078969a1b50739b552c9c4f3696d0164aa3a06b26ca78f1d2925c71",
+        "sourceTitle": "Buds and Beats 2027 in Zürich ist abgesagt: Das war geplant",
         "sourceExcerpt": "Am 28. und 29. Mai 2027 findet das Buds and Beats Festival in der Halle 622 in Zuerich statt, erstmals ueber zwei Tage. Zonen, Zutritt ab 18, Rabattcode und was Gaeste aus Deutschland und Oesterreich zur Einfuhr wissen…",
-        "title": "Buds and Beats 2027 à Zurich : deux jours de festival du cannabis dans la salle 622",
-        "excerpt": "Le festival Buds and Beats a lieu les 28 et 29 mai 2027 dans la salle 622 à Zurich, pour la première fois sur deux jours […]",
+        "title": "Buds and Beats 2027 à Zurich est annulé : c'était prévu",
+        "excerpt": "Le festival Buds and Beats aura lieu les 28 et 29 mai 2027 à la salle 622 à Zurich, pour la première fois sur deux jours […]",
         "excerptPolicy": "complete-sentences-v1",
         "engine": "Qwen3 · traduction contextuelle locale",
         "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
         "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-30T09:41:54.266990+00:00"
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
       }
     },
     {
@@ -9595,9 +9791,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 236,
-    "eligible": 236,
+    "available": 241,
+    "eligible": 241,
     "status": "ok",
-    "updatedAt": "2026-12-01T10:48:06.461594+00:00"
+    "updatedAt": "2026-12-01T14:16:32.479059+00:00"
   }
 }
