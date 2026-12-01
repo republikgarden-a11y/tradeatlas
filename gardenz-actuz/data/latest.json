@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-11-30T18:12:33.882999+00:00",
-  "lastSuccess": "2026-11-30T18:12:33.882999+00:00",
+  "attemptedAt": "2026-12-01T10:47:52.554203+00:00",
+  "lastSuccess": "2026-12-01T10:47:52.554203+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,263 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-11-30T18:12:33.882999+00:00"
+      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-11-30T18:12:33.882999+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-11-30T18:12:33.882999+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-11-30T18:12:33.882999+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-11-30T18:12:33.882999+00:00"
+      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-11-30T18:12:33.882999+00:00"
+      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-11-30T18:12:33.882999+00:00"
+      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-11-30T18:12:33.882999+00:00"
+      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-11-30T18:12:33.882999+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-01T10:47:52.554203+00:00"
     }
   ],
   "items": [
+    {
+      "id": "28e6485d5be8971f78fa",
+      "title": "Joint oder Vaporizer: was in der Glut verloren geht und was im Dampf ankommt",
+      "url": "https://www.hanf-magazin.com/medizin/cannabismedizin-allgemein/joint-oder-vaporizer-verbrennung-dampf-vergleich/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-01T07:00:00+00:00",
+      "collectedAt": "2026-12-01T10:47:52.554203+00:00",
+      "excerpt": "Anzeige. Dieser Beitrag ist Teil einer bezahlten Medienkooperation mit der DEMECAN GmbH, einem deutschen Hersteller von medizinischem Cannabis. Anlass ist ein Video aus dem YouTube-Kanal des Unternehmens, das wir hier…",
+      "topics": [
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1b20839256a116f051cd.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/demecan-bluete-makro.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "c5e0185f5426026655936ef9a33cd3af7310e5b24f9a6a5759ee83d434662600",
+        "sourceTitle": "Joint oder Vaporizer: was in der Glut verloren geht und was im Dampf ankommt",
+        "sourceExcerpt": "Anzeige. Dieser Beitrag ist Teil einer bezahlten Medienkooperation mit der DEMECAN GmbH, einem deutschen Hersteller von medizinischem Cannabis. Anlass ist ein Video aus dem YouTube-Kanal des Unternehmens, das wir hier…",
+        "title": "Joint ou vaporisateur : ce qui s'efface dans la fumée et ce qui arrive dans la vape",
+        "excerpt": "Publicité. Cet article fait partie d'une coopération média payée avec la DEMECAN GmbH, un producteur allemand de cannabis médical […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-01T10:48:06.461594+00:00"
+      }
+    },
+    {
+      "id": "0399f5cf40d7e56bcb1d",
+      "title": "Republican Senators Urge Trump to Oppose Any Attempt to Delay Federal Hemp Ban",
+      "url": "https://ganjapreneur.com/republican-senators-urge-trump-to-oppose-any-attempt-to-delay-federal-hemp-ban/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T06:16:23+00:00",
+      "collectedAt": "2026-12-01T10:47:52.554203+00:00",
+      "excerpt": "Republican senators are urging President Donald Trump (R) to oppose any legislative attempts to delay the federal ban on intoxicating hemp products to take effect December 11. In a letter to Trump, the 14 signatories…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "",
+      "credit": "",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e3940e54a1b5511b6ad1681ecf5da175dfefdd2ceffcdbf5d381fd26a65c55dc",
+        "sourceTitle": "Republican Senators Urge Trump to Oppose Any Attempt to Delay Federal Hemp Ban",
+        "sourceExcerpt": "Republican senators are urging President Donald Trump (R) to oppose any legislative attempts to delay the federal ban on intoxicating hemp products to take effect December 11. In a letter to Trump, the 14 signatories…",
+        "title": "Les sénateurs républicains exhortent Trump à s'opposer à toute tentative de retarder l'interdiction fédérale du chanvre",
+        "excerpt": "Les sénateurs républicains exhortent le président Donald Trump à s'opposer à toute tentative législative de retarder l'interdiction fédérale des produits de chanvre enivrants pour entrer en vigueur le 11 décembre […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T10:48:06.461594+00:00"
+      }
+    },
+    {
+      "id": "819eaf1a21124aedcf57",
+      "title": "Tennessee Lawmakers Considering Medical Cannabis Proposal",
+      "url": "https://ganjapreneur.com/tennessee-lawmakers-considering-medical-cannabis-proposal/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T06:16:05+00:00",
+      "collectedAt": "2026-12-01T10:47:52.554203+00:00",
+      "excerpt": "Tennessee lawmakers are considering a proposal to legalize medical cannabis in the state, WZTV reports. The proposal is more limited in scope than lawmakers’ previous attempts, including a smaller list of qualifying…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "",
+      "credit": "",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "6ee8edac8ef85f46990a58078c6e2209da63b35b97e5a885537ee306111b16d6",
+        "sourceTitle": "Tennessee Lawmakers Considering Medical Cannabis Proposal",
+        "sourceExcerpt": "Tennessee lawmakers are considering a proposal to legalize medical cannabis in the state, WZTV reports. The proposal is more limited in scope than lawmakers’ previous attempts, including a smaller list of qualifying…",
+        "title": "Les législateurs du Tennessee envisagent une proposition de cannabis médical",
+        "excerpt": "Les législateurs du Tennessee envisagent une proposition de légalisation du cannabis médical dans l’État, rapporte WZTV […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T10:48:06.461594+00:00"
+      }
+    },
+    {
+      "id": "70f904d92271100946da",
+      "title": "New York Reports 960 Cannabis Arrests for All of 2025",
+      "url": "https://ganjapreneur.com/new-york-reports-960-cannabis-arrests-for-all-of-2025/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T06:15:42+00:00",
+      "collectedAt": "2026-12-01T10:47:52.554203+00:00",
+      "excerpt": "New York State reported just 960 cannabis arrests in all of 2025, according to data compiled by NORML and the New York Civil Liberties Union (NYCLU) outlined by Stupid Dope. In 2011, New York City alone reported 50,684…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "",
+      "credit": "",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "edafdb07521013a1944188aef9014981e13916cf23d9ca17e7db9a0216119388",
+        "sourceTitle": "New York Reports 960 Cannabis Arrests for All of 2025",
+        "sourceExcerpt": "New York State reported just 960 cannabis arrests in all of 2025, according to data compiled by NORML and the New York Civil Liberties Union (NYCLU) outlined by Stupid Dope. In 2011, New York City alone reported 50,684…",
+        "title": "New York annonce 960 arrestations de cannabis pour toute l’année 2025",
+        "excerpt": "L’État de New York n’a signalé que 960 arrestations de cannabis en 2025, selon les données compilées par NORML et l’Union des libertés civiles de New York (NYCLU) décrites par Stupid Dope […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T10:48:06.461594+00:00"
+      }
+    },
+    {
+      "id": "bca919ca5ca7ac6b2821",
+      "title": "Giving Tuesday: Twice the Impact for Cannabis Freedom in 2027",
+      "url": "https://norml.org/blog/2026/12/01/giving-tuesday-twice-the-impact-for-cannabis-freedom-in-2027/",
+      "source": "NORML",
+      "sourceFeed": "https://norml.org/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "collectedAt": "2026-12-01T10:47:52.554203+00:00",
+      "excerpt": "Your support can turn 2027 into a landmark year for cannabis freedom.",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c870ce925bca642eff73.png",
+      "credit": "NORML · image de l’article",
+      "imageSource": "https://norml.org/wp-content/uploads/2026/11/2026-giving-tuesday-heart.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "14c7b0e5de8459abb9309e5f3958fa544d0434b1a6102334d69148dad01b9d84",
+        "sourceTitle": "Giving Tuesday: Twice the Impact for Cannabis Freedom in 2027",
+        "sourceExcerpt": "Your support can turn 2027 into a landmark year for cannabis freedom.",
+        "title": "Giving Tuesday: Deux fois plus d’impact sur la liberté du cannabis en 2027",
+        "excerpt": "Votre soutien peut faire de 2027 une année historique pour la liberté du cannabis.",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T10:48:06.461594+00:00"
+      }
+    },
+    {
+      "id": "21e127d993aa0801cb0f",
+      "title": "Is Kaiser Healthcare Starting To Follow California’s Medical Marijuana Law Against Patient Discrimination? (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/is-kaiser-healthcare-starting-to-follow-californias-medical-marijuana-law-against-patient-discrimination-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-11-30T18:28:52+00:00",
+      "collectedAt": "2026-12-01T10:47:52.554203+00:00",
+      "excerpt": "“We are still hearing complaints from patients. Much work remains to be done to educate the medical community on the safety and benefits of medical cannabis.” By Ellen Komp and Dale Gieringer, California NORML In a…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-e80de9426acfc556c975.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-17.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "8d4bedbc7e0eba32adb6761bcfe628c9f2448442fe558289205a5f6a28c4bb6f",
+        "sourceTitle": "Is Kaiser Healthcare Starting To Follow California’s Medical Marijuana Law Against Patient Discrimination? (Op-Ed)",
+        "sourceExcerpt": "“We are still hearing complaints from patients. Much work remains to be done to educate the medical community on the safety and benefits of medical cannabis.” By Ellen Komp and Dale Gieringer, California NORML In a…",
+        "title": "Kaiser Healthcare commence-t-il à suivre la loi californienne sur la marijuana médicale contre la discrimination des patients?",
+        "excerpt": "« Nous entendons toujours les plaintes des patients. Beaucoup de travail reste à faire pour éduquer la communauté médicale sur la sécurité et les avantages du cannabis médical. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T10:48:06.461594+00:00"
+      }
+    },
     {
       "id": "57af107349c1e4449a2b",
       "title": "GOP Senator Celebrates Big Tobacco While Trying To Ban Hemp THC Products",
@@ -9398,9 +9595,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 230,
-    "eligible": 230,
+    "available": 236,
+    "eligible": 236,
     "status": "ok",
-    "updatedAt": "2026-11-30T18:12:39.990534+00:00"
+    "updatedAt": "2026-12-01T10:48:06.461594+00:00"
   }
 }
