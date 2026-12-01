@@ -1,76 +1,142 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-01T14:16:28.123810+00:00",
-  "lastSuccess": "2026-12-01T14:16:28.123810+00:00",
-  "status": "partial",
+  "attemptedAt": "2026-12-01T19:00:04.963316+00:00",
+  "lastSuccess": "2026-12-01T19:00:04.963316+00:00",
+  "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-01T19:00:04.963316+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-01T14:16:28.123810+00:00",
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 3,
+      "checkedAt": "2026-12-01T19:00:04.963316+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 9,
-      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
+      "count": 10,
+      "checkedAt": "2026-12-01T19:00:04.963316+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
+      "checkedAt": "2026-12-01T19:00:04.963316+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
+      "checkedAt": "2026-12-01T19:00:04.963316+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
+      "checkedAt": "2026-12-01T19:00:04.963316+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
+      "checkedAt": "2026-12-01T19:00:04.963316+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
+      "checkedAt": "2026-12-01T19:00:04.963316+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-01T14:16:28.123810+00:00"
+      "checkedAt": "2026-12-01T19:00:04.963316+00:00"
     }
   ],
   "items": [
+    {
+      "id": "875d3efb562e85df3202",
+      "title": "DEA’s Medical Cannabis Rules Are Working As Intended, Which Is Why The Plant Doesn’t Fit In Schedule III (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/deas-medical-cannabis-rules-are-working-as-intended-which-is-why-the-plant-doesnt-fit-in-schedule-iii-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T17:33:10+00:00",
+      "collectedAt": "2026-12-01T19:00:04.963316+00:00",
+      "excerpt": "Every rule tearing through state medical cannabis markets this month makes sense for a pharmaceutical drug—but cannabis isn’t one. By Max Jackson, Cannabis Wise Guys The Drug Enforcement Administration (DEA) set the…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-9a1dd19253bad15b5663.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-leaves-leaf.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2a5a5865c9c9192b00af5fc2e6790fc88b9aaab3ad49375acaf0cb75b1281a62",
+        "sourceTitle": "DEA’s Medical Cannabis Rules Are Working As Intended, Which Is Why The Plant Doesn’t Fit In Schedule III (Op-Ed)",
+        "sourceExcerpt": "Every rule tearing through state medical cannabis markets this month makes sense for a pharmaceutical drug—but cannabis isn’t one. By Max Jackson, Cannabis Wise Guys The Drug Enforcement Administration (DEA) set the…",
+        "title": "Les règles de la DEA sur le cannabis médical fonctionnent comme prévu, ce qui explique pourquoi la plante ne correspond pas à l’annexe III (Tribune)",
+        "excerpt": "Chaque règle déchirant les marchés du cannabis médical de l’État ce mois-ci a du sens pour un médicament pharmaceutique – mais le cannabis n’en est pas un […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T19:00:13.352260+00:00"
+      }
+    },
+    {
+      "id": "aa6bbb52551af447e7f8",
+      "title": "Where Chuck Schumer Stands On Marijuana As Democrats Reelect Him To Be Majority Leader",
+      "url": "https://www.marijuanamoment.net/where-chuck-schumer-stands-on-marijuana-as-democrats-reelect-him-to-be-majority-leader/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T16:03:08+00:00",
+      "collectedAt": "2026-12-01T19:00:04.963316+00:00",
+      "excerpt": "Sen. Chuck Schumer (D-NY) will again serve as Senate majority leader in the new Congress that begins early next month after fending off a challenge to his role as the top Democrat in the body from Sen. Chris Van Hollen…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b24d1314bb496a74ca59.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/04/marijuana-moment-logo.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2d4656246d3971ee983cedfff20d5c7f2b85438ff2558fc5962e37ce9cb2d698",
+        "sourceTitle": "Where Chuck Schumer Stands On Marijuana As Democrats Reelect Him To Be Majority Leader",
+        "sourceExcerpt": "Sen. Chuck Schumer (D-NY) will again serve as Senate majority leader in the new Congress that begins early next month after fending off a challenge to his role as the top Democrat in the body from Sen. Chris Van Hollen…",
+        "title": "Chuck Schumer se prononce sur la marijuana alors que les démocrates le réélisent chef de la majorité",
+        "excerpt": "Le sénateur Chuck Schumer (D-NY) sera à nouveau le leader de la majorité sénatoriale au nouveau Congrès qui commence au début du mois prochain après avoir repoussé un défi à son rôle de premier démocrate dans le corps de Sen […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T19:00:13.352260+00:00"
+      }
+    },
     {
       "id": "5b43aaa5d8597fd7ddf1",
       "title": "Dutch Health Minister Faces MPs Over Bedrocan’s Collapse, Refuses Restart Route",
@@ -208,6 +274,26 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-01T14:16:32.479059+00:00"
       }
+    },
+    {
+      "id": "73d7285f99c6dd03e254",
+      "title": "Italie : le cannabis récréatif dans le budget 2027, avec une taxe de 37%",
+      "url": "https://lecannabiste.com/italie-le-cannabis-recreatif-dans-le-budget-2027-avec-une-taxe-de-37/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-01T12:34:00+00:00",
+      "collectedAt": "2026-12-01T19:00:04.963316+00:00",
+      "excerpt": "Des amendements à la loi de finances italienne 2027 proposent de légaliser le cannabis récréatif avec une taxe de 37%, par un marché sous licence ou un monopole d'État.",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f89cd2938a56ff00d527.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/euros-cannabis-fiscalite.webp"
     },
     {
       "id": "f1cd62939d4b1e94bdcb",
@@ -9791,9 +9877,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 241,
-    "eligible": 241,
+    "available": 243,
+    "eligible": 243,
     "status": "ok",
-    "updatedAt": "2026-12-01T14:16:32.479059+00:00"
+    "updatedAt": "2026-12-01T19:00:13.352260+00:00"
   }
 }
