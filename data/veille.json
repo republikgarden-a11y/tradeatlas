@@ -1,13 +1,53 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-01T10:56:29Z",
-  "last_success": "2026-12-01T10:56:29Z",
+  "checked_at": "2026-12-02T10:50:38Z",
+  "last_success": "2026-12-02T10:50:38Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 3,
+  "new_items": 8,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVIzYk9xZUVoUjdBdWx4eUZGcExfMEhHY0VZV0xVQThFcV8tS0JLSVlDRGZtN2dzNWFUazdLMlZkOU5KeHIzQUphWjBYRzl2bjN6aDE4Z0o5R2JfeVREZnQ1bUZIMGVEaDd1QmZ5WHpqZDduMUdPMkg0aWhFaG5ZQ2dXUGlpd2hJRzc4WG5peHZ2dWRmcnR2UUs0bm9vTFloUExDeUtsNXJNd2p6M1BXdA?oc=5",
+      "title": "What Investors Overlooked Before Smoore International Slid - Yahoo Finance",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Yahoo Finance",
+      "published_at": "2026-12-02T05:15:00Z",
+      "first_seen": "2026-12-02T10:50:38Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JSHFZaUZYUlNiRWVWWW51eVg4UHEyajRjMVcwQlQyOFQyWmp3VFBFU3k1OW5YQV8ybUE3aFEwVWJjbS1EbGJtSDV5UnF4d3RrSlJidjNQeF80Z2RGTGdUbUtXdw?oc=5",
+      "title": "Smoore International Holdings Limited (SMHRY) Seasonal returns chart - Yahoo Finance UK",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Yahoo Finance UK",
+      "published_at": "2026-12-02T02:32:21Z",
+      "first_seen": "2026-12-02T10:50:38Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY1VhWGNQTVItRzdkZWloNVVHLUxfMzZ2d2daRHM1LV9qeFVGd29mY043cDZYLTdfOWxyd1ZoLTR2NElDdkZabEVVQ3RzNVdGVXpvMEZpRkR5SFhBYmljenp6eEVNdTF0cFpyNkZ5N3kyc25Cdk5rQ255T3hlMGw0RmF1QWY4a0VHdURibHhya3E5ZFRTLWFENXVGVVZ6ek5TTk9TWDlxXzVoMnFBRUtzSUhTc0dUWnBVWF9relBmUDhUM0N6WEVfUl8yVVFHclFHREtv?oc=5",
+      "title": "Greater Cincinnati smoke shop owners sentenced for drug trafficking - Cincinnati Enquirer",
+      "topic": "Vape & accessoires",
+      "domain": "Cincinnati Enquirer",
+      "published_at": "2026-12-02T00:57:00Z",
+      "first_seen": "2026-12-02T10:50:38Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSFljSi1Rc2NjUTU5RkpZaFRUU3F1ZVN1ZWJiQTBIYnpNeFdxY0Z0SGp5aUZ5SlpOZ2FEWUdqQzhKY2VmdWN6XzEwamdnQThoaENudTItRnVBR2wya0c1SnpmUQ?oc=5",
+      "title": "Tel Aviv Museum of Art marks 120 years of Bezalel with rare exhibition - The Jerusalem Post",
+      "topic": "Vape & accessoires",
+      "domain": "The Jerusalem Post",
+      "published_at": "2026-12-01T21:54:42Z",
+      "first_seen": "2026-12-02T10:50:38Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTR5cmFoRk53NXFmTjcyb3FkcTE5OFYyOFNrRUdJTlU1T0hTTGFPelZRRW4xak05NHVsQTBoWGdpVkZyWjhMTG0wTVlfMGREeG1lMjhEcE5YV2RNTGgyZExfRG44akl5c2M4YVRvazJTN0lmX1hGV1FrUTBObk1ZZnVYZVNONFQxQmR5QlJHekFOSDhrWm90Tw?oc=5",
+      "title": "Davidoff’s Winston Churchill Limited-Edition Humidors - Cigar Aficionado",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Cigar Aficionado",
+      "published_at": "2026-12-01T21:08:39Z",
+      "first_seen": "2026-12-02T10:50:38Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1owT3NkLXpBSGZtSVRlLW8yZ05Oak8td09FVkpKY1VwUHlET0hlcUxEVWxCdkhRQ2xxUkxSc1FnclA3NThUUEg3RVphYTZrMUtxN0NUYlZhRWx3TS05a3VoNlRSYlAwYURDRDlVUnJNelhheVBPU3N5T2FwZlNNM2Y5Nmw1ME14YzM5ckZBa2k2RUZ0c1VUbGZ2cGdKcmZxNVE5QjBiWnFpdw?oc=5",
       "title": "Republic Technologies Announces 2026 Meeting Approvals - TipRanks",
@@ -17,11 +57,19 @@
       "first_seen": "2026-12-01T10:56:29Z"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcFNXRlRNVm5JWGlhSG5HM2tCeXJrNVR4aWpvUVFDM1hTN3phdFpGNzFlYmJ0Q1plcTZFcDdlbDEzMm1zM3NvZU9mbzRmNWRMZnBIanprU0RleTBOLV9GcFRrUE5HMkI2dWR2UFJILXVCM0hhc2xoRVZhbWhuU01jd1NtN08tQXJnX28yWlNjcDBITWlGck9Bc0paQlhwMVdEZWtuZDJzWFR2MTB5bjhmTWh2a2lxdkxwMU9NQi1oTGc3Qmc3cktuN0c1YUd1V0xiaEE?oc=5",
+      "title": "Cyber Monday could hit spending record as shoppers scout for more discounts - NewsBreak: Local News & Alerts",
+      "topic": "Vape & accessoires",
+      "domain": "NewsBreak: Local News & Alerts",
+      "published_at": "2026-11-30T23:15:12Z",
+      "first_seen": "2026-12-02T10:50:38Z"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByX215ME1KRzkxYUh4UnBXb0NGb0oxVFBIMEpBMFFJN1M5aUp5UkYwQzQwUWlVZWVHZlBibEtVUDZaQW5wZGVvTHg4eEdlOUpVdWJTNWZoMDZvYnZDNk1IRldfNF9uaGoxNG5z?oc=5",
       "title": "A$AP Rocky Is Bringing Back the Diamond Cigarette Case - Natural Diamond Council",
       "topic": "Vape & accessoires",
       "domain": "Natural Diamond Council",
-      "published_at": "2026-11-30T20:15:48Z",
+      "published_at": "2026-11-30T20:18:07Z",
       "first_seen": "2026-12-01T10:56:29Z"
     },
     {
@@ -31,6 +79,14 @@
       "domain": "stupidDOPE",
       "published_at": "2026-11-30T17:15:20Z",
       "first_seen": "2026-12-01T10:56:29Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWjVIYUJCNE5XLWJTMWFXUWdscWhrYzhHdWVNeFNzYy1PdXA4Vlkyd1ByNVRGSkJCbmNXSk0zXzIwcUhtVDF5Z2FRNzJNMDltTE83UGF1VFhOekxpVDZrYXNjU2xLZWFhSWstZjlBaXBzLVRlZzk1eTdpZUtJOU84cUNTUGJzNkJBMGZOTldRZ3UwT0ZieVRIVkhHbmZUdkd1TGRwb1BEOTRkdmZpNGdQVUdObFRRNk9fVjQ4dnJSYw?oc=5",
+      "title": "Discreetsmoker: PURE GLASS “PINK” SMELL PROOF DUFFLE BAG - Leafly",
+      "topic": "Vape & accessoires",
+      "domain": "Leafly",
+      "published_at": "2026-11-28T19:11:52Z",
+      "first_seen": "2026-12-02T10:50:38Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9XWDFvUWppMUl3WU9CZkNjSjdZWHVPeElFdDF4Z29wVnI3ZGdyNXk4WUgtQ3FhaTFzZzFj?oc=5",
@@ -55,6 +111,14 @@
       "domain": "NewsBreak: Local News & Alerts",
       "published_at": "2026-11-28T13:07:59Z",
       "first_seen": "2026-11-29T09:13:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYm9ELUJqeG1yOFhZcjE3NlFhSjVSVEpXSEpqbDlXUFc2ck53amp1LVNEdXJzSnNUTWZiNkVVMFdycXJyRXllcW5VTmxRcm5wNnBBWXZFamQxdjVGSWpFdUhDcmdrSXdTS2twdG5DQnQyVXJWODI0UW1wNElaS1hhTnZkYWp2ZE56UFk5bXYxbXhtNUxnWDNZRjAtZkUtdk1UYjVEd2N3?oc=5",
+      "title": "Playboi Carti YVL x Playboy from ComplexCon: Now Available on Complex - Complex",
+      "topic": "Vape & accessoires",
+      "domain": "Complex",
+      "published_at": "2026-11-27T18:26:52Z",
+      "first_seen": "2026-12-02T10:50:38Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY09lcHk0WjZTQnhkcVRZMi1LY3F0YWJBV3J6aGV1NDJScVF2Mkh5RnhyYm5tX3RfbWR5Qk8wSUNZUzFwZlF2aFozMUc5WmVCeUVRd1RzRk0xenRMdnY1MmZCZTNFYWFDUjdMU2pjRTJVM1BEN0FPdkVzQlJhejdodkFSbXJPT295bkZtTHpLLTIwdU9odTl1Ujl0Mm1LZHBuRVYwN3JBbw?oc=5",
