@@ -1,75 +1,282 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-02T14:21:37.230634+00:00",
-  "lastSuccess": "2026-12-02T14:21:37.230634+00:00",
+  "attemptedAt": "2026-12-02T19:08:16.557712+00:00",
+  "lastSuccess": "2026-12-02T19:08:16.557712+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
+      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
+      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
+      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
+      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
+      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
+      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
+      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
     }
   ],
   "items": [
+    {
+      "id": "8abe7848757248152af5",
+      "title": "The Synthetic Cannabis Compound HHC Is Federally Legal Hemp, Court Rules, Overturning DEA Stance",
+      "url": "https://www.marijuanamoment.net/the-synthetic-cannabis-compound-hhc-is-federally-legal-hemp-federal-court-rules-overturning-dea-stance/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-02T17:35:41+00:00",
+      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
+      "excerpt": "A federal court has overturned a Drug Enforcement Administration (DEA) rule based on the agency’s stance that a cannabinoid produced synthetically from components of the cannabis plant is federally illegal and doesn’t…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3deab65b940210eed367.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517248_1920-e1541068407515.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "53abca9f58f638d4cdf3a4376ccba61f45d8a7a9bbbc478386fcfef2fdf2cad5",
+        "sourceTitle": "The Synthetic Cannabis Compound HHC Is Federally Legal Hemp, Court Rules, Overturning DEA Stance",
+        "sourceExcerpt": "A federal court has overturned a Drug Enforcement Administration (DEA) rule based on the agency’s stance that a cannabinoid produced synthetically from components of the cannabis plant is federally illegal and doesn’t…",
+        "title": "Le HHC, composé de cannabis synthétique, est un chanvre légal au niveau fédéral, les règles de la Cour, renversant la position de la DEA",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
+      }
+    },
+    {
+      "id": "3f7b34640141a071aa75",
+      "title": "Don’t Forget The People Behind America’s $38 Billion Hemp Debate As A Federal Ban Looms (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/dont-forget-the-people-behind-americas-38-billion-hemp-debate-as-a-federal-ban-looms-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-02T17:05:19+00:00",
+      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
+      "excerpt": "“The question isn’t what happens to an industry. It’s what happens to the people who depend on it.” By Bill Morachnick, Charlotte’s Web A sweeping federal restriction on hemp is poised to dramatically change what…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-c148b11cb6db0cdfdc17.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/hemp-plant-3661210_1920.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d6a8be5c9f2cfb30c78ad96d529dd05ca6f1ad0586cbe9c537d45168c40ec224",
+        "sourceTitle": "Don’t Forget The People Behind America’s $38 Billion Hemp Debate As A Federal Ban Looms (Op-Ed)",
+        "sourceExcerpt": "“The question isn’t what happens to an industry. It’s what happens to the people who depend on it.” By Bill Morachnick, Charlotte’s Web A sweeping federal restriction on hemp is poised to dramatically change what…",
+        "title": "N'oubliez pas les gens derrière le débat sur le chanvre de 38 milliards de dollars en tant que projet d'interdiction fédérale (Tribune)",
+        "excerpt": "« La question n’est pas ce qui arrive à une industrie, mais ce qui arrive aux gens qui en dépendent. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
+      }
+    },
+    {
+      "id": "8511ac50d864b12ff534",
+      "title": "St. Louis, Missouri, Uses Cannabis Tax Revenue to Fund Cold-Weather Shelters",
+      "url": "https://ganjapreneur.com/st-louis-missouri-uses-cannabis-tax-revenue-to-fund-cold-weather-shelters/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-02T16:22:10+00:00",
+      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
+      "excerpt": "St. Louis Mayor Cara Spencer on Tuesday signed a bill to put the city’s local adult-use cannabis tax revenue toward services and programs that support people living on the streets during severe weather conditions. The…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "",
+      "credit": "",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "b68340f9b3f56b92d057f2a3dec77e34f9b51b06b0723388d92319d6e0c87ba9",
+        "sourceTitle": "St. Louis, Missouri, Uses Cannabis Tax Revenue to Fund Cold-Weather Shelters",
+        "sourceExcerpt": "St. Louis Mayor Cara Spencer on Tuesday signed a bill to put the city’s local adult-use cannabis tax revenue toward services and programs that support people living on the streets during severe weather conditions. The…",
+        "title": "St. Louis, Missouri, utilise les recettes fiscales du cannabis pour financer des abris par temps froid",
+        "excerpt": "La mairesse de St. Louis, Cara Spencer, a signé mardi un projet de loi visant à affecter les recettes fiscales locales de la ville pour la consommation de cannabis par les adultes à des services et des programmes qui soutiennent les personnes vivant dans la rue dans des conditions météorologiques extrêmes […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
+      }
+    },
+    {
+      "id": "1e9e22bb0df52466abf0",
+      "title": "Ayr Wellness Reaches Agreement to Acquire Edibles Maker Wana Brands",
+      "url": "https://ganjapreneur.com/ayr-wellness-reaches-agreement-to-acquire-edibles-maker-wana-brands/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-02T16:21:54+00:00",
+      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
+      "excerpt": "The multi-state cannabis operator (MSO) Ayr Wellness has announced an agreement to acquire Wana Brands, one of North America’s largest and most recognized cannabis edibles manufacturers. The purchase price for Wana has…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-dba32f3f3820822c5e43.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/washington-hiring.jpeg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0bac217cf250f4c8a6b0973d49c3c5094c1d58eaab46d197ede1f8637bf93102",
+        "sourceTitle": "Ayr Wellness Reaches Agreement to Acquire Edibles Maker Wana Brands",
+        "sourceExcerpt": "The multi-state cannabis operator (MSO) Ayr Wellness has announced an agreement to acquire Wana Brands, one of North America’s largest and most recognized cannabis edibles manufacturers. The purchase price for Wana has…",
+        "title": "Ayr Wellness conclut un accord pour acquérir le fabricant de produits comestibles Wana Brands",
+        "excerpt": "L’exploitant de cannabis multi-états (MSO) Ayr Wellness a annoncé une entente pour acquérir Wana Brands, l’un des fabricants de produits comestibles de cannabis les plus importants et les plus reconnus en Amérique du Nord […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
+      }
+    },
+    {
+      "id": "272dbae3d80fe3f2825a",
+      "title": "Germany’s Cannabis Imports Keep Breaking Records. Are They About to Break the Market?",
+      "url": "https://businessofcannabis.com/germanys-cannabis-imports-keep-breaking-records-are-they-about-to-break-the-market/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-02T16:18:31+00:00",
+      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
+      "excerpt": "Germany’s official medical cannabis import figures have finally been published by the Federal Institute for Drugs and Medical Devices (BfArM), three months behind schedule. While these newly published statistics show…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-de71b109cffcab557aa3.webp",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/12/daniel-lerman-GBkssTODNT0-unsplash-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "c691ed1c2e136f76e47a631f533ee2315050f69f045221aa2b6f727f5e15591c",
+        "sourceTitle": "Germany’s Cannabis Imports Keep Breaking Records. Are They About to Break the Market?",
+        "sourceExcerpt": "Germany’s official medical cannabis import figures have finally been published by the Federal Institute for Drugs and Medical Devices (BfArM), three months behind schedule. While these newly published statistics show…",
+        "title": "Les importations de cannabis en Allemagne battent des records. Sont-elles sur le point de casser le marché?",
+        "excerpt": "Les chiffres officiels des importations de cannabis médical en Allemagne ont finalement été publiés par l’Institut fédéral des médicaments et des dispositifs médicaux (BfArM), avec trois mois de retard […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
+      }
+    },
+    {
+      "id": "41112d5677e8353ff407",
+      "title": "Cannabis et vieillissement cérébral : une étude portant sur près de 24 000 adultes révèle des résultats inattendus",
+      "url": "https://www.newsweed.fr/cannabis-et-vieillissement-cerebral-une-etude-portant-sur-pres-de-24-000-adultes-revele-des-resultats-inattendus/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-02T15:30:20+00:00",
+      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
+      "excerpt": "La relation entre la consommation de cannabis et le vieillissement cérébral serait-elle plus complexe qu’on ne le pensait auparavant ? Une étude de neuroimagerie à grande échelle a montré que les adultes d’âge mûr et…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-763931df5c0fd359aea8.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/cannabis-vieillissement-cerebral.jpg"
+    },
+    {
+      "id": "2d91976a018e5c32eaaf",
+      "title": "Douleur aiguë : une dose de cannabis réduit de moitié le besoin de morphine",
+      "url": "https://lecannabiste.com/douleur-aigue-une-dose-de-cannabis-reduit-de-moitie-le-besoin-de-morphine/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-02T14:44:00+00:00",
+      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
+      "excerpt": "Un essai clinique israélien sur 69 patients montre qu'une dose unique de THC, CBD et terpènes réduit de 47,6 % la morphine nécessaire en douleur aiguë, à douleur égale.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b19deeb68a0608e76df6.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/cannabis-morphine-hopital.webp"
+    },
     {
       "id": "819d0d628a8f8984ed2d",
       "title": "Bipartisan Pennsylvania Lawmakers Announce New Marijuana Bills For 2027",
@@ -168,6 +375,25 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-02T14:21:42.229244+00:00"
       }
+    },
+    {
+      "id": "81b1777f0e3f7433c20c",
+      "title": "Ayr Wellness va acquérir la marque d’edibles Wana Brands",
+      "url": "https://www.newsweed.fr/ayr-wellness-acqusition-wana-brands/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-02T13:40:02+00:00",
+      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
+      "excerpt": "Cinq ans après avoir fait l’objet d’un investissement de près de 300 millions de dollars de la part du géant canadien du cannabis Canopy Growth, Wana Brands s’apprête à changer de mains une nouvelle fois. L’opérateur…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-22f53fcb302d74b24c86.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/acquistion-ayr-welness-wana-brands.jpg"
     },
     {
       "id": "3053af5f48e1b11979a6",
@@ -705,9 +931,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 16,
-    "eligible": 16,
+    "available": 21,
+    "eligible": 21,
     "status": "ok",
-    "updatedAt": "2026-12-02T14:21:42.229244+00:00"
+    "updatedAt": "2026-12-02T19:08:21.957791+00:00"
   }
 }
