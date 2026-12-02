@@ -1,0 +1,475 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-02T10:45:34.201265+00:00",
+  "lastSuccess": "2026-12-02T10:45:34.201265+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 4,
+      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 3,
+      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 10,
+      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 5,
+      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 3,
+      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "33bc88049b2395d71e89",
+      "title": "Dopage : le CBN et le CBG ne seront plus interdits chez les sportifs en 2027",
+      "url": "https://lecannabiste.com/dopage-le-cbn-et-le-cbg-ne-seront-plus-interdits-chez-les-sportifs-en-2027/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-02T07:39:00+00:00",
+      "collectedAt": "2026-12-02T10:45:34.201265+00:00",
+      "excerpt": "L'Agence mondiale antidopage sort le CBN et le CBG de sa liste des substances interdites au 1er janvier 2027, tandis que le THC reste banni en compétition.",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-347a611a3a520d9b5378.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/antidopage-liste.webp"
+    },
+    {
+      "id": "2c38daedbbcd3077caaa",
+      "title": "Der Cannabis-Bus nach Ulm: Warum Münchner für legales Cannabis einen ganzen Tag einplanen",
+      "url": "https://www.hanf-magazin.com/politik/deutschland/der-cannabis-bus-nach-ulm-warum-muenchner-fuer-legales-cannabis-einen-ganzen-tag-einplanen/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-02T07:01:48+00:00",
+      "collectedAt": "2026-12-02T10:45:34.201265+00:00",
+      "excerpt": "Treffpunkt ist der Drogeriemarkt am Pasinger Bahnhof, kurz vor elf. Der Bus steht auf der anderen Straßenseite, meistens einer mit der Aufschrift eines oberbayerischen Reiseunternehmens. Dann geht es gut zwei Stunden…",
+      "topics": [
+        "Lois & société",
+        "Chanvre",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9e811f27e7071169c046.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/cantura-cannabis-bus-muenchen-ulm-mitfahrende.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "b0e9406cdbcddc55145742cac3b48adc9a0ae74c7dc99bae76afc0791b43ef6a",
+        "sourceTitle": "Der Cannabis-Bus nach Ulm: Warum Münchner für legales Cannabis einen ganzen Tag einplanen",
+        "sourceExcerpt": "Treffpunkt ist der Drogeriemarkt am Pasinger Bahnhof, kurz vor elf. Der Bus steht auf der anderen Straßenseite, meistens einer mit der Aufschrift eines oberbayerischen Reiseunternehmens. Dann geht es gut zwei Stunden…",
+        "title": "Le bus du cannabis jusqu'à Ulm : pourquoi les Münichens prévoient un jour entier pour le cannabis légal",
+        "excerpt": "Le point de rencontre est le marché des drogueries près de la gare de Pasing, à 11 heures. Le bus se trouve de l'autre côté de la rue, souvent avec une affiche d'une entreprise de tourisme bavaroise […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-02T10:45:39.197069+00:00"
+      }
+    },
+    {
+      "id": "f8b9fd9db08cd8aab467",
+      "title": "Hemp Farmers Plead With Congress To Delay THC Product Ban Scheduled For Next Week And Enact Regulations Instead",
+      "url": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T20:54:34+00:00",
+      "collectedAt": "2026-12-02T10:45:34.201265+00:00",
+      "excerpt": "Hemp farmers from 13 states across the U.S. are urging Congress to prevent the federal recriminalization of THC products derived from the plant that is scheduled to take effect next week and instead replace it with a…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5508c2dc929386fbeead.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/06/hemp-4438794-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "75cde92d458b12483e7d41228dd3a1e3e5597aff2aae62933976ebfdf37d938f",
+        "sourceTitle": "Hemp Farmers Plead With Congress To Delay THC Product Ban Scheduled For Next Week And Enact Regulations Instead",
+        "sourceExcerpt": "Hemp farmers from 13 states across the U.S. are urging Congress to prevent the federal recriminalization of THC products derived from the plant that is scheduled to take effect next week and instead replace it with a…",
+        "title": "Les producteurs de chanvre plaident auprès du Congrès pour retarder l'interdiction des produits à base de THC prévue pour la semaine prochaine et adopter des règlements à la place",
+        "excerpt": "Producteurs de chanvre de 13 États à travers les États-Unis […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T10:45:39.197069+00:00"
+      }
+    },
+    {
+      "id": "875d3efb562e85df3202",
+      "title": "DEA’s Medical Cannabis Rules Are Working As Intended, Which Is Why The Plant Doesn’t Fit In Schedule III (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/deas-medical-cannabis-rules-are-working-as-intended-which-is-why-the-plant-doesnt-fit-in-schedule-iii-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T17:33:10+00:00",
+      "collectedAt": "2026-12-01T19:00:04.963316+00:00",
+      "excerpt": "Every rule tearing through state medical cannabis markets this month makes sense for a pharmaceutical drug—but cannabis isn’t one. By Max Jackson, Cannabis Wise Guys The Drug Enforcement Administration (DEA) set the…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-9a1dd19253bad15b5663.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-leaves-leaf.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2a5a5865c9c9192b00af5fc2e6790fc88b9aaab3ad49375acaf0cb75b1281a62",
+        "sourceTitle": "DEA’s Medical Cannabis Rules Are Working As Intended, Which Is Why The Plant Doesn’t Fit In Schedule III (Op-Ed)",
+        "sourceExcerpt": "Every rule tearing through state medical cannabis markets this month makes sense for a pharmaceutical drug—but cannabis isn’t one. By Max Jackson, Cannabis Wise Guys The Drug Enforcement Administration (DEA) set the…",
+        "title": "Les règles de la DEA sur le cannabis médical fonctionnent comme prévu, ce qui explique pourquoi la plante ne correspond pas à l’annexe III (Tribune)",
+        "excerpt": "Chaque règle déchirant les marchés du cannabis médical de l’État ce mois-ci a du sens pour un médicament pharmaceutique – mais le cannabis n’en est pas un […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T19:00:13.352260+00:00"
+      }
+    },
+    {
+      "id": "ad111be8620bfda12fad",
+      "title": "Hash Times Cup Chapter 5 : les résultats officiels de Barcelone",
+      "url": "https://www.newsweed.fr/hash-times-cup-chapter-5-les-resultats-officiels-de-barcelone/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-01T16:44:30+00:00",
+      "collectedAt": "2026-12-02T10:45:34.201265+00:00",
+      "excerpt": "La cinquième édition de la Hash Times Cup, organisée du 27 au 29 novembre 2026 au Native Club de Barcelone, a livré son verdict. Burdicanna décroche la première place de la catégorie Rosin avec sa Keylimez (43,71…",
+      "topics": [
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4b76c7da1d511d68f705.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/hash-times-cup-2026.jpg"
+    },
+    {
+      "id": "aa6bbb52551af447e7f8",
+      "title": "Where Chuck Schumer Stands On Marijuana As Democrats Reelect Him To Be Majority Leader",
+      "url": "https://www.marijuanamoment.net/where-chuck-schumer-stands-on-marijuana-as-democrats-reelect-him-to-be-majority-leader/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T16:03:08+00:00",
+      "collectedAt": "2026-12-01T19:00:04.963316+00:00",
+      "excerpt": "Sen. Chuck Schumer (D-NY) will again serve as Senate majority leader in the new Congress that begins early next month after fending off a challenge to his role as the top Democrat in the body from Sen. Chris Van Hollen…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b24d1314bb496a74ca59.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/04/marijuana-moment-logo.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2d4656246d3971ee983cedfff20d5c7f2b85438ff2558fc5962e37ce9cb2d698",
+        "sourceTitle": "Where Chuck Schumer Stands On Marijuana As Democrats Reelect Him To Be Majority Leader",
+        "sourceExcerpt": "Sen. Chuck Schumer (D-NY) will again serve as Senate majority leader in the new Congress that begins early next month after fending off a challenge to his role as the top Democrat in the body from Sen. Chris Van Hollen…",
+        "title": "Chuck Schumer se prononce sur la marijuana alors que les démocrates le réélisent chef de la majorité",
+        "excerpt": "Le sénateur Chuck Schumer (D-NY) sera à nouveau le leader de la majorité sénatoriale au nouveau Congrès qui commence au début du mois prochain après avoir repoussé un défi à son rôle de premier démocrate dans le corps de Sen […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T19:00:13.352260+00:00"
+      }
+    },
+    {
+      "id": "5b43aaa5d8597fd7ddf1",
+      "title": "Dutch Health Minister Faces MPs Over Bedrocan’s Collapse, Refuses Restart Route",
+      "url": "https://businessofcannabis.com/dutch-health-minister-faces-mps-over-bedrocans-collapse-refuses-restart-route/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-01T14:01:09+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "Bedrocan’s imminent revival and its ability to restart production of Bedrolite before stocks run out have been dealt a significant blow, as the Dutch Minister of Health refused to entertain the amendment of a crucial…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1a33317e9b8c539cfd68.webp",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-13.56.35-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "43b91680ac7cb32aeee2ecb728b1891063a9e90ff4b9cffdaf76704ec8091f17",
+        "sourceTitle": "Dutch Health Minister Faces MPs Over Bedrocan’s Collapse, Refuses Restart Route",
+        "sourceExcerpt": "Bedrocan’s imminent revival and its ability to restart production of Bedrolite before stocks run out have been dealt a significant blow, as the Dutch Minister of Health refused to entertain the amendment of a crucial…",
+        "title": "Le ministre néerlandais de la Santé fait face à l'effondrement de Bedrocan et refuse de reprendre la route",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "e062e1933f26f173a759",
+      "title": "Federal Health Officials Defend Trump’s Hemp CBD Medicare Coverage Plan In New Court Brief",
+      "url": "https://www.marijuanamoment.net/federal-health-officials-defend-trumps-hemp-cbd-medicare-coverage-plan-in-new-court-brief/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T13:51:12+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "Federal health officials are arguing in a recently filed court brief that a coalition of anti-marijuana groups and a cannabis-focused biopharmaceutical corporation do not have legal standing to bring a lawsuit…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7bb0ba05fd16c3f6e4c7.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/02/cbd-infos-tCZVzr9TvxQ-unsplash-1-e1739542301633.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4fbbdacd313802f80144e845b12e0ba92de646349a280c00dd32d8e27553b9c8",
+        "sourceTitle": "Federal Health Officials Defend Trump’s Hemp CBD Medicare Coverage Plan In New Court Brief",
+        "sourceExcerpt": "Federal health officials are arguing in a recently filed court brief that a coalition of anti-marijuana groups and a cannabis-focused biopharmaceutical corporation do not have legal standing to bring a lawsuit…",
+        "title": "Les responsables fédéraux de la santé défendent le plan de couverture de l'assurance-maladie du chanvre de Trump dans un nouveau mémoire",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "e0169b7cc9e476d99d08",
+      "title": "Medical Marijuana Company Petitions Feds To Let Hospitals Administer It Without Being Punished",
+      "url": "https://www.marijuanamoment.net/medical-marijuana-company-petitions-feds-to-let-hospitals-administer-it-without-being-punished/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T13:09:58+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "A marijuana company is formally petitioning federal agencies to create a safe harbor for hospitals, hospices and skilled nursing facilities to be able to manage and administer medical cannabis for registered patients…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-cf8fcffb34f18e7448fa.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-hand-leaf-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ba5f32cba3da3a3c079fc7fb6ea09bafddd3a06d071ff97f9225307e1460441d",
+        "sourceTitle": "Medical Marijuana Company Petitions Feds To Let Hospitals Administer It Without Being Punished",
+        "sourceExcerpt": "A marijuana company is formally petitioning federal agencies to create a safe harbor for hospitals, hospices and skilled nursing facilities to be able to manage and administer medical cannabis for registered patients…",
+        "title": "Une société de marijuana médicale pétitionne le gouvernement fédéral pour que les hôpitaux l'administrent sans être punis",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "083c751373499556f65c",
+      "title": "UK-EU food safety deal gives approved CBD products until late 2029 in Great Britain",
+      "url": "https://hemptoday.net/british-cbd-makers-get-a-window-to-secure-approvals-before-eu-food-rules-take-hold/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T12:58:11+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "CBD foods and supplements that win final approval before March 1, 2028, can be sold in Great Britain through Oct. 31, 2029, under a UK deal with the European Union. […]",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7308b4c47ba4494f924f.png",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/FSA-CBD-By-the-numbers.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ec58ba0f4330517e4bf2b9128821110823f177ae2f9c4da565f712167b85f4cb",
+        "sourceTitle": "UK-EU food safety deal gives approved CBD products until late 2029 in Great Britain",
+        "sourceExcerpt": "CBD foods and supplements that win final approval before March 1, 2028, can be sold in Great Britain through Oct. 31, 2029, under a UK deal with the European Union. […]",
+        "title": "L'accord sur la sécurité alimentaire entre le Royaume-Uni et l'UE donne des produits approuvés au CBD jusqu'à la fin de 2029 en Grande-Bretagne",
+        "excerpt": "Les aliments et les suppléments de CBD qui obtiennent l’approbation finale avant le 1er mars 2028 peuvent être vendus en Grande-Bretagne jusqu’au 31 octobre 2029, dans le cadre d’un accord britannique avec l’Union européenne […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "73d7285f99c6dd03e254",
+      "title": "Italie : le cannabis récréatif dans le budget 2027, avec une taxe de 37%",
+      "url": "https://lecannabiste.com/italie-le-cannabis-recreatif-dans-le-budget-2027-avec-une-taxe-de-37/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-01T12:34:00+00:00",
+      "collectedAt": "2026-12-01T19:00:04.963316+00:00",
+      "excerpt": "Des amendements à la loi de finances italienne 2027 proposent de légaliser le cannabis récréatif avec une taxe de 37%, par un marché sous licence ou un monopole d'État.",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f89cd2938a56ff00d527.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/euros-cannabis-fiscalite.webp"
+    },
+    {
+      "id": "f1cd62939d4b1e94bdcb",
+      "title": "Senator pushes to ban hemp while celebrating tobacco (Newsletter: December 1, 2026)",
+      "url": "https://www.marijuanamoment.net/senator-pushes-to-ban-hemp-while-celebrating-tobacco-newsletter-december-1-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-01T11:12:17+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "WI Dems talk marijuana & hemp options; IN senator previews medical cannabis bill; Kaiser & CA medical marijuana patient discrimination Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-401883cde458c80f800a.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/esteban-lopez-346906-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "1a7583467e712667cc605ada09685f285add6ae756446e7b0ebb99d38472ac55",
+        "sourceTitle": "Senator pushes to ban hemp while celebrating tobacco (Newsletter: December 1, 2026)",
+        "sourceExcerpt": "WI Dems talk marijuana & hemp options; IN senator previews medical cannabis bill; Kaiser & CA medical marijuana patient discrimination Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+        "title": "Un sénateur pousse à interdire le chanvre tout en célébrant le tabac (Newsletter: 1er décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
+      }
+    },
+    {
+      "id": "da6f53a4a3e7e81a6e36",
+      "title": "L’Agence Mondiale Anti-dopage retire le CBN et le CBG de sa liste des substances interdites",
+      "url": "https://www.newsweed.fr/lagence-mondiale-anti-dopage-retire-le-cbn-et-le-cbg-de-sa-liste-des-substances-interdites/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-01T11:05:07+00:00",
+      "collectedAt": "2026-12-01T14:16:28.123810+00:00",
+      "excerpt": "À compter du 1er janvier 2027, l’ Agence mondiale antidopage (AMA) restreindra la portée de ses restrictions concernant les cannabinoïdes, en retirant retirera plusieurs composés naturels du cannabis de sa liste des…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f47c002a85feb935aed9.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/liste-substances-dopantes-2027.jpg"
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-02",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 9,
+    "eligible": 9,
+    "status": "ok",
+    "updatedAt": "2026-12-02T10:45:39.197069+00:00"
+  }
+}
