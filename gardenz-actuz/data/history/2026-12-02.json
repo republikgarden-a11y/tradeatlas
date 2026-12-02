@@ -1,75 +1,313 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-02T10:45:34.201265+00:00",
-  "lastSuccess": "2026-12-02T10:45:34.201265+00:00",
+  "attemptedAt": "2026-12-02T14:21:37.230634+00:00",
+  "lastSuccess": "2026-12-02T14:21:37.230634+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-02T10:45:34.201265+00:00"
+      "checkedAt": "2026-12-02T14:21:37.230634+00:00"
     }
   ],
   "items": [
+    {
+      "id": "819d0d628a8f8984ed2d",
+      "title": "Bipartisan Pennsylvania Lawmakers Announce New Marijuana Bills For 2027",
+      "url": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-new-marijuana-bills-for-2027/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-02T14:21:05+00:00",
+      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
+      "excerpt": "Bipartisan lawmakers in the Pennsylvania House and Senate have begun circulating memos seeking support for forthcoming marijuana legislation they intend to file for the 2027 session—including bills to legalize cannabis…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-fe0c81f79fbe10176871.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/Wild-Creek-Visit_Max-Jackson_ILCE-7RM3_0014.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "fcf28722dd50afbbd0582dab8c41ed2595978554b3735dfcceee3a79fecf5a60",
+        "sourceTitle": "Bipartisan Pennsylvania Lawmakers Announce New Marijuana Bills For 2027",
+        "sourceExcerpt": "Bipartisan lawmakers in the Pennsylvania House and Senate have begun circulating memos seeking support for forthcoming marijuana legislation they intend to file for the 2027 session—including bills to legalize cannabis…",
+        "title": "Les législateurs bipartites de Pennsylvanie annoncent de nouvelles factures de marijuana pour 2027",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
+      }
+    },
+    {
+      "id": "7eea291958f0d1eebb72",
+      "title": "Zwei Wörter, die das KCanG nie erreicht haben: die Akten zum Stecklingsstreit",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/kcang-stecklinge-akten-bmel-jki-begriffsbestimmung/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-02T14:00:00+00:00",
+      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
+      "excerpt": "Freigegebene Ministeriumsakten zeigen: Für die umstrittene Abgrenzung von Stecklingen lag ein ausformulierter Vorschlag vor. Er umfasst zwei Wörter und steht bis heute nicht im Gesetz. Der Beitrag Zwei Wörter, die das…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1ae214d0c511c61b4122.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-junger-cannabis-steckling-in-einem-klein-featured-84523.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "dc3b24c50a94bbd3f49cb2f6183faf97aa524be1480289f4edb837186d18469a",
+        "sourceTitle": "Zwei Wörter, die das KCanG nie erreicht haben: die Akten zum Stecklingsstreit",
+        "sourceExcerpt": "Freigegebene Ministeriumsakten zeigen: Für die umstrittene Abgrenzung von Stecklingen lag ein ausformulierter Vorschlag vor. Er umfasst zwei Wörter und steht bis heute nicht im Gesetz. Der Beitrag Zwei Wörter, die das…",
+        "title": "Deux mots que le KCanG n'a jamais atteints : les dossiers sur le conflit des plants",
+        "excerpt": "Des documents ministériels dévoilés montrent qu'un projet de formule existait pour la délimitation controversée des plants. Il comporte deux mots et n'est toujours pas inscrit dans la loi […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
+      }
+    },
+    {
+      "id": "ef5801f2e77a76cedb4d",
+      "title": "Is the randomised controlled trial the wrong yardstick for medical cannabis?",
+      "url": "https://cannabishealthnews.co.uk/2026/12/02/is-the-randomised-controlled-trial-the-wrong-yardstick-for-medical-cannabis/",
+      "source": "Cannabis Health",
+      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-02T13:54:33+00:00",
+      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
+      "excerpt": "Leading cannabis researchers clashed at the Cannabis Health Symposium over the value of clinical trials, real-world evidence and what constitutes sufficient evidence to prescribe medical cannabis.",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9c0623b362296e076180.webp",
+      "credit": "Cannabis Health · image de l’article",
+      "imageSource": "https://cannabishealthnews.co.uk/wp-content/uploads/2026/11/london-hero-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "df16da10c2062f1d23801003662fd99c23bbb22c2217d7b6f2c51d75e54b7d41",
+        "sourceTitle": "Is the randomised controlled trial the wrong yardstick for medical cannabis?",
+        "sourceExcerpt": "Leading cannabis researchers clashed at the Cannabis Health Symposium over the value of clinical trials, real-world evidence and what constitutes sufficient evidence to prescribe medical cannabis.",
+        "title": "L’essai contrôlé randomisé est-il le mauvais critère pour le cannabis médical?",
+        "excerpt": "Les principaux chercheurs sur le cannabis se sont affrontés au Cannabis Health Symposium sur la valeur des essais cliniques, des preuves du monde réel et de ce qui constitue des preuves suffisantes pour prescrire du cannabis médical.",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
+      }
+    },
+    {
+      "id": "3053af5f48e1b11979a6",
+      "title": "Federal Hemp THC Product Ban Won’t Change What’s Legal In Colorado, State Officials Say",
+      "url": "https://www.marijuanamoment.net/federal-hemp-thc-product-ban-wont-change-whats-legal-in-colorado-state-officials-says/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-02T13:06:48+00:00",
+      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
+      "excerpt": "Colorado officials are seeking to clarify that the currently scheduled federal recriminalization of hemp THC products that’s set to take effect next week won’t have any impact on what is legal to produce, sell, purchase…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-35096b3062ea7362c1d1.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2023/07/20230725_192054-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2f4d40e283423a8b28b509d837ddb922e3126db774f9dfedb13824a76472a659",
+        "sourceTitle": "Federal Hemp THC Product Ban Won’t Change What’s Legal In Colorado, State Officials Say",
+        "sourceExcerpt": "Colorado officials are seeking to clarify that the currently scheduled federal recriminalization of hemp THC products that’s set to take effect next week won’t have any impact on what is legal to produce, sell, purchase…",
+        "title": "L'interdiction fédérale des produits à base de chanvre THC ne changera pas ce qui est légal dans le Colorado, selon des responsables de l'État",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
+      }
+    },
+    {
+      "id": "365d3008ad858ed9d194",
+      "title": "North Carolina Governor Supports Legalizing Marijuana Sales Through Government-Run Stores",
+      "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-02T12:28:54+00:00",
+      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
+      "excerpt": "“This idea of an ABC system of sales really has appeal, because we shouldn’t be marketing the products aggressively to promote more sales.” By Clayton Henkel, NC Newsline The North Carolina Advisory Council on Cannabis…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-402c91116619d8ee6365.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-leaf-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "41b63f052ce2879af4998fcc18c2beacd613a5ff195c8148db6e371a5e4b8bf7",
+        "sourceTitle": "North Carolina Governor Supports Legalizing Marijuana Sales Through Government-Run Stores",
+        "sourceExcerpt": "“This idea of an ABC system of sales really has appeal, because we shouldn’t be marketing the products aggressively to promote more sales.” By Clayton Henkel, NC Newsline The North Carolina Advisory Council on Cannabis…",
+        "title": "Le gouverneur de la Caroline du Nord soutient la légalisation des ventes de marijuana dans les magasins gérés par le gouvernement",
+        "excerpt": "« Cette idée d’un système de vente ABC a vraiment de l’attrait, car nous ne devrions pas commercialiser les produits de manière agressive pour promouvoir plus de ventes. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
+      }
+    },
+    {
+      "id": "c7baeb67076fe482486f",
+      "title": "Feds defend Medicare hemp CBD program in court (Newsletter: December 2, 2026)",
+      "url": "https://www.marijuanamoment.net/feds-defend-medicare-hemp-cbd-program-in-court-newsletter-december-2-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-02T11:12:42+00:00",
+      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
+      "excerpt": "Marijuana company petitions for hospital protections; Schumer’s cannabis record; Hemp farmers urge Congress to delay ban; DEA rescheduling op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b0e0a5ebaed405d4583e.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-32-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "c663c2a3dc8d460b96ea1ff2e506292ef65078422bbc0d8c2a19252835cbaee0",
+        "sourceTitle": "Feds defend Medicare hemp CBD program in court (Newsletter: December 2, 2026)",
+        "sourceExcerpt": "Marijuana company petitions for hospital protections; Schumer’s cannabis record; Hemp farmers urge Congress to delay ban; DEA rescheduling op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+        "title": "Les fédéraux défendent le programme Medicare chanvre CBD devant les tribunaux (Newsletter: 2 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
+      }
+    },
+    {
+      "id": "aab975201fac4c605788",
+      "title": "Franziska Katterbach im Interview: „Ein Gesetz wird nicht dadurch europarechtsfest, dass man den Gesundheitsschutz in seine Begründung schreibt“",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/franziska-katterbach-interview-medcang-novelle-europarecht-versandverbot/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-02T10:50:43+00:00",
+      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
+      "excerpt": "Die Novelle des Medizinal-Cannabisgesetzes liegt seit Dezember 2025 im Gesundheitsausschuss. Sie soll die Erstverschreibung von Cannabisblüten an einen persönlichen Arztkontakt binden und den Versand verbieten. Wir…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1e137a83a258a1f2746f.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-franziska-katterbach-portraet-featured-83973.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "30b0fd6ab49e4a77a269537935237acfca50446fa977b3dbf2d0749d76f46b84",
+        "sourceTitle": "Franziska Katterbach im Interview: „Ein Gesetz wird nicht dadurch europarechtsfest, dass man den Gesundheitsschutz in seine Begründung schreibt“",
+        "sourceExcerpt": "Die Novelle des Medizinal-Cannabisgesetzes liegt seit Dezember 2025 im Gesundheitsausschuss. Sie soll die Erstverschreibung von Cannabisblüten an einen persönlichen Arztkontakt binden und den Versand verbieten. Wir…",
+        "title": "Franziska Katterbach en interview : « Une loi n'est pas rendue conforme au droit européen simplement parce qu'on inscrit la protection de la santé dans sa justification », « La réforme du règlement médical du cannabis se trouve depuis décembre 2025 au sein du comité de santé. Elle vise à lier la première prescription de fleurs de cannabis à un contact direct avec un médecin et à interdire leur envoi.",
+        "excerpt": "La réforme du règlement médical du cannabis se trouve depuis décembre 2025 au sein du comité de santé. Elle vise à lier la première prescription de fleurs de cannabis à un contact direct avec un médecin et à interdire leur envoi […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
+      }
+    },
     {
       "id": "33bc88049b2395d71e89",
       "title": "Dopage : le CBN et le CBG ne seront plus interdits chez les sportifs en 2027",
@@ -467,9 +705,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 9,
-    "eligible": 9,
+    "available": 16,
+    "eligible": 16,
     "status": "ok",
-    "updatedAt": "2026-12-02T10:45:39.197069+00:00"
+    "updatedAt": "2026-12-02T14:21:42.229244+00:00"
   }
 }
