@@ -1,75 +1,298 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-02T19:08:16.557712+00:00",
-  "lastSuccess": "2026-12-02T19:08:16.557712+00:00",
+  "attemptedAt": "2026-12-03T10:53:29.180776+00:00",
+  "lastSuccess": "2026-12-03T10:53:29.180776+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-03T10:53:29.180776+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-03T10:53:29.180776+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
+      "checkedAt": "2026-12-03T10:53:29.180776+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
+      "checkedAt": "2026-12-03T10:53:29.180776+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
+      "checkedAt": "2026-12-03T10:53:29.180776+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
+      "checkedAt": "2026-12-03T10:53:29.180776+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-03T10:53:29.180776+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
+      "checkedAt": "2026-12-03T10:53:29.180776+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-02T19:08:16.557712+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-03T10:53:29.180776+00:00"
     }
   ],
   "items": [
+    {
+      "id": "9221d87efa83aca8ba98",
+      "title": "Germany's Cannabis Imports Keep Breaking Records. Are They About to Break the Market?",
+      "url": "https://businessofcannabis.com/germanys-cannabis-imports-keep-breaking-records-are-they-about-to-break-the-mark/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-03T10:27:40+00:00",
+      "collectedAt": "2026-12-03T10:53:29.180776+00:00",
+      "excerpt": "While these newly published statistics show that Germany’s run of record-breaking imports remains unbroken since the 2024 law change, marking its ninth consecutive quarter, they shine little light on the implications…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5a453ae93d810459c11c.jpg",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/e37fb662-0916-40a3-8635-003e7c123254/mx7eidhx-daniel-lerman-GBkssTODNT0-unsplash.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "70d1c1ac4aabbeb24557076930d5af6b93e3c2cfa719bfcbb09790742becfbaa",
+        "sourceTitle": "Germany's Cannabis Imports Keep Breaking Records. Are They About to Break the Market?",
+        "sourceExcerpt": "While these newly published statistics show that Germany’s run of record-breaking imports remains unbroken since the 2024 law change, marking its ninth consecutive quarter, they shine little light on the implications…",
+        "title": "Les importations de cannabis en Allemagne battent des records. Sont-elles sur le point de casser le marché?",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T10:53:43.276173+00:00"
+      }
+    },
+    {
+      "id": "dcb4463cef10b23b1e3b",
+      "title": "Cannabis et cerveau : la signature inattendue repérée chez 23 970 adultes",
+      "url": "https://lecannabiste.com/cannabis-et-cerveau-la-signature-inattendue-reperee-chez-23-970-adultes/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-03T09:40:00+00:00",
+      "collectedAt": "2026-12-03T10:53:29.180776+00:00",
+      "excerpt": "Une vaste étude de neuro-imagerie sur 23 970 adultes associe l'usage de cannabis à des connexions cérébrales opposées au vieillissement et à de meilleurs scores cognitifs.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-90ad129b570ab69c1aa8.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/cerveau-connectivite-featured.webp"
+    },
+    {
+      "id": "7a6bb248e66e2f319fc0",
+      "title": "New South Wales courts hemp investors with a focus on processing and manufacturing",
+      "url": "https://hemptoday.net/new-south-wales-courts-hemp-investors-with-a-focus-on-processing-and-manufacturing/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T08:44:13+00:00",
+      "collectedAt": "2026-12-03T10:53:29.180776+00:00",
+      "excerpt": "The Australian state of New South Wales is seeking private investment in industrial hemp processing and manufacturing, citing a potential market of more than 200 million Australian dollars ($133 million) […]",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1088641f2c94791c9e2c.png",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/strong-demand-for-beauty03.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "daa979570e32967aeac9ea22ba10282505e0e0692f11bda255d3057c293a7879",
+        "sourceTitle": "New South Wales courts hemp investors with a focus on processing and manufacturing",
+        "sourceExcerpt": "The Australian state of New South Wales is seeking private investment in industrial hemp processing and manufacturing, citing a potential market of more than 200 million Australian dollars ($133 million) […]",
+        "title": "La Nouvelle-Galles du Sud courtise les investisseurs dans le chanvre en mettant l'accent sur la transformation et la fabrication",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T10:53:43.276173+00:00"
+      }
+    },
+    {
+      "id": "41c82e8ea8b3fef5ce9e",
+      "title": "40 Gramm für 40 Franken: Herba di Berna und seine Schweizer Outdoorblüten",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/herba-di-berna-cbd-outdoorblueten-oele/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-03T07:00:00+00:00",
+      "collectedAt": "2026-12-03T10:53:29.180776+00:00",
+      "excerpt": "Sieben Outdoor-Sorten zu einem Franken pro Gramm, Öle von 6 bis 40 Prozent: das Sortiment des Berner CBD-Anbieters Herba di Berna im Überblick, mit den Grenzwerten, die Leser aus Deutschland und Österreich betreffen.…",
+      "topics": [
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b09af1b16e1d6427e0f3.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/herba-di-berna-cannatonic-outdoor-bluete-aufmacher.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "1628f08d0cd75b329fed59d0c97130af30c793c27875e75eee4ae396146ba15b",
+        "sourceTitle": "40 Gramm für 40 Franken: Herba di Berna und seine Schweizer Outdoorblüten",
+        "sourceExcerpt": "Sieben Outdoor-Sorten zu einem Franken pro Gramm, Öle von 6 bis 40 Prozent: das Sortiment des Berner CBD-Anbieters Herba di Berna im Überblick, mit den Grenzwerten, die Leser aus Deutschland und Österreich betreffen.…",
+        "title": "40 grammes pour 40 francs suisses : Herba di Berna et ses plantes de culture en plein air",
+        "excerpt": "Sept variétés de culture en plein air à un franc par gramme, des huiles de 6 à 40 pour cent : le catalogue du fournisseur de CBD de Berne Herba di Berna, avec les seuils applicables aux lecteurs d'Allemagne et d'Autriche […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-03T10:53:43.276173+00:00"
+      }
+    },
+    {
+      "id": "14e38762f54d84f0d008",
+      "title": "New Jersey Bill Would Bar First Responders from Off-Duty Cannabis Use",
+      "url": "https://ganjapreneur.com/new-jersey-bill-would-bar-first-responders-from-off-duty-cannabis-use/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T05:54:17+00:00",
+      "collectedAt": "2026-12-03T10:53:29.180776+00:00",
+      "excerpt": "A bill proposed in New Jersey seeks to bar off-duty cannabis use for first responders, commercial driver’s license holders, and heavy equipment operators, NJ.com reports. Assemblyman Larry Wainstein (D), the bill’…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-643b5c1f5059247471ce.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/canna-products.jpeg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "660b68dacc7b46af1a0fc71a8b0a94792b4097f4b655a19e41553d395929622a",
+        "sourceTitle": "New Jersey Bill Would Bar First Responders from Off-Duty Cannabis Use",
+        "sourceExcerpt": "A bill proposed in New Jersey seeks to bar off-duty cannabis use for first responders, commercial driver’s license holders, and heavy equipment operators, NJ.com reports. Assemblyman Larry Wainstein (D), the bill’…",
+        "title": "Le projet de loi du New Jersey interdirait aux premiers répondants de consommer du cannabis en dehors des heures de travail",
+        "excerpt": "Un projet de loi proposé dans le New Jersey cherche à interdire la consommation de cannabis hors service pour les premiers intervenants, les détenteurs de permis de conduire commerciaux et les opérateurs d’équipement lourd, rapporte NJ.com […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T10:53:43.276173+00:00"
+      }
+    },
+    {
+      "id": "4e58ae0694eb488686f1",
+      "title": "Indiana Lawmaker to Introduce Medical Cannabis Bill Next Session",
+      "url": "https://ganjapreneur.com/indiana-lawmaker-to-introduce-medical-cannabis-bill-next-session/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T05:53:46+00:00",
+      "collectedAt": "2026-12-03T10:53:29.180776+00:00",
+      "excerpt": "Indiana state Sen. Fady Qaddoura (D) has indicated plans to introduce a bill to legalize medical cannabis in the state as a Change.Org petition by a legalization advocate surpassed 27,400 signatures, 21 Alive News…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-25a32f7e1224226ad66d.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/12/indiana-cap-2.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f6a79a17217a4d3264b510aa151d3046f739663d0c4eecd060f07878311ab5bc",
+        "sourceTitle": "Indiana Lawmaker to Introduce Medical Cannabis Bill Next Session",
+        "sourceExcerpt": "Indiana state Sen. Fady Qaddoura (D) has indicated plans to introduce a bill to legalize medical cannabis in the state as a Change.Org petition by a legalization advocate surpassed 27,400 signatures, 21 Alive News…",
+        "title": "Un législateur de l'Indiana présentera un projet de loi sur le cannabis médical",
+        "excerpt": "État de l'Indiana Sen […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T10:53:43.276173+00:00"
+      }
+    },
+    {
+      "id": "f4fb737ab467f4a48da1",
+      "title": "New Jersey Bank Exits Cannabis Sector",
+      "url": "https://ganjapreneur.com/new-jersey-bank-exits-cannabis-sector/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T05:47:10+00:00",
+      "collectedAt": "2026-12-03T10:53:29.180776+00:00",
+      "excerpt": "The holding company for New Jersey-based BCB Community Bank on Tuesday announced plans to exit its cannabis banking business, noting it has entered into a definitive purchase and assumption agreement with an unnamed…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-90f9b0e69760d2d2d394.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/bankteller.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "50c9da820357f170b847e4ba7c2d401d28a7acfeb2dac864b3add16da9a2b5d3",
+        "sourceTitle": "New Jersey Bank Exits Cannabis Sector",
+        "sourceExcerpt": "The holding company for New Jersey-based BCB Community Bank on Tuesday announced plans to exit its cannabis banking business, noting it has entered into a definitive purchase and assumption agreement with an unnamed…",
+        "title": "La banque du New Jersey quitte le secteur du cannabis",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T10:53:43.276173+00:00"
+      }
+    },
     {
       "id": "8abe7848757248152af5",
       "title": "The Synthetic Cannabis Compound HHC Is Federally Legal Hemp, Court Rules, Overturning DEA Stance",
@@ -10450,9 +10673,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 257,
-    "eligible": 257,
+    "available": 263,
+    "eligible": 263,
     "status": "ok",
-    "updatedAt": "2026-12-02T19:08:21.957791+00:00"
+    "updatedAt": "2026-12-03T10:53:43.276173+00:00"
   }
 }
