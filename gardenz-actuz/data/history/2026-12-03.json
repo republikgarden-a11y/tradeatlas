@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-03T14:24:44.345014+00:00",
-  "lastSuccess": "2026-12-03T14:24:44.345014+00:00",
+  "attemptedAt": "2026-12-03T19:08:32.388886+00:00",
+  "lastSuccess": "2026-12-03T19:08:32.388886+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,257 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-03T14:24:44.345014+00:00"
+      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-03T14:24:44.345014+00:00"
+      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-03T14:24:44.345014+00:00"
+      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-03T14:24:44.345014+00:00"
+      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-03T14:24:44.345014+00:00"
+      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-03T14:24:44.345014+00:00"
+      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-03T14:24:44.345014+00:00"
+      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-03T14:24:44.345014+00:00"
+      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-03T14:24:44.345014+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
     }
   ],
   "items": [
+    {
+      "id": "d11beaf0cdbb51a1454e",
+      "title": "Banning Hemp Products Will Create An ‘Unsafe Black Market,’ Convenience Store Industry Says",
+      "url": "https://www.marijuanamoment.net/banning-hemp-products-will-create-an-unsafe-black-market-convenience-store-industry-says/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T17:27:53+00:00",
+      "collectedAt": "2026-12-03T19:08:32.388886+00:00",
+      "excerpt": "A trade association that represents convenience stores is calling on Congress to cancel the federal ban on hemp THC products that is currently scheduled to take effect next week, saying that it should be replaced with a…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9677e072b4ea68ccfff5.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-sky-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "6090e6aae341cd95ca29f8fc7250f01fa2cb83f280cf1b1a6c7403534e84588b",
+        "sourceTitle": "Banning Hemp Products Will Create An ‘Unsafe Black Market,’ Convenience Store Industry Says",
+        "sourceExcerpt": "A trade association that represents convenience stores is calling on Congress to cancel the federal ban on hemp THC products that is currently scheduled to take effect next week, saying that it should be replaced with a…",
+        "title": "L'interdiction des produits de chanvre créera un «marché noir dangereux», selon l'industrie des dépanneurs",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T19:08:36.816770+00:00"
+      }
+    },
+    {
+      "id": "b71a5a1c61e33bc8407a",
+      "title": "Florida Attorney General Sues Major Marijuana Companies Over Alleged ‘Deceptive’ Marketing Tactics",
+      "url": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T16:42:56+00:00",
+      "collectedAt": "2026-12-03T19:08:32.388886+00:00",
+      "excerpt": "“Defendants promote a pernicious message of therapeutic benefit and safety to the population most at risk from its harms.” By Mitch Perry, Florida Phoenix Florida Attorney General James Uthmeier (R) has filed a lawsuit…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f6d6e3017b3a752c4b30.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/16041577621_7eb25d0564_k.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "54a7d9183b0788c18f7ff862eef6322d6b5c73eab8250086e044115dc0b411bb",
+        "sourceTitle": "Florida Attorney General Sues Major Marijuana Companies Over Alleged ‘Deceptive’ Marketing Tactics",
+        "sourceExcerpt": "“Defendants promote a pernicious message of therapeutic benefit and safety to the population most at risk from its harms.” By Mitch Perry, Florida Phoenix Florida Attorney General James Uthmeier (R) has filed a lawsuit…",
+        "title": "Le procureur général de Floride poursuit les principales entreprises de marijuana pour des tactiques de marketing « trompeuses »",
+        "excerpt": "« Les accusés font la promotion d’un message pernicieux de bénéfice thérapeutique et de sécurité pour la population la plus à risque de ses méfaits. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T19:08:36.816770+00:00"
+      }
+    },
+    {
+      "id": "48294d0f9df655d6f8ee",
+      "title": "Florida: AG Sues State-Licensed Medical Cannabis Providers, Argues “Marijuana Is Not Medicine”",
+      "url": "https://norml.org/blog/2026/12/03/florida-ag-sues-state-licensed-medical-cannabis-providers-argues-marijuana-is-not-medicine/",
+      "source": "NORML",
+      "sourceFeed": "https://norml.org/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T16:05:54+00:00",
+      "collectedAt": "2026-12-03T19:08:32.388886+00:00",
+      "excerpt": "\"By unduly targeting these authorized providers, Florida's Attorney General is threatening safe and legal access to a therapeutic agent that nearly one million Floridians have come to rely upon.\"",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-68c51442fd1897dc0416.png",
+      "credit": "NORML · image de l’article",
+      "imageSource": "https://norml.org/wp-content/uploads/2024/04/florida-flag.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3deee8980265ceb3100993bf961292f0e5ea46e85e57a91e0f24683d0a1cae31",
+        "sourceTitle": "Florida: AG Sues State-Licensed Medical Cannabis Providers, Argues “Marijuana Is Not Medicine”",
+        "sourceExcerpt": "\"By unduly targeting these authorized providers, Florida's Attorney General is threatening safe and legal access to a therapeutic agent that nearly one million Floridians have come to rely upon.\"",
+        "title": "Floride: AG poursuit les fournisseurs de cannabis médical autorisés par l'État, arguant que «la marijuana n'est pas un médicament»",
+        "excerpt": "En ciblant indûment ces fournisseurs autorisés, le procureur général de Floride menace l’accès sûr et légal à un agent thérapeutique sur lequel près d’un million de Floridiens comptent.",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T19:08:36.816770+00:00"
+      }
+    },
+    {
+      "id": "7f657cb70deec3a70b31",
+      "title": "En Colombie, la justice reconnaît le droit des rastafaris à consommer du cannabis lors de cérémonies religieuses",
+      "url": "https://www.newsweed.fr/colombie-justice-droit-rastafaris-consommer-cannabis/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-03T16:00:59+00:00",
+      "collectedAt": "2026-12-03T19:08:32.388886+00:00",
+      "excerpt": "La Cour constitutionnelle de Colombie a ordonné au ministère de l’Intérieur de reconnaître officiellement une communauté rastafari dont les cérémonies intègrent la consommation de cannabis à des fins spirituelles.…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b0087b12a51921bca7b4.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/rastafaris-colombie.jpg"
+    },
+    {
+      "id": "f99b0013bc199aef20e8",
+      "title": "Police Group Raises Concerns About Enforcing New Federal Ban On Hemp THC Products",
+      "url": "https://www.marijuanamoment.net/police-group-raises-concerns-about-enforcing-new-federal-ban-on-hemp-thc-products/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T15:26:32+00:00",
+      "collectedAt": "2026-12-03T19:08:32.388886+00:00",
+      "excerpt": "A group representing law enforcement officials is cautioning Congress that a currently scheduled federal ban on hemp THC products that is set to take effect next week could “place a significant new burden” on police…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3b716ffe763be8382b8c.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/05/marijuana-handcuffs-2.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "981ae48ef3127167306d02b1e8e0afed2feb4bd5239c03d0e1e35ad23bd86d74",
+        "sourceTitle": "Police Group Raises Concerns About Enforcing New Federal Ban On Hemp THC Products",
+        "sourceExcerpt": "A group representing law enforcement officials is cautioning Congress that a currently scheduled federal ban on hemp THC products that is set to take effect next week could “place a significant new burden” on police…",
+        "title": "Le groupe de police soulève des préoccupations au sujet de l'application d'une nouvelle interdiction fédérale sur les produits de chanvre THC",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T19:08:36.816770+00:00"
+      }
+    },
+    {
+      "id": "3be9ebee067d9ad3677c",
+      "title": "Congress Is About To Take Away The CBD Products My Family Uses To Treat Alzheimer’s And Seizures (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/congress-is-about-to-take-away-the-cbd-products-my-family-uses-to-treat-alzheimers-and-seizures-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T14:44:21+00:00",
+      "collectedAt": "2026-12-03T19:08:32.388886+00:00",
+      "excerpt": "“Caregiving is already hard enough. Families shouldn’t have to fight their own government to preserve access to options that help them navigate it.” By Chela Fiorini, Coach Chela CannaGuides People think California is…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-b24d1314bb496a74ca59.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/04/marijuana-moment-logo.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a7fa7c6f590f66a00b0b2d90d357cb8c1b095e34136572371a0312b73ccd9dcc",
+        "sourceTitle": "Congress Is About To Take Away The CBD Products My Family Uses To Treat Alzheimer’s And Seizures (Op-Ed)",
+        "sourceExcerpt": "“Caregiving is already hard enough. Families shouldn’t have to fight their own government to preserve access to options that help them navigate it.” By Chela Fiorini, Coach Chela CannaGuides People think California is…",
+        "title": "Le Congrès s’apprête à retirer les produits à base de CBD que ma famille utilise pour traiter la maladie d’Alzheimer et les convulsions (Tribune)",
+        "excerpt": "« La prestation de soins est déjà assez difficile. Les familles ne devraient pas avoir à se battre contre leur propre gouvernement pour préserver l’accès aux options qui les aident à y naviguer. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-03T19:08:36.816770+00:00"
+      }
+    },
     {
       "id": "7420ffccaf288eefab76",
       "title": "Warum Hanföl nicht in die Pfanne gehört",
@@ -872,9 +1063,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 20,
-    "eligible": 20,
+    "available": 25,
+    "eligible": 25,
     "status": "ok",
-    "updatedAt": "2026-12-03T14:24:59.184253+00:00"
+    "updatedAt": "2026-12-03T19:08:36.816770+00:00"
   }
 }
