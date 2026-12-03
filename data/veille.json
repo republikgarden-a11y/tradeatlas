@@ -1,13 +1,29 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-02T10:50:38Z",
-  "last_success": "2026-12-02T10:50:38Z",
+  "checked_at": "2026-12-03T10:58:42Z",
+  "last_success": "2026-12-03T10:58:42Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 8,
+  "new_items": 4,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHdiNmFGdDJyQi1GR2tLeHlhQXZnb05ubWE2VE5oOEpHamVkazZEMzJLc2U3M2k1WlNfVGVzVzktNENwblZPbEpUVE13VkJzUHI0RS05UG1vMUl4WU9GSG55NHNwTjkxYzJuTm9GZUx3ZGp6SXlhOVlKaFFJa3c0aEJ1aWlqc3JlSHduUFZEU0VjdmdXbUV6N3dwbnVrbi1ETnpLcnFVR2huNElXZEdLTjRfSkw1OHprWThDbw?oc=5",
+      "title": "SMOORE Seeks Finance Director for IPO Carve-Out Preparations, Requires U.S. Listing Experience - 2Firsts",
+      "topic": "Fabricants & marques suivis",
+      "domain": "2Firsts",
+      "published_at": "2026-12-03T10:07:20Z",
+      "first_seen": "2026-12-03T10:58:42Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNXg4cTNLYWVJZW9ib2t3RzJpSno0Q0FtOUY2dDVRNmhXMjNwLVZfNkJxbDhsTlFVZEZBNE9IZy1tdGdFekNzbHJKVkFfTWcxSWgtaVk1UVVzYWUzNVhuNHh3NVFYVE9aN2RUcU5TcWxxd2pUSUhKNllrOTVqR2NRNTRMVmpod0RPYWVMQU1QbG5PMVRqSUZTNk1BOWh2VFZ4d3g5aW8tblpTQ28?oc=5",
+      "title": "Smoore Searching for Leader of Potential Business Carve-Out and IPO - Tobacco Reporter",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Tobacco Reporter",
+      "published_at": "2026-12-02T21:48:21Z",
+      "first_seen": "2026-12-03T10:58:42Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVIzYk9xZUVoUjdBdWx4eUZGcExfMEhHY0VZV0xVQThFcV8tS0JLSVlDRGZtN2dzNWFUazdLMlZkOU5KeHIzQUphWjBYRzl2bjN6aDE4Z0o5R2JfeVREZnQ1bUZIMGVEaDd1QmZ5WHpqZDduMUdPMkg0aWhFaG5ZQ2dXUGlpd2hJRzc4WG5peHZ2dWRmcnR2UUs0bm9vTFloUExDeUtsNXJNd2p6M1BXdA?oc=5",
       "title": "What Investors Overlooked Before Smoore International Slid - Yahoo Finance",
@@ -97,6 +113,14 @@
       "first_seen": "2026-11-29T09:13:22Z"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnNsWE1TQVNVWDZMUGxxb2E5MGp1MWlDNk12U3N2bjQ4c0ZhUVoteGFvOEg5UDRQbVhIRGVWcHBlN2dnVEZ6ZWZsYkpYLWdUUHVqZW0xRkl1VWVCdC1XQmxkT0tjQk5zQTNKR0pMcXlDVy1lSEpYdk5xQm9pZmNIRHFmT3c5UFN0VVF0alBnUkFOQ2Via1BIcjhhMzFuTDA?oc=5",
+      "title": "Opening date revealed for Mexican bar and restaurant in former Wright's Café unit - Norwich Evening News",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Norwich Evening News",
+      "published_at": "2026-11-28T15:00:00Z",
+      "first_seen": "2026-12-03T10:58:42Z"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWlZhVDR0RW1ueEk2ZDgzMmx6eVdUWGtyVXp3TjdTeEhrR2Z5c000d3hwRXBfQ3I5RmlxRTVqWUhNN0FPVmZxSTQ5elM2c2RDaWtPTmNMV0xoR045a2I4STVIbVFHbVJmUHZFcjhPRmdwX1RYWUpZbWk4Y1Y3T1d0SU81VDRUSEhTNUhRc2M3M2RNcnot?oc=5",
       "title": "Opening date revealed for Mexican bar and restaurant in former Wright's Café unit - EDP24",
       "topic": "Fabricants & marques suivis",
@@ -111,6 +135,14 @@
       "domain": "NewsBreak: Local News & Alerts",
       "published_at": "2026-11-28T13:07:59Z",
       "first_seen": "2026-11-29T09:13:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUJ0VkdLdEo5OGozYzYtUWY3WFdRaTFyZTY0SmF2alFHLU9DemVBYTY3MkliVjYzTjdsUmY1Q1lZMnVxYzFlMk5wSk5OaHZNX2taNjQ0allaU3pSS21qSWM5SkR2SGlBb1I3NjBJMnBMNFFhT2FHWUtaa0V4MjkzZ2lfbmg?oc=5",
+      "title": "The Cigar Accessories I Use: Brooks Whittington (2026) - halfwheel",
+      "topic": "Fabricants & marques suivis",
+      "domain": "halfwheel",
+      "published_at": "2026-11-27T22:28:08Z",
+      "first_seen": "2026-12-03T10:58:42Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYm9ELUJqeG1yOFhZcjE3NlFhSjVSVEpXSEpqbDlXUFc2ck53amp1LVNEdXJzSnNUTWZiNkVVMFdycXJyRXllcW5VTmxRcm5wNnBBWXZFamQxdjVGSWpFdUhDcmdrSXdTS2twdG5DQnQyVXJWODI0UW1wNElaS1hhTnZkYWp2ZE56UFk5bXYxbXhtNUxnWDNZRjAtZkUtdk1UYjVEd2N3?oc=5",
