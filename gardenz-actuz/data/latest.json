@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-03T19:08:32.388886+00:00",
-  "lastSuccess": "2026-12-03T19:08:32.388886+00:00",
+  "attemptedAt": "2026-12-04T09:28:43.938852+00:00",
+  "lastSuccess": "2026-12-04T09:28:43.938852+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,203 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
+      "checkedAt": "2026-12-04T09:28:43.938852+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-04T09:28:43.938852+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
+      "checkedAt": "2026-12-04T09:28:43.938852+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
+      "count": 7,
+      "checkedAt": "2026-12-04T09:28:43.938852+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
+      "checkedAt": "2026-12-04T09:28:43.938852+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
+      "checkedAt": "2026-12-04T09:28:43.938852+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
+      "checkedAt": "2026-12-04T09:28:43.938852+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
+      "checkedAt": "2026-12-04T09:28:43.938852+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-03T19:08:32.388886+00:00"
+      "checkedAt": "2026-12-04T09:28:43.938852+00:00"
     }
   ],
   "items": [
+    {
+      "id": "3f98cdd2c995f702fe71",
+      "title": "Florida AG Alleges False Advertising in Lawsuit Against Medical Cannabis Companies",
+      "url": "https://ganjapreneur.com/florida-ag-alleges-false-advertising-in-lawsuit-against-medical-cannabis-companies/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-04T06:23:44+00:00",
+      "collectedAt": "2026-12-04T09:28:43.938852+00:00",
+      "excerpt": "Florida Attorney General James Uthmeier this week filed a lawsuit against six of the state’s biggest medical cannabis firms, alleging the companies make numerous unproven medicinal claims, the States Newsroom reports.…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b00c042ee195a25f2e9b.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/regulations.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "65ac625c5929a2b54664566bcfa50c5f8c74aa3ada20e27512fb8b75df462f74",
+        "sourceTitle": "Florida AG Alleges False Advertising in Lawsuit Against Medical Cannabis Companies",
+        "sourceExcerpt": "Florida Attorney General James Uthmeier this week filed a lawsuit against six of the state’s biggest medical cannabis firms, alleging the companies make numerous unproven medicinal claims, the States Newsroom reports.…",
+        "title": "Florida AG allègue une fausse publicité dans le cadre d’un procès contre des sociétés de cannabis médical",
+        "excerpt": "Le procureur général de Floride, James Uthmeier, a intenté cette semaine une action en justice contre six des plus grandes sociétés de cannabis médical de l’État, alléguant que ces sociétés faisaient de nombreuses allégations médicales non prouvées […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-04T09:28:50.165491+00:00"
+      }
+    },
+    {
+      "id": "5d2a93312eda70e2ef8e",
+      "title": "California Updates Labeling Requirements for Cannabis-Infused Beverages",
+      "url": "https://ganjapreneur.com/california-updates-labeling-requirements-for-cannabis-beverages-and-edibles/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-04T06:21:59+00:00",
+      "collectedAt": "2026-12-04T09:28:43.938852+00:00",
+      "excerpt": "California Gov. Gavin Newsom (D) this week signed into law new standards and safeguards for the licensed sale and marketing of cannabis-infused beverages. Introduced by Assemblymember Jacqui Irwin (D) of Thousand Oaks…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-84410f3bd763aa4bcecc.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/05/california-sky.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3ffe49a70387c3d95face1d767ea3ac1c5cf8cfe3a53326cf352d261a8e8584e",
+        "sourceTitle": "California Updates Labeling Requirements for Cannabis-Infused Beverages",
+        "sourceExcerpt": "California Gov. Gavin Newsom (D) this week signed into law new standards and safeguards for the licensed sale and marketing of cannabis-infused beverages. Introduced by Assemblymember Jacqui Irwin (D) of Thousand Oaks…",
+        "title": "La Californie met à jour les exigences en matière d'étiquetage pour les boissons infusées au cannabis",
+        "excerpt": "Le gouverneur de la Californie, Gavin Newsom (D), a promulgué cette semaine de nouvelles normes et garanties pour la vente et la commercialisation sous licence de boissons infusées au cannabis […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-04T09:28:50.165491+00:00"
+      }
+    },
+    {
+      "id": "bec86a29b5f3ef0788e5",
+      "title": "Kein Container aus Fernost: Warum SMOWE sein Cannabis-Zubehör in Hamburg entwickelt",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/kein-container-aus-fernost-warum-smowe-sein-cannabis-zubehoer-in-hamburg-entwickelt/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-04T05:59:24+00:00",
+      "collectedAt": "2026-12-04T09:28:43.938852+00:00",
+      "excerpt": "Anzeige. „Warum gibt es keine Cannabis-Produkte, die so hochwertig sind, wie wir sie uns selbst wünschen?\" Aus dieser Frage ist SMOWE entstanden: Zubehör aus Hamburger Entwicklung, dazu Primärverpackungen für…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9dc2082585f7ee482431.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/smowe-fertigung-werkzeug-querformat.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "12a7f8eb2a102740040759cc712d84c4838a643e076569f1d5508d782b62c2d6",
+        "sourceTitle": "Kein Container aus Fernost: Warum SMOWE sein Cannabis-Zubehör in Hamburg entwickelt",
+        "sourceExcerpt": "Anzeige. „Warum gibt es keine Cannabis-Produkte, die so hochwertig sind, wie wir sie uns selbst wünschen?\" Aus dieser Frage ist SMOWE entstanden: Zubehör aus Hamburger Entwicklung, dazu Primärverpackungen für…",
+        "title": "Aucun contenant d'Asie du Sud-Est : pourquoi SMOWE conçoit-il ses accessoires de cannabis à Hambourg",
+        "excerpt": "Publicité. « Pourquoi n'existe-il pas de produits de cannabis aussi de qualité que nous les souhaitons nous-mêmes ? » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-04T09:28:50.165491+00:00"
+      }
+    },
+    {
+      "id": "66b1134c1657c9407675",
+      "title": "Medical Marijuana Companies Defend Trump’s Hemp CBD Medicare Coverage Plan From Challenge In Federal Court",
+      "url": "https://www.marijuanamoment.net/medical-marijuana-companies-defend-trumps-hemp-cbd-medicare-coverage-plan-from-challenge-in-federal-court/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-03T19:38:54+00:00",
+      "collectedAt": "2026-12-04T09:28:43.938852+00:00",
+      "excerpt": "Two medical marijuana companies are seeking permission to file a brief in ongoing litigation over the Trump administration’s initiative to cover up to $500 worth of hemp-derived products each year for eligible Medicare…",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a6f5e12bd8e18999a2b1.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/marijuana-legislation-bill-leaf-gavel.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2ab97a5d5d95df953df430f62033453e3e4d4c47e9858978d939e3c43cb49383",
+        "sourceTitle": "Medical Marijuana Companies Defend Trump’s Hemp CBD Medicare Coverage Plan From Challenge In Federal Court",
+        "sourceExcerpt": "Two medical marijuana companies are seeking permission to file a brief in ongoing litigation over the Trump administration’s initiative to cover up to $500 worth of hemp-derived products each year for eligible Medicare…",
+        "title": "Les entreprises de marijuana médicale défendent le plan de couverture de CBD Medicare de Trump devant la Cour fédérale",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-04T09:28:50.165491+00:00"
+      }
+    },
     {
       "id": "d11beaf0cdbb51a1454e",
       "title": "Banning Hemp Products Will Create An ‘Unsafe Black Market,’ Convenience Store Industry Says",
@@ -11004,9 +11141,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 271,
-    "eligible": 271,
+    "available": 275,
+    "eligible": 275,
     "status": "ok",
-    "updatedAt": "2026-12-03T19:08:36.816770+00:00"
+    "updatedAt": "2026-12-04T09:28:50.165491+00:00"
   }
 }
