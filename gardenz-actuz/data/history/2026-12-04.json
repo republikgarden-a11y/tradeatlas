@@ -1,75 +1,220 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-04T13:31:00.901123+00:00",
-  "lastSuccess": "2026-12-04T13:31:00.901123+00:00",
+  "attemptedAt": "2026-12-04T18:08:29.600452+00:00",
+  "lastSuccess": "2026-12-04T18:08:29.600452+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-04T13:31:00.901123+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-04T13:31:00.901123+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-04T13:31:00.901123+00:00"
+      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 7,
-      "checkedAt": "2026-12-04T13:31:00.901123+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-04T13:31:00.901123+00:00"
+      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-04T13:31:00.901123+00:00"
+      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-04T13:31:00.901123+00:00"
+      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-04T13:31:00.901123+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-04T13:31:00.901123+00:00"
+      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
     }
   ],
   "items": [
+    {
+      "id": "8cd7a35075131d333b6c",
+      "title": "Indiana GOP Senator Announces Plan To Legalize Medical Marijuana Sales At Pharmacies",
+      "url": "https://www.marijuanamoment.net/indiana-gop-senator-announces-plan-to-legalize-medical-marijuana-sales-at-pharmacies/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-04T18:05:04+00:00",
+      "collectedAt": "2026-12-04T18:08:29.600452+00:00",
+      "excerpt": "An Indiana Republican senator says he will soon introduce a bill to legalize medical marijuana that will allow patients to obtain it from pharmacies instead of specialized cannabis-focused dispensaries that exist under…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9503bde2a7408edc2a80.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/get-budding-72798-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0f488c5f4b7053f551cf03ac5a485472ed302c31809bff6338167608976c2bb4",
+        "sourceTitle": "Indiana GOP Senator Announces Plan To Legalize Medical Marijuana Sales At Pharmacies",
+        "sourceExcerpt": "An Indiana Republican senator says he will soon introduce a bill to legalize medical marijuana that will allow patients to obtain it from pharmacies instead of specialized cannabis-focused dispensaries that exist under…",
+        "title": "Le sénateur républicain de l'Indiana annonce un plan pour légaliser les ventes de marijuana médicale dans les pharmacies",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-04T18:08:34.888608+00:00"
+      }
+    },
+    {
+      "id": "d656f0f82af2c90edd1e",
+      "title": "Frenchfarm : commandes triplées dès 100 € d’achat",
+      "url": "https://www.newsweed.fr/frenchfarm-commandes-triplees/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-04T16:30:38+00:00",
+      "collectedAt": "2026-12-04T18:08:29.600452+00:00",
+      "excerpt": "Frenchfarm ne fait décidément rien comme les autres. Entre collaborations prestigieuses, identité graphique soignée et culture 420 imprégnée au corps, la marque française continue de cultiver sa différence. Cette…",
+      "topics": [
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-bf9522b03cd2e6d09e3e.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/frenchfarm-commandes-triples.jpg"
+    },
+    {
+      "id": "d46756eeb9f113da3873",
+      "title": "Au-delà du CBD : à la découverte des isolats de CBG, CBDV et CBT",
+      "url": "https://www.newsweed.fr/isolats-cbg-cbdv-cbt/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-04T14:39:39+00:00",
+      "collectedAt": "2026-12-04T18:08:29.600452+00:00",
+      "excerpt": "Le « CBD » est désormais devenu synonyme de cannabinoïdes dérivés du chanvre, alors qu’il ne représente qu’une fraction de la diversité chimique de la plante. Au-delà de cette molécule bien connue se cache tout un…",
+      "topics": [
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-aa05dfdc13ad1427e2d0.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/isolats-cbg-cbt-cbdv.jpg"
+    },
+    {
+      "id": "e52b532ca9390b54c85e",
+      "title": "Bipartisan Senators Revise Hemp Bill With New Regulations As Federal Ban Deadline Looms",
+      "url": "https://www.marijuanamoment.net/bipartisan-senators-revise-hemp-bill-with-new-regulations-as-federal-ban-deadline-looms/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-04T14:03:07+00:00",
+      "collectedAt": "2026-12-04T18:08:29.600452+00:00",
+      "excerpt": "A bipartisan pair of senators has significantly rewritten their recently introduced bill to call off the federal ban on hemp THC products that is scheduled to take effect next week and replace it with a new system of…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c148b11cb6db0cdfdc17.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/hemp-plant-3661210_1920.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ffec3269633009082f3a88da49dccb7c230f26e11088921f15173f912935c059",
+        "sourceTitle": "Bipartisan Senators Revise Hemp Bill With New Regulations As Federal Ban Deadline Looms",
+        "sourceExcerpt": "A bipartisan pair of senators has significantly rewritten their recently introduced bill to call off the federal ban on hemp THC products that is scheduled to take effect next week and replace it with a new system of…",
+        "title": "Les sénateurs bipartisans révisent le projet de loi sur le chanvre avec de nouveaux règlements alors que la date limite d'interdiction fédérale est prévue",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-04T18:08:34.888608+00:00"
+      }
+    },
+    {
+      "id": "690bbb7eca8b29b0d9e8",
+      "title": "Eigenanbau-Studie aus Hohenheim: 65 Prozent der Pflanzen hatten Blütenfäule",
+      "url": "https://www.hanf-magazin.com/wissenschaft/studien/eigenanbau-studie-aus-hohenheim-65-prozent-der-pflanzen-hatten-bluetenfaeule/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-04T14:00:00+00:00",
+      "collectedAt": "2026-12-04T18:08:29.600452+00:00",
+      "excerpt": "Gleiche Samen, gleiche Erde, gleiche Töpfe, und trotzdem kam bei jedem Gärtner etwas anderes heraus. Eine Studie der Universität Hohenheim hat den legalen Eigenanbau in Baden-Württemberg erstmals unter vergleichbaren…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d013e284c966f4a9021b.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-cannabisbluete-im-makro-am-unteren-rand-featured-84493.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "eab76a766b4c8de4f706775b1f21c9118502fc4da87768b43374f1a49df32401",
+        "sourceTitle": "Eigenanbau-Studie aus Hohenheim: 65 Prozent der Pflanzen hatten Blütenfäule",
+        "sourceExcerpt": "Gleiche Samen, gleiche Erde, gleiche Töpfe, und trotzdem kam bei jedem Gärtner etwas anderes heraus. Eine Studie der Universität Hohenheim hat den legalen Eigenanbau in Baden-Württemberg erstmals unter vergleichbaren…",
+        "title": "Étude sur la culture en propre à Hohenheim : 65 pour cent des plantes présentaient une pourriture des fleurs",
+        "excerpt": "Mêmes graines, même sol, même pots, et pourtant, chaque jardinier obtenait un résultat différent […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-04T18:08:34.888608+00:00"
+      }
+    },
     {
       "id": "0c1af71e08eaed7f958a",
       "title": "GOP-Controlled Senate Committee Announces Hearing On Chinese Role In U.S. Marijuana Market",
@@ -161,6 +306,25 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-04T13:31:03.825443+00:00"
       }
+    },
+    {
+      "id": "2d11a13d1b9990cd705a",
+      "title": "À New York, les arrestations liées au cannabis ont chuté de 95 % depuis la légalisation",
+      "url": "https://www.newsweed.fr/new-york-arrestations-cannabis-chute/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-04T10:52:36+00:00",
+      "collectedAt": "2026-12-04T18:08:29.600452+00:00",
+      "excerpt": "Longtemps considérée comme l’un des épicentres de la répression du cannabis aux États-Unis, New York a considérablement réduit le nombre d’interpellations liées à cette substance. Cinq ans après la légalisation du…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a68f689ce744cb9a3009.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/magasin-cannabis-new-york.jpg"
     },
     {
       "id": "3f98cdd2c995f702fe71",
@@ -692,9 +856,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 15,
-    "eligible": 15,
+    "available": 18,
+    "eligible": 18,
     "status": "ok",
-    "updatedAt": "2026-12-04T13:31:03.825443+00:00"
+    "updatedAt": "2026-12-04T18:08:34.888608+00:00"
   }
 }
