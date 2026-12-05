@@ -1,75 +1,178 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-04T18:08:29.600452+00:00",
-  "lastSuccess": "2026-12-04T18:08:29.600452+00:00",
-  "status": "ok",
+  "attemptedAt": "2026-12-05T09:08:00.311302+00:00",
+  "lastSuccess": "2026-12-05T09:08:00.311302+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
+      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-05T09:08:00.311302+00:00",
+      "error": "HTTP 415"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
+      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
+      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
+      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
+      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-04T18:08:29.600452+00:00"
+      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
     }
   ],
   "items": [
+    {
+      "id": "cf43962f353094d223ed",
+      "title": "Tabakersatz zum Selbstmischen: Was in den Mischungen von Nature of Spirit steckt",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/tabakersatz-zum-selbstmischen-was-in-den-mischungen-von-nature-of-spirit-steckt/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-05T07:00:00+00:00",
+      "collectedAt": "2026-12-05T09:08:00.311302+00:00",
+      "excerpt": "Zwei Kräutermischungen, vier CBD-Hanfmischungen und ein Rechner, der ausgibt, wie weit ein Beutel reicht. Was Nature of Spirit anbietet. Der Beitrag Tabakersatz zum Selbstmischen: Was in den Mischungen von Nature of…",
+      "topics": [
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f65e612478fb8c0e66ef.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/nature-of-spirit-extra-weich-kraeutermischung-querformat.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "f1780ab5c47e3a009e0e80300bdd06eb58511bc27ce072475fbf02aa0a8ebe0e",
+        "sourceTitle": "Tabakersatz zum Selbstmischen: Was in den Mischungen von Nature of Spirit steckt",
+        "sourceExcerpt": "Zwei Kräutermischungen, vier CBD-Hanfmischungen und ein Rechner, der ausgibt, wie weit ein Beutel reicht. Was Nature of Spirit anbietet. Der Beitrag Tabakersatz zum Selbstmischen: Was in den Mischungen von Nature of…",
+        "title": "Un remplacement pour les fumeurs souhaitant mélanger eux-mêmes : ce que contiennent les préparations de Nature of Spirit",
+        "excerpt": "Deux mélanges de herbes, quatre mélanges de chanvre à base de CBD et un calculateur qui indique combien de temps un sachet suffit. Ce que Nature of Spirit propose […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-05T09:08:04.310973+00:00"
+      }
+    },
+    {
+      "id": "19ac3fa8e289cf32b9b1",
+      "title": "GOP Lawmakers Push Trump To Support Delaying Hemp THC Product Ban For Another Year",
+      "url": "https://www.marijuanamoment.net/gop-lawmakers-push-trump-to-support-delaying-hemp-thc-product-ban-for-another-year/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-04T21:48:33+00:00",
+      "collectedAt": "2026-12-05T09:08:00.311302+00:00",
+      "excerpt": "As some hemp industry advocates and lawmakers are scrambling to include provisions to replace a ban on THC products derived from the plant with a new regulatory framework in a must-pass funding bill in the coming days…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-66c90e04d0ea822322a9.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cananbis-leaf-hand-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e7d9dc1874265500a1ec8897127ef3db7ee9873a665012656c7946966fcb73b4",
+        "sourceTitle": "GOP Lawmakers Push Trump To Support Delaying Hemp THC Product Ban For Another Year",
+        "sourceExcerpt": "As some hemp industry advocates and lawmakers are scrambling to include provisions to replace a ban on THC products derived from the plant with a new regulatory framework in a must-pass funding bill in the coming days…",
+        "title": "Les législateurs du GOP poussent Trump à soutenir le report de l'interdiction des produits à base de chanvre THC pour une autre année",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-05T09:08:04.310973+00:00"
+      }
+    },
+    {
+      "id": "df5d179b7148c60a670a",
+      "title": "Why Won’t VA Recognize Medical Cannabis’s Role In Treating Veterans’ Mental Health? (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/why-wont-va-recognize-medical-cannabiss-role-in-treating-veterans-mental-health-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-04T19:16:10+00:00",
+      "collectedAt": "2026-12-05T09:08:00.311302+00:00",
+      "excerpt": "“VA risks developing an increasingly sophisticated picture of cannabis-related problems without an equally sophisticated understanding of why veterans use cannabis.” By Sam Sussman, Veterans Action Council As cannabis…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-09ad368a3a89d8e17a27.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-hand-leaf-1-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "099cbd637213b8ef2fe4e7ffda45eec3e559ebd5fb03c5e84303eb67c2e22ec9",
+        "sourceTitle": "Why Won’t VA Recognize Medical Cannabis’s Role In Treating Veterans’ Mental Health? (Op-Ed)",
+        "sourceExcerpt": "“VA risks developing an increasingly sophisticated picture of cannabis-related problems without an equally sophisticated understanding of why veterans use cannabis.” By Sam Sussman, Veterans Action Council As cannabis…",
+        "title": "Pourquoi l’AV ne reconnaît-elle pas le rôle du cannabis médical dans le traitement de la santé mentale des vétérans?",
+        "excerpt": "\"VA risque de développer une image de plus en plus sophistiquée des problèmes liés au cannabis sans une compréhension tout aussi sophistiquée des raisons pour lesquelles les anciens combattants consomment du cannabis.\" […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-05T09:08:04.310973+00:00"
+      }
+    },
     {
       "id": "8cd7a35075131d333b6c",
       "title": "Indiana GOP Senator Announces Plan To Legalize Medical Marijuana Sales At Pharmacies",
@@ -11397,9 +11500,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 280,
-    "eligible": 280,
+    "available": 283,
+    "eligible": 283,
     "status": "ok",
-    "updatedAt": "2026-12-04T18:08:34.888608+00:00"
+    "updatedAt": "2026-12-05T09:08:04.310973+00:00"
   }
 }
