@@ -1,76 +1,145 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-05T09:08:00.311302+00:00",
-  "lastSuccess": "2026-12-05T09:08:00.311302+00:00",
-  "status": "partial",
+  "attemptedAt": "2026-12-05T13:14:40.489604+00:00",
+  "lastSuccess": "2026-12-05T13:14:40.489604+00:00",
+  "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-05T09:08:00.311302+00:00",
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
+      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
+      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
+      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
+      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-05T09:08:00.311302+00:00"
+      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
     }
   ],
   "items": [
+    {
+      "id": "9583132dbcc8cb32d48e",
+      "title": "Maine GOP Lawmaker Tells Feds To ‘Pound Sand’ Over Hemp THC Product Ban",
+      "url": "https://www.marijuanamoment.net/maine-gop-lawmaker-tells-feds-to-pound-sand-over-hemp-thc-product-ban/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-05T13:05:19+00:00",
+      "collectedAt": "2026-12-05T13:14:40.489604+00:00",
+      "excerpt": "“We’ve already told the federal government to pound sand when it comes to medical or adult use cannabis. So there’s no reason why we wouldn’t continue to do that with hemp.” By Emma Davis, Maine Morning Star As U.S.…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-35096b3062ea7362c1d1.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2023/07/20230725_192054-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "db863ccd92fb59f7f8ddbe3a11b9efa3300456a42a0ecd244fb633ca465843d7",
+        "sourceTitle": "Maine GOP Lawmaker Tells Feds To ‘Pound Sand’ Over Hemp THC Product Ban",
+        "sourceExcerpt": "“We’ve already told the federal government to pound sand when it comes to medical or adult use cannabis. So there’s no reason why we wouldn’t continue to do that with hemp.” By Emma Davis, Maine Morning Star As U.S.…",
+        "title": "Le législateur GOP du Maine dit aux autorités fédérales de «sabler» l'interdiction des produits à base de chanvre THC",
+        "excerpt": "« Nous avons déjà dit au gouvernement fédéral de sabrer dans le sable en ce qui concerne la consommation de cannabis à des fins médicales ou pour adultes. Il n’y a donc aucune raison pour que nous ne continuions pas à le faire avec du chanvre. » Par Emma Davis, Maine Morning Star As U.S […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-05T13:14:44.479159+00:00"
+      }
+    },
+    {
+      "id": "b7b9554cd130c4070b6a",
+      "title": "32 Jahre Hanf Museum Berlin: „Paradoxerweise hat uns die Teillegalisierung geschadet“",
+      "url": "https://www.hanf-magazin.com/termine/hanf-museum-berlin-32-jahre-portraet/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-05T10:00:00+00:00",
+      "collectedAt": "2026-12-05T13:14:40.489604+00:00",
+      "excerpt": "Das Hanf Museum Berlin wird 32 und zeigt erstmals die Replik des Eisleben-Fossils. Vorstand Ferdinand Siebert über schwindendes Ehrenamt, Besucher auf Einkaufstour und eine Plastikdose als Lieblingsstück. Der Beitrag 32…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c657f93bb89c3ef26bed.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hanf-museum-berlin-fossil-replik-eisleben.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "1ed192c6f08988ee2bd1f391e85c6ecab7016f7db59bcae86de951902a94d506",
+        "sourceTitle": "32 Jahre Hanf Museum Berlin: „Paradoxerweise hat uns die Teillegalisierung geschadet“",
+        "sourceExcerpt": "Das Hanf Museum Berlin wird 32 und zeigt erstmals die Replik des Eisleben-Fossils. Vorstand Ferdinand Siebert über schwindendes Ehrenamt, Besucher auf Einkaufstour und eine Plastikdose als Lieblingsstück. Der Beitrag 32…",
+        "title": "32 ans du Musée du chanvre à Berlin : « Paradoxalement, la partiale légalisation nous a préjudiciable »",
+        "excerpt": "Le Musée du chanvre à Berlin fêtera ses 32 ans et présentera pour la première fois la réplique du fossile d'Eisleben. Le président Ferdinand Siebert parle d'un service public en déclin, de visiteurs en quête d'achats et d'une boîte en plastique comme pièce préférée […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-05T13:14:44.479159+00:00"
+      }
+    },
     {
       "id": "cf43962f353094d223ed",
       "title": "Tabakersatz zum Selbstmischen: Was in den Mischungen von Nature of Spirit steckt",
@@ -437,9 +506,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 8,
-    "eligible": 8,
+    "available": 10,
+    "eligible": 10,
     "status": "ok",
-    "updatedAt": "2026-12-05T09:08:04.310973+00:00"
+    "updatedAt": "2026-12-05T13:14:44.479159+00:00"
   }
 }
