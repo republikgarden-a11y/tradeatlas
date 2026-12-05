@@ -1,75 +1,142 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-05T13:14:40.489604+00:00",
-  "lastSuccess": "2026-12-05T13:14:40.489604+00:00",
+  "attemptedAt": "2026-12-05T17:54:45.341114+00:00",
+  "lastSuccess": "2026-12-05T17:54:45.341114+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-05T17:54:45.341114+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
+      "checkedAt": "2026-12-05T17:54:45.341114+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 10,
-      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
+      "count": 9,
+      "checkedAt": "2026-12-05T17:54:45.341114+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
+      "checkedAt": "2026-12-05T17:54:45.341114+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
+      "checkedAt": "2026-12-05T17:54:45.341114+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
+      "checkedAt": "2026-12-05T17:54:45.341114+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
+      "checkedAt": "2026-12-05T17:54:45.341114+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
+      "checkedAt": "2026-12-05T17:54:45.341114+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-05T13:14:40.489604+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-05T17:54:45.341114+00:00"
     }
   ],
   "items": [
+    {
+      "id": "a9a6a17d3badb38a0584",
+      "title": "Company That Controls More Than A Quarter Of Missouri Marijuana Dispensaries Pushes Back On ‘Cartel’ Accusations",
+      "url": "https://www.marijuanamoment.net/company-that-controls-more-than-a-quarter-of-missouri-marijuana-dispensaries-pushes-back-on-cartel-accusations/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-05T17:43:08+00:00",
+      "collectedAt": "2026-12-05T17:54:45.341114+00:00",
+      "excerpt": "“They call it our cartel. I call it a business structure.” By Rebecca Rivas, Missouri Independent Missouri’s constitution limits how many marijuana dispensaries a single company can own. But state cannabis regulators…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e8cef5c49c8490013b31.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/10/Screen-Shot-2019-10-22-at-5.55.51-PM-e1619029489171.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4c2db084dc04c4d5db401436df5dfbee1cae592b1ec63f9dff90fd707d545c29",
+        "sourceTitle": "Company That Controls More Than A Quarter Of Missouri Marijuana Dispensaries Pushes Back On ‘Cartel’ Accusations",
+        "sourceExcerpt": "“They call it our cartel. I call it a business structure.” By Rebecca Rivas, Missouri Independent Missouri’s constitution limits how many marijuana dispensaries a single company can own. But state cannabis regulators…",
+        "title": "Une entreprise qui contrôle plus d’un quart des dispensaires de marijuana du Missouri repousse les accusations de « cartel »",
+        "excerpt": "Par Rebecca Rivas, la constitution de Missouri Independent Missouri limite le nombre de dispensaires de marijuana qu’une seule entreprise peut posséder […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-05T17:54:48.663291+00:00"
+      }
+    },
+    {
+      "id": "3688852b142700f0c4bb",
+      "title": "273,5 Kilogramm und kein Testat: Maltas Cannabisbehörde legt erste Zahlen vor",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/273-5-kilogramm-und-kein-testat-maltas-cannabisbehoerde-legt-erste-zahlen-vor/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-05T14:00:00+00:00",
+      "collectedAt": "2026-12-05T17:54:45.341114+00:00",
+      "excerpt": "Fast fünf Jahre nach der Legalisierung liegen aus Malta erstmals offizielle Zahlen zum legalen Cannabis vor. Im Jahr 2024 gaben die Vereine im Land 273,5 Kilogramm ab, die Mitglieder kauften im Schnitt nur 18 Gramm im…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e3c595150e5d37a5599f.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-getrocknete-cannabisbluete-im-makro-auf-h-featured-84483.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "0b13abedf786c00b509e81f27a2e2503410db182940f7da3cd98afbbeb0309b4",
+        "sourceTitle": "273,5 Kilogramm und kein Testat: Maltas Cannabisbehörde legt erste Zahlen vor",
+        "sourceExcerpt": "Fast fünf Jahre nach der Legalisierung liegen aus Malta erstmals offizielle Zahlen zum legalen Cannabis vor. Im Jahr 2024 gaben die Vereine im Land 273,5 Kilogramm ab, die Mitglieder kauften im Schnitt nur 18 Gramm im…",
+        "title": "273,5 kilogrammes et pas de testat : la direction du cannabis de Malte publie ses premiers chiffres",
+        "excerpt": "Presque cinq ans après la légalisation, les premiers chiffres officiels sur le cannabis légal en Malte sont enfin disponibles […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-05T17:54:48.663291+00:00"
+      }
+    },
     {
       "id": "9583132dbcc8cb32d48e",
       "title": "Maine GOP Lawmaker Tells Feds To ‘Pound Sand’ Over Hemp THC Product Ban",
@@ -506,9 +573,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 10,
-    "eligible": 10,
+    "available": 12,
+    "eligible": 12,
     "status": "ok",
-    "updatedAt": "2026-12-05T13:14:44.479159+00:00"
+    "updatedAt": "2026-12-05T17:54:48.663291+00:00"
   }
 }
