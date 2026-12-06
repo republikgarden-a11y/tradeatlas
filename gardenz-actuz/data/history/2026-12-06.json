@@ -1,75 +1,97 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-06T09:06:20.837867+00:00",
-  "lastSuccess": "2026-12-06T09:06:20.837867+00:00",
+  "attemptedAt": "2026-12-06T13:09:54.331788+00:00",
+  "lastSuccess": "2026-12-06T13:09:54.331788+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-06T09:06:20.837867+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-06T13:09:54.331788+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-06T09:06:20.837867+00:00"
+      "checkedAt": "2026-12-06T13:09:54.331788+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 8,
-      "checkedAt": "2026-12-06T09:06:20.837867+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-06T13:09:54.331788+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-06T09:06:20.837867+00:00"
+      "checkedAt": "2026-12-06T13:09:54.331788+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-06T09:06:20.837867+00:00"
+      "checkedAt": "2026-12-06T13:09:54.331788+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-06T09:06:20.837867+00:00"
+      "checkedAt": "2026-12-06T13:09:54.331788+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-06T09:06:20.837867+00:00"
+      "checkedAt": "2026-12-06T13:09:54.331788+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-06T09:06:20.837867+00:00"
+      "checkedAt": "2026-12-06T13:09:54.331788+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-06T09:06:20.837867+00:00"
+      "checkedAt": "2026-12-06T13:09:54.331788+00:00"
     }
   ],
   "items": [
+    {
+      "id": "e98f581d69f7b4735f16",
+      "title": "Malte dévoile les premiers chiffres de son cannabis légal : 273,5 kilos en un an",
+      "url": "https://lecannabiste.com/malte-devoile-les-premiers-chiffres-de-son-cannabis-legal-2735-kilos-en-un-an/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-06T10:10:00+00:00",
+      "collectedAt": "2026-12-06T13:09:54.331788+00:00",
+      "excerpt": "Les premiers rapports officiels de l'autorité maltaise du cannabis livrent 273,5 kilos distribués en 2024, mais des comptes déposés en retard et non certifiés par les auditeurs.",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Économie",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-87aa41c3b589fc83cfaf.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/cannabis-mediterranee.webp"
+    },
     {
       "id": "b006bd61effad97fd7e3",
       "title": "Zwei Samen aus dem Späti: Wie Oded Levran das erste Jahr der Legalisierung fotografiert hat",
@@ -271,6 +293,6 @@
     "available": 5,
     "eligible": 5,
     "status": "ok",
-    "updatedAt": "2026-12-06T09:06:25.299029+00:00"
+    "updatedAt": "2026-12-06T13:09:58.269224+00:00"
   }
 }
