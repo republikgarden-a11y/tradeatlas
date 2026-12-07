@@ -1,0 +1,262 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-07T09:42:13.134985+00:00",
+  "lastSuccess": "2026-12-07T09:42:13.134985+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 3,
+      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 3,
+      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 5,
+      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "50a1eb942df580cdc845",
+      "title": "Despite challenges, EU emerges as likely world leader in growing hemp for fiber",
+      "url": "https://hemptoday.net/despite-challenges-eu-emerges-as-likely-world-leader-in-growing-hemp-for-fiber/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T09:17:19+00:00",
+      "collectedAt": "2026-12-07T09:42:13.134985+00:00",
+      "excerpt": "European Union farmers grew fiber hemp on nearly 38,000 hectares in 2025, up about 84% from a decade earlier, according to a new report. The European Parliamentary Research Service briefing, […]",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f37c81eb41019cbd8ff1.png",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Global-fiber-leaders.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "23a9a901041ead100771c86597044bc969b4c389156af62a934218552a8d5878",
+        "sourceTitle": "Despite challenges, EU emerges as likely world leader in growing hemp for fiber",
+        "sourceExcerpt": "European Union farmers grew fiber hemp on nearly 38,000 hectares in 2025, up about 84% from a decade earlier, according to a new report. The European Parliamentary Research Service briefing, […]",
+        "title": "Malgré les défis, l'UE émerge en tant que leader mondial probable dans la culture du chanvre pour la fibre",
+        "excerpt": "Les agriculteurs de l'Union européenne ont cultivé du chanvre fibreux sur près de 38 000 hectares en 2025, en hausse d'environ 84% par rapport à une décennie plus tôt, selon un nouveau rapport […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T09:42:16.760650+00:00"
+      }
+    },
+    {
+      "id": "6aa35a3d23daedd7dfbe",
+      "title": "Cannabis après 50 ans : les chutes en hausse de 37 % aux urgences",
+      "url": "https://lecannabiste.com/cannabis-apres-50-ans-les-chutes-en-hausse-de-37-aux-urgences/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-07T07:41:00+00:00",
+      "collectedAt": "2026-12-07T09:42:13.134985+00:00",
+      "excerpt": "Chez 3,2 millions d'adultes de l'Ontario, un passage aux urgences lié au cannabis est associé à un risque de chute majoré de 37 % après 50 ans.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-20983bb499bf4088f8d0.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/chute-senior-domicile.webp"
+    },
+    {
+      "id": "ff5b1e46fb6f95b794a6",
+      "title": "Hydroponik im Cannabis Social Club: Wie HydraMax den Anbau effizienter, planbarer und ertragreicher macht",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/hydroponik-im-cannabis-social-club-wie-hydramax-den-anbau-effizienter-planbarer-und-ertragreicher-macht/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-07T07:00:00+00:00",
+      "collectedAt": "2026-12-07T09:42:13.134985+00:00",
+      "excerpt": "Anzeige. Hydroponik statt Erde: Green Cult stellt die HydraMax RDWC-Systeme vor und zeigt am Beispiel von HydraMax PRO, wie ein Grow im Maßstab einer Anbauvereinigung abläuft. Der Beitrag Hydroponik im Cannabis Social…",
+      "topics": [
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-fe45652143a30004c034.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/green-cult-hydramax-anbauvereinigung.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "103b0aa3700c99907b215554b0f4f64a034dd193f4f1dbef775cf428379a8836",
+        "sourceTitle": "Hydroponik im Cannabis Social Club: Wie HydraMax den Anbau effizienter, planbarer und ertragreicher macht",
+        "sourceExcerpt": "Anzeige. Hydroponik statt Erde: Green Cult stellt die HydraMax RDWC-Systeme vor und zeigt am Beispiel von HydraMax PRO, wie ein Grow im Maßstab einer Anbauvereinigung abläuft. Der Beitrag Hydroponik im Cannabis Social…",
+        "title": "Hydroponie au Cannabis Social Club : comment HydraMax rend l'agriculture plus efficace, prévisible et productive",
+        "excerpt": "Publicité. Hydroponie au lieu de terre : Green Cult présente les systèmes HydraMax RDWC et montre, à l'exemple de HydraMax PRO, comment un culture peut se dérouler à l'échelle d'une association de culture […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-07T09:42:16.760650+00:00"
+      }
+    },
+    {
+      "id": "67e801e0d0e0a2ca743f",
+      "title": "South Carolina Lawmakers Disagree Over Banning Hemp Products Or Keeping Them Legal",
+      "url": "https://www.marijuanamoment.net/south-carolina-lawmakers-disagree-over-banning-hemp-products-or-keeping-them-legal/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-06T15:23:22+00:00",
+      "collectedAt": "2026-12-06T17:53:58.816951+00:00",
+      "excerpt": "“People have the ability to choose, and they have chosen with their wallet, their pocketbook. This is something that they enjoy.” By Katharine Wilson, South Carolina Daily Gazette Across South Carolina, where marijuana…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1547b06d018ff29739f6.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/esteban-lopez-234022-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "00ce480122b8d1a174aa00d129bf12cdb686c0704bb6e4dfabf27e236e9c9bd8",
+        "sourceTitle": "South Carolina Lawmakers Disagree Over Banning Hemp Products Or Keeping Them Legal",
+        "sourceExcerpt": "“People have the ability to choose, and they have chosen with their wallet, their pocketbook. This is something that they enjoy.” By Katharine Wilson, South Carolina Daily Gazette Across South Carolina, where marijuana…",
+        "title": "Les législateurs de Caroline du Sud ne sont pas d'accord sur l'interdiction des produits de chanvre ou leur maintien légal",
+        "excerpt": "« Les gens ont la possibilité de choisir, et ils ont choisi avec leur portefeuille, leur portefeuille. C’est quelque chose qu’ils aiment. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-06T17:54:01.782831+00:00"
+      }
+    },
+    {
+      "id": "b3a8c6baef104c442b31",
+      "title": "Super Boof XL Auto von Sweet Seeds: Anbaudaten, Genetik und was die Zahlen hergeben",
+      "url": "https://www.hanf-magazin.com/growing/strains/sweet-seeds-super-boof-xl-auto-sortenprofil-anbaudaten/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-06T14:00:00+00:00",
+      "collectedAt": "2026-12-06T17:53:58.816951+00:00",
+      "excerpt": "Sweet Seeds gibt fuer die neue Super Boof XL Auto acht Wochen vom Keimen bis zur Ernte an. Was die Anbaudaten hergeben und wo die Grenzen liegen. Der Beitrag Super Boof XL Auto von Sweet Seeds: Anbaudaten, Genetik und…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6f2870cafe4d9a4f65ad.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/sweet-seeds-super-boof-xl-auto-sortenportraet-v3.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "4cfa88ee4e60cf042e2f5c045938969f6e0ae2b684e50e88ed1bd6d92bf83159",
+        "sourceTitle": "Super Boof XL Auto von Sweet Seeds: Anbaudaten, Genetik und was die Zahlen hergeben",
+        "sourceExcerpt": "Sweet Seeds gibt fuer die neue Super Boof XL Auto acht Wochen vom Keimen bis zur Ernte an. Was die Anbaudaten hergeben und wo die Grenzen liegen. Der Beitrag Super Boof XL Auto von Sweet Seeds: Anbaudaten, Genetik und…",
+        "title": "Super Boof XL Auto de Sweet Seeds : données de culture, génétique et ce que les chiffres révèlent",
+        "excerpt": "Sweet Seeds indique pour la nouvelle variété Super Boof XL Auto une période de huit semaines allant de la semence à la récolte. Ce que les données de culture révèlent et où se situent les limites […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-06T17:54:01.782831+00:00"
+      }
+    },
+    {
+      "id": "e98f581d69f7b4735f16",
+      "title": "Malte dévoile les premiers chiffres de son cannabis légal : 273,5 kilos en un an",
+      "url": "https://lecannabiste.com/malte-devoile-les-premiers-chiffres-de-son-cannabis-legal-2735-kilos-en-un-an/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-06T10:10:00+00:00",
+      "collectedAt": "2026-12-06T13:09:54.331788+00:00",
+      "excerpt": "Les premiers rapports officiels de l'autorité maltaise du cannabis livrent 273,5 kilos distribués en 2024, mais des comptes déposés en retard et non certifiés par les auditeurs.",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Économie",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-87aa41c3b589fc83cfaf.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/cannabis-mediterranee.webp"
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-07",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 4,
+    "eligible": 4,
+    "status": "ok",
+    "updatedAt": "2026-12-07T09:42:16.760650+00:00"
+  }
+}
