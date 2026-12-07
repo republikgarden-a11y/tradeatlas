@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-07T09:42:13.134985+00:00",
-  "lastSuccess": "2026-12-07T09:42:13.134985+00:00",
+  "attemptedAt": "2026-12-07T13:32:06.439326+00:00",
+  "lastSuccess": "2026-12-07T13:32:06.439326+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,168 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-07T09:42:13.134985+00:00"
+      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
     }
   ],
   "items": [
+    {
+      "id": "bf6c0a1bdfa1d8605fbb",
+      "title": "These States Are The Most Likely To Legalize Marijuana In 2027",
+      "url": "https://www.marijuanamoment.net/these-states-are-the-most-likely-to-legalize-marijuana-in-2027/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T12:49:10+00:00",
+      "collectedAt": "2026-12-07T13:32:06.439326+00:00",
+      "excerpt": "No state has legalized recreational marijuana since 2023, but advocates are feeling hopeful that they can notch some key wins in 2027 following this year’s midterm elections in which Democrats took control of several…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-66c90e04d0ea822322a9.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cananbis-leaf-hand-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d1ac6baae59b7d196c4a1b4f77cc4491cab8aba9684332485c4c6ea87ac56862",
+        "sourceTitle": "These States Are The Most Likely To Legalize Marijuana In 2027",
+        "sourceExcerpt": "No state has legalized recreational marijuana since 2023, but advocates are feeling hopeful that they can notch some key wins in 2027 following this year’s midterm elections in which Democrats took control of several…",
+        "title": "Ces États sont les plus susceptibles de légaliser la marijuana en 2027",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T13:32:08.542166+00:00"
+      }
+    },
+    {
+      "id": "88ee207452dde2751c66",
+      "title": "Lawmakers scramble as hemp ban deadline approaches this week (Newsletter: December 7, 2026)",
+      "url": "https://www.marijuanamoment.net/lawmakers-scramble-as-hemp-ban-deadline-approaches-this-week-newsletter-december-7-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T11:12:31+00:00",
+      "collectedAt": "2026-12-07T13:32:06.439326+00:00",
+      "excerpt": "Senate hearing on China & cannabis; IN medical marijuana plan; VA & cannabis op-ed; ME & SC lawmakers talk federal hemp ban Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-71063d8c6d7316e9d11e.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-9-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d421ba78a184129899c3ca4b4419f96b49550252ac415bc79d1f30df6c8090d6",
+        "sourceTitle": "Lawmakers scramble as hemp ban deadline approaches this week (Newsletter: December 7, 2026)",
+        "sourceExcerpt": "Senate hearing on China & cannabis; IN medical marijuana plan; VA & cannabis op-ed; ME & SC lawmakers talk federal hemp ban Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s…",
+        "title": "Les législateurs se bousculent à l'approche de la date limite d'interdiction du chanvre cette semaine (Newsletter: 7 décembre 2026)",
+        "excerpt": "Audition du Sénat sur la Chine et le cannabis; IN plan de marijuana médicale; VA & cannabis op-ed; ME & SC législateurs parlent de l'interdiction fédérale du chanvre Inscrivez-vous pour recevoir la newsletter de Marijuana Moment dans votre boîte de réception tous les matins de la semaine […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T13:32:08.542166+00:00"
+      }
+    },
+    {
+      "id": "47fa51ba50b244071b7d",
+      "title": "From UK Success to German Scale: How Releaf Is Building a Local Medical Cannabis Market",
+      "url": "https://businessofcannabis.com/from-uk-success-to-german-scale-how-releaf-is-building-a-local-medical-cannabis/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-07T10:45:37+00:00",
+      "collectedAt": "2026-12-07T13:32:06.439326+00:00",
+      "excerpt": "We spoke with Releaf's Country Manager, Germany, to discuss whether success in the UK can translate into success in Germany.",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3d2490827c868c52813e.jpg",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/c9ee5911-348e-4b4d-a5ad-ef08309db8a5/mxd598rp-nicolas-peyrol-l2VmsBG8nPE-unsplash.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "5ff5044475ce6dd690c788f5d58a067c8aacf16e97353d955acc13ca5ed1b5bf",
+        "sourceTitle": "From UK Success to German Scale: How Releaf Is Building a Local Medical Cannabis Market",
+        "sourceExcerpt": "We spoke with Releaf's Country Manager, Germany, to discuss whether success in the UK can translate into success in Germany.",
+        "title": "Du succès du Royaume-Uni à l'échelle allemande: comment Releaf construit un marché local du cannabis médical",
+        "excerpt": "Nous avons discuté avec le Country Manager de Releaf, Allemagne, pour savoir si le succès au Royaume-Uni peut se traduire par le succès en Allemagne.",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T13:32:08.542166+00:00"
+      }
+    },
     {
       "id": "50a1eb942df580cdc845",
       "title": "Despite challenges, EU emerges as likely world leader in growing hemp for fiber",
@@ -11865,9 +11967,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 292,
-    "eligible": 292,
+    "available": 295,
+    "eligible": 295,
     "status": "ok",
-    "updatedAt": "2026-12-07T09:42:16.760650+00:00"
+    "updatedAt": "2026-12-07T13:32:08.542166+00:00"
   }
 }
