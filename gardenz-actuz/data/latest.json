@@ -1,75 +1,352 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-07T13:32:06.439326+00:00",
-  "lastSuccess": "2026-12-07T13:32:06.439326+00:00",
+  "attemptedAt": "2026-12-07T18:10:42.623192+00:00",
+  "lastSuccess": "2026-12-07T18:10:42.623192+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
+      "count": 7,
+      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
+      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
+      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
+      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
+      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-07T13:32:06.439326+00:00"
+      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
     }
   ],
   "items": [
+    {
+      "id": "64c4e63ccc467215571b",
+      "title": "DEA’s Marijuana Rescheduling Process Is Charting A Path Toward Corporate Market Capture (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/deas-marijuana-rescheduling-process-is-charting-a-path-toward-corporate-market-capture-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T18:09:19+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "“Without an urgent change in direction, small businesses, patients, consumers and even the basic coherence of state-legal markets will bear the cost.” By Ross Gordon and Geoffrey Pizzutillo, National Craft Cannabis…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-27e2bed8d0ff9aa6533f.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-leaf-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ea56a31f7b9d3d85084e08b58780b19a3616067c58543ff58c6b06984c1fea51",
+        "sourceTitle": "DEA’s Marijuana Rescheduling Process Is Charting A Path Toward Corporate Market Capture (Op-Ed)",
+        "sourceExcerpt": "“Without an urgent change in direction, small businesses, patients, consumers and even the basic coherence of state-legal markets will bear the cost.” By Ross Gordon and Geoffrey Pizzutillo, National Craft Cannabis…",
+        "title": "Le processus de rééchelonnement de la marijuana de la DEA trace la voie vers la capture du marché des entreprises (Tribune)",
+        "excerpt": "« Sans un changement urgent de direction, les petites entreprises, les patients, les consommateurs et même la cohérence fondamentale des marchés légaux de l’État en supporteront le coût. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T18:10:48.472744+00:00"
+      }
+    },
+    {
+      "id": "462377e01cb0f44ad31c",
+      "title": "Fumer du cannabis classé comme « probablement cancérigène » par l’OMS : ce qu’en dit réellement la science",
+      "url": "https://www.newsweed.fr/fumer-cannabis-probablement-cancerigene-oms/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-07T16:54:08+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "Le 4 décembre, le Centre international de recherche sur le cancer (CIRC), l’organisme de recherche sur le cancer de l’ Organisation mondiale de la Santé (OMS) , a classé la consommation de cannabis par voie fumée comme…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6ae3fcddd15d7b0710df.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/combustion-cannabis-cancer.jpg"
+    },
+    {
+      "id": "d7d6bdce6148d509e495",
+      "title": "New Farm Bill Agreement In Congress Would Change Rules For Hemp Crop Testing And Industry Participation",
+      "url": "https://www.marijuanamoment.net/new-farm-bill-agreement-in-congress-would-change-rules-for-hemp-crop-testing-and-industry-participation/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T16:48:18+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "Congressional leaders have unveiled large-scale agricultural legislation that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp as stakeholders continue to wait to find out…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-fe0c81f79fbe10176871.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/Wild-Creek-Visit_Max-Jackson_ILCE-7RM3_0014.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0f92daeaec23dce20d76ad31a20e41c83097af2377a760e41cc3c861a4d4424c",
+        "sourceTitle": "New Farm Bill Agreement In Congress Would Change Rules For Hemp Crop Testing And Industry Participation",
+        "sourceExcerpt": "Congressional leaders have unveiled large-scale agricultural legislation that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp as stakeholders continue to wait to find out…",
+        "title": "Un nouvel accord sur le projet de loi agricole au Congrès modifierait les règles relatives aux tests de récolte de chanvre et à la participation de l'industrie",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T18:10:48.472744+00:00"
+      }
+    },
+    {
+      "id": "7a42fdd3eb108275254a",
+      "title": "Pennsylvania Senate Creates New Marijuana-Focused Committee Chaired By Legalization Supporter",
+      "url": "https://www.marijuanamoment.net/pennsylvania-senate-creates-new-marijuana-focused-committee-chaired-by-legalization-supporter/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T15:43:56+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "Pennsylvania’s incoming Senate Democratic majority is moving to create a new committee focused on cannabis, alcohol and tobacco as lawmakers prepare to launch a push to legalize marijuana under the party’s first…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-cf8fcffb34f18e7448fa.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-hand-leaf-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d0d959355b87df9168a2d155e1ad53e067d93d1908b23c4155b8ce1cba65da5a",
+        "sourceTitle": "Pennsylvania Senate Creates New Marijuana-Focused Committee Chaired By Legalization Supporter",
+        "sourceExcerpt": "Pennsylvania’s incoming Senate Democratic majority is moving to create a new committee focused on cannabis, alcohol and tobacco as lawmakers prepare to launch a push to legalize marijuana under the party’s first…",
+        "title": "Le Sénat de Pennsylvanie crée un nouveau comité axé sur la marijuana présidé par un partisan de la légalisation",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T18:10:48.472744+00:00"
+      }
+    },
+    {
+      "id": "af035916fa0dc4316d13",
+      "title": "Lawmakers Appeal for Trump to Delay This Week’s Federal Hemp Crackdown",
+      "url": "https://ganjapreneur.com/lawmakers-appeal-for-trump-to-delay-this-weeks-federal-hemp-crackdown/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T15:25:07+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "Sen. Rand Paul (R-KY) and Rep. James Comer (R-KY) asked President Trump in a joint letter to delay the federal hemp restrictions scheduled to take effect later this week and shutter the country’s $38 billion hemp…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-0925b44a922c1a422dde.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/fed-decrim.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9d53f593676096b2b48d66bc8c2f0356bf20179b2413611cc4ffc1085ac93995",
+        "sourceTitle": "Lawmakers Appeal for Trump to Delay This Week’s Federal Hemp Crackdown",
+        "sourceExcerpt": "Sen. Rand Paul (R-KY) and Rep. James Comer (R-KY) asked President Trump in a joint letter to delay the federal hemp restrictions scheduled to take effect later this week and shutter the country’s $38 billion hemp…",
+        "title": "Les législateurs appellent Trump à retarder la répression fédérale du chanvre cette semaine",
+        "excerpt": "Le sénateur Rand Paul (R-KY) et Rep […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T18:10:48.472744+00:00"
+      }
+    },
+    {
+      "id": "afebbdf7e3a773c13676",
+      "title": "Indiana Cannabis Legalization Petition Collects Over 35,000 Signatures",
+      "url": "https://ganjapreneur.com/indiana-cannabis-legalization-petition-collects-over-35000-signatures/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T15:24:58+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "The Change.org petition urging Indiana state lawmakers to enact medical and adult-use cannabis reforms next year has gathered more than 35,000 signatures, including nearly 8,000 new signatures in the past five days. The…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c00cb9e1f4b881617597.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/02/signatures.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "16e2c79a26b7f641c7d2476617aa0c997ddbc2f51503f21857bfbb6ffab075e9",
+        "sourceTitle": "Indiana Cannabis Legalization Petition Collects Over 35,000 Signatures",
+        "sourceExcerpt": "The Change.org petition urging Indiana state lawmakers to enact medical and adult-use cannabis reforms next year has gathered more than 35,000 signatures, including nearly 8,000 new signatures in the past five days. The…",
+        "title": "Une pétition pour la légalisation du cannabis en Indiana recueille plus de 35 000 signatures",
+        "excerpt": "La pétition Change.org exhortant les législateurs de l’État de l’Indiana à adopter des réformes médicales et à l’usage du cannabis par les adultes l’année prochaine a recueilli plus de 35 000 signatures, dont près de 8 000 nouvelles signatures au cours des cinq derniers jours […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T18:10:48.472744+00:00"
+      }
+    },
+    {
+      "id": "213dc17191335216cd54",
+      "title": "Cochrane-Review zu Cannabis bei Insomnie: 9 Studien, kaum belastbarer Nutzen",
+      "url": "https://www.hanf-magazin.com/wissenschaft/studien/cochrane-review-zu-cannabis-bei-insomnie-9-studien-kaum-belastbarer-nutzen/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "Hilft Medizinalcannabis Menschen, die nicht schlafen können? Ein neues Cochrane-Review hat dazu alle verfügbaren randomisierten Studien ausgewertet und kommt zu einem ernüchternden Ergebnis. Ein klinisch relevanter…",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-92b04860666a7e099175.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-makroaufnahme-von-cannabistrichomen-auf-featured-84046.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "c065adff7a82f8c8b4e27a69c7ae8abb6ff268e3686c708de6bfac75a2703478",
+        "sourceTitle": "Cochrane-Review zu Cannabis bei Insomnie: 9 Studien, kaum belastbarer Nutzen",
+        "sourceExcerpt": "Hilft Medizinalcannabis Menschen, die nicht schlafen können? Ein neues Cochrane-Review hat dazu alle verfügbaren randomisierten Studien ausgewertet und kommt zu einem ernüchternden Ergebnis. Ein klinisch relevanter…",
+        "title": "Revue Cochrane sur le cannabis pour l'insomnie : 9 études, bénéfice presque non vérifiable",
+        "excerpt": "Aide le cannabis médical les personnes qui ne dorment pas ? Un nouveau revue Cochrane a analysé toutes les études randomisées disponibles et arrive à un résultat décevant […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-07T18:10:48.472744+00:00"
+      }
+    },
+    {
+      "id": "adbd397eeca3737a8c07",
+      "title": "North Carolina Governor Says Plan For State-Run Marijuana Dispensaries Is Best Way To Protect Health And Safety",
+      "url": "https://www.marijuanamoment.net/north-carolina-governor-says-plan-for-state-run-marijuana-dispensaries-is-best-way-to-protect-health-and-safety/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T13:49:55+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "North Carolina’s governor is explaining his support for legalizing marijuana through a system of state-controlled stores. Gov. Josh Stein (D) discussed cannabis in an interview with The Hometown Holler that was posted…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b36b1358cc8279ff2494.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/cannabis-1382955_1920-e1545996165732.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e931d731e2055695f97973a49b42641fd27e314a57d4cf54391218583377e9bc",
+        "sourceTitle": "North Carolina Governor Says Plan For State-Run Marijuana Dispensaries Is Best Way To Protect Health And Safety",
+        "sourceExcerpt": "North Carolina’s governor is explaining his support for legalizing marijuana through a system of state-controlled stores. Gov. Josh Stein (D) discussed cannabis in an interview with The Hometown Holler that was posted…",
+        "title": "Le gouverneur de Caroline du Nord dit que le plan pour les dispensaires de marijuana gérés par l'État est le meilleur moyen de protéger la santé et la sécurité",
+        "excerpt": "Le gouverneur de la Caroline du Nord explique son soutien à la légalisation de la marijuana par le biais d’un système de magasins contrôlés par l’État […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-07T18:10:48.472744+00:00"
+      }
+    },
+    {
+      "id": "13ffa5f548597705c5ed",
+      "title": "Bonbons au THC : comment leur retrait a fait disparaître 68% des ventes en ligne",
+      "url": "https://www.newsweed.fr/bonbons-thc-retrait-ventes-ligne/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-07T13:05:49+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "Les gummies au THC représentaient 68% du chiffre d'affaires en ligne de Le Green Spot avant leur retrait du marché français. L'expérience de l'enseigne, à l'image de nombreuses autres, soulève une question plus large…",
+      "topics": [
+        "CBD & molécules",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6c8f574c1ca3a0d73f2b.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/green-spot.jpg"
+    },
     {
       "id": "bf6c0a1bdfa1d8605fbb",
       "title": "These States Are The Most Likely To Legalize Marijuana In 2027",
@@ -171,6 +448,27 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-07T13:32:08.542166+00:00"
       }
+    },
+    {
+      "id": "8e215f7412eb3c35a15f",
+      "title": "Interdiction du chanvre aux États-Unis : un projet de loi pour sauver le secteur, mais pas ses fleurs",
+      "url": "https://www.newsweed.fr/interdiction-chanvre-etats-unis-projet-loi-fleurs/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-07T10:26:35+00:00",
+      "collectedAt": "2026-12-07T18:10:42.623192+00:00",
+      "excerpt": "Les efforts législatifs visant à sauver l’industrie américaine du chanvre de l’interdiction fédérale pourraient finalement conduire à la disparition de l’un de ses produits les plus emblématiques : la fleur de Cannabis.…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c9543d4ef4f7159e0e2c.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/interdiction-chanvre-etats-unis.jpg"
     },
     {
       "id": "50a1eb942df580cdc845",
@@ -11967,9 +12265,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 295,
-    "eligible": 295,
+    "available": 302,
+    "eligible": 302,
     "status": "ok",
-    "updatedAt": "2026-12-07T13:32:08.542166+00:00"
+    "updatedAt": "2026-12-07T18:10:48.472744+00:00"
   }
 }
