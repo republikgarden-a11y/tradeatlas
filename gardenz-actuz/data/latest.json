@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-08T09:26:42.894945+00:00",
-  "lastSuccess": "2026-12-08T09:26:42.894945+00:00",
+  "attemptedAt": "2026-12-08T13:29:58.031187+00:00",
+  "lastSuccess": "2026-12-08T13:29:58.031187+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,305 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
+      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 9,
-      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
+      "count": 10,
+      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
+      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
+      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
+      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
     }
   ],
   "items": [
+    {
+      "id": "62f8210b81f32f535a8f",
+      "title": "New Bipartisan Hemp Bill Adds Veterans-Focused Cannabinoid Therapy Program",
+      "url": "https://www.marijuanamoment.net/new-bipartisan-hemp-bill-adds-veterans-focused-cannabinoid-therapy-program/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T13:17:07+00:00",
+      "collectedAt": "2026-12-08T13:29:58.031187+00:00",
+      "excerpt": "A bipartisan pair of lawmakers has filed a new bill to provide a regulatory structure for hemp as industry stakeholders scramble to convince Congress to call off the federal ban on THC products derived from the crop…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c148b11cb6db0cdfdc17.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/hemp-plant-3661210_1920.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4dd62b52f958c02252551ba8fff80370f1a168b90b730fa5686a82187c0aefbb",
+        "sourceTitle": "New Bipartisan Hemp Bill Adds Veterans-Focused Cannabinoid Therapy Program",
+        "sourceExcerpt": "A bipartisan pair of lawmakers has filed a new bill to provide a regulatory structure for hemp as industry stakeholders scramble to convince Congress to call off the federal ban on THC products derived from the crop…",
+        "title": "Un nouveau projet de loi bipartite sur le chanvre ajoute un programme de thérapie cannabinoïde axé sur les anciens combattants",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T13:30:01.398536+00:00"
+      }
+    },
+    {
+      "id": "08c108742f0757f3b944",
+      "title": "Bipartisan Lawmakers Weigh In On Friday’s Federal Hemp THC Ban With Competing Letters",
+      "url": "https://www.marijuanamoment.net/bipartisan-lawmakers-weigh-in-on-fridays-federal-hemp-thc-ban-with-competing-letters/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T12:48:35+00:00",
+      "collectedAt": "2026-12-08T13:29:58.031187+00:00",
+      "excerpt": "Lawmakers on both sides of the hemp debate are pressing House leadership to address their concerns in a large-scale funding bill as the scheduled federal recriminalization of THC products derived from the plant…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-82220caf8f74ede42895.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/07/36996972330_84121f496d_k.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "55842f5cc7982a4665995c9ca9c1ca501ec3a57f681b70745a90abd6079d78b9",
+        "sourceTitle": "Bipartisan Lawmakers Weigh In On Friday’s Federal Hemp THC Ban With Competing Letters",
+        "sourceExcerpt": "Lawmakers on both sides of the hemp debate are pressing House leadership to address their concerns in a large-scale funding bill as the scheduled federal recriminalization of THC products derived from the plant…",
+        "title": "Les législateurs bipartisans pèsent vendredi sur l'interdiction fédérale du chanvre THC avec des lettres concurrentes",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T13:30:01.398536+00:00"
+      }
+    },
+    {
+      "id": "8870c46ffd5863deae86",
+      "title": "Farm Bill’s new hemp provisions (Newsletter: December 8, 2026)",
+      "url": "https://www.marijuanamoment.net/farm-bills-new-hemp-provisions-newsletter-december-8-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T11:12:04+00:00",
+      "collectedAt": "2026-12-08T13:29:58.031187+00:00",
+      "excerpt": "NC gov talks state marijuana stores; PA Senate cannabis committee; States that could legalize in 2027; DEA rescheduling & corporate capture op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-96c03ff90d4097e4f183.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/roberto-valdivia-HrRm_V-V0sM-unsplash-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f858343f3a50ac4e9dbd139a3c92939a915f3b9472d00dea0b29e7e58b0374a5",
+        "sourceTitle": "Farm Bill’s new hemp provisions (Newsletter: December 8, 2026)",
+        "sourceExcerpt": "NC gov talks state marijuana stores; PA Senate cannabis committee; States that could legalize in 2027; DEA rescheduling & corporate capture op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+        "title": "Nouvelles dispositions du Farm Bill sur le chanvre (Newsletter: 8 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T13:30:01.398536+00:00"
+      }
+    },
+    {
+      "id": "df48deeeb77d14ba8783",
+      "title": "Papers und Tips: Materialien, Formate und was ein Tip wirklich leistet",
+      "url": "https://www.hanf-magazin.com/genusskonsum-von-cannabis/cannabis-rauchen/papers-tips-materialien-formate-unterschiede/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-08T11:00:00+00:00",
+      "collectedAt": "2026-12-08T13:29:58.031187+00:00",
+      "excerpt": "Reis, Hanf oder Zellstoff, Grammatur, Formate und Gummierung: was Papers unterscheidet und warum ein Pappe-Tip kein Filter ist. Der Beitrag Papers und Tips: Materialien, Formate und was ein Tip wirklich leistet erschien…",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1b82ba5a4114ace04797.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-geschnittene-hohle-hanfstaengel-mit-aufge-featured-84456.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "f85033e6a25063a9479ec100ba35fbaf1caa932caacefb156929c4fdffa6181f",
+        "sourceTitle": "Papers und Tips: Materialien, Formate und was ein Tip wirklich leistet",
+        "sourceExcerpt": "Reis, Hanf oder Zellstoff, Grammatur, Formate und Gummierung: was Papers unterscheidet und warum ein Pappe-Tip kein Filter ist. Der Beitrag Papers und Tips: Materialien, Formate und was ein Tip wirklich leistet erschien…",
+        "title": "Documents et conseils : matériaux, formats et ce qu'un conseil réellement apporte",
+        "excerpt": "Voyage, chanvre ou papier cellulaire, grammage, formats et revêtement : ce qui distingue les papiers et pourquoi un tip en carton n'est pas un filtre […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-08T13:30:01.398536+00:00"
+      }
+    },
+    {
+      "id": "a7b3e91952fe5c3b30e9",
+      "title": "Germany's Flower Cut Saves Little, Patients Pay the Price",
+      "url": "https://businessofcannabis.com/germanys-flower-cut-saves-little-patients-pay-the-price/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-08T10:25:36+00:00",
+      "collectedAt": "2026-12-08T13:29:58.031187+00:00",
+      "excerpt": "Germany's statutory health insurers no longer pay for medical cannabis flower. The promised savings amount to 0.04 per cent of insurers' spending",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-1cebf39c0a9e95966c9d.jpg",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/4ca87be3-8acf-4bfd-8703-f9866799d3e4/mxejva68-sasun-bughdaryan-eE4uRsnNCsI-unsplash.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "eb2b28bb09dc81c28824bb6699a8472fad61ca5c4dde32c68d48ce4844272d3c",
+        "sourceTitle": "Germany's Flower Cut Saves Little, Patients Pay the Price",
+        "sourceExcerpt": "Germany's statutory health insurers no longer pay for medical cannabis flower. The promised savings amount to 0.04 per cent of insurers' spending",
+        "title": "La coupe de fleurs en Allemagne fait peu d'économies, les patients en paient le prix",
+        "excerpt": "Les assurances maladie légales allemandes ne paient plus pour la fleur de cannabis médical. Les économies promises s'élèvent à 0,04% des dépenses des assureurs",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T13:30:01.398536+00:00"
+      }
+    },
+    {
+      "id": "8a77037f021a5bc3b23a",
+      "title": "How Patients in Poland Access Medical Cannabis, and What UK Patients Can Learn",
+      "url": "https://cannabishealthnews.co.uk/2026/12/08/how-patients-in-poland-access-medical-cannabis-and-what-uk-patients-can-learn/",
+      "source": "Cannabis Health",
+      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-08T10:00:00+00:00",
+      "collectedAt": "2026-12-08T13:29:58.031187+00:00",
+      "excerpt": "Medical cannabis is getting cheaper in Poland, but is it getting easier for patients to get hold of? Cannabis Health explores how patient access has changed since restrictions on online prescribing were introduced and…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ab852b4f8a419ce63d06.jpg",
+      "credit": "Cannabis Health · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/f09d374f-6da9-4826-a8b4-f26550604c0d/mxdcfkg2-poland-hero-04.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "180b29d428ec05075d1adaa86310ebb148efc62b1d274f04b5ee6000631be355",
+        "sourceTitle": "How Patients in Poland Access Medical Cannabis, and What UK Patients Can Learn",
+        "sourceExcerpt": "Medical cannabis is getting cheaper in Poland, but is it getting easier for patients to get hold of? Cannabis Health explores how patient access has changed since restrictions on online prescribing were introduced and…",
+        "title": "Comment les patients en Pologne ont accès au cannabis médical et ce que les patients britanniques peuvent apprendre",
+        "excerpt": "Le cannabis médical est de moins en moins cher en Pologne, mais est-il de plus en plus facile pour les patients de s’en procurer? […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T13:30:01.398536+00:00"
+      }
+    },
+    {
+      "id": "edf383524b1df1387729",
+      "title": "Cannabis News Today — Tuesday, 8 December 2026: Hemp ban fight intensifies as Farm Bill deal eases crop rules",
+      "url": "https://businessofcannabis.com/cannabis-news-today-tuesday-8-december-2026-hemp-ban-fight-intensifies-as-farm-b/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-08T09:32:00+00:00",
+      "collectedAt": "2026-12-08T13:29:58.031187+00:00",
+      "excerpt": "Congress has until Friday to decide the fate of the US hemp THC trade, and the arguments sharpened over the weekend. A negotiated Farm Bill would ease rules for hemp growers without stopping the…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d7d7d55c78a2c06ded89.png",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/1478fc5e-6d49-4eb1-bd25-ee6423eb4eb6/mx8rx7by-Newsletter-7.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9ceaa1a72350a934518d040b98360e86f03baafbe18bbbe5f6093d1960fc93d6",
+        "sourceTitle": "Cannabis News Today — Tuesday, 8 December 2026: Hemp ban fight intensifies as Farm Bill deal eases crop rules",
+        "sourceExcerpt": "Congress has until Friday to decide the fate of the US hemp THC trade, and the arguments sharpened over the weekend. A negotiated Farm Bill would ease rules for hemp growers without stopping the…",
+        "title": "Cannabis News Today Mardi 8 décembre 2026: La lutte contre l’interdiction du chanvre s’intensifie alors que l’accord Farm Bill assouplit les règles des cultures",
+        "excerpt": "Le Congrès a jusqu'à vendredi pour décider du sort du commerce américain de THC de chanvre, et les arguments se sont aiguisés au cours du week-end […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T13:30:01.398536+00:00"
+      }
+    },
     {
       "id": "39ae73aa6da417a7b04c",
       "title": "What will survive Friday’s U.S. crackdown on hemp intoxicants and full-spectrum CBD?",
@@ -12556,9 +12795,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 310,
-    "eligible": 310,
+    "available": 317,
+    "eligible": 317,
     "status": "ok",
-    "updatedAt": "2026-12-08T09:26:47.066022+00:00"
+    "updatedAt": "2026-12-08T13:30:01.398536+00:00"
   }
 }
