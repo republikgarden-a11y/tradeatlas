@@ -1,75 +1,345 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-07T18:10:42.623192+00:00",
-  "lastSuccess": "2026-12-07T18:10:42.623192+00:00",
+  "attemptedAt": "2026-12-08T09:26:42.894945+00:00",
+  "lastSuccess": "2026-12-08T09:26:42.894945+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 7,
-      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
+      "count": 9,
+      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
+      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
+      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
+      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-07T18:10:42.623192+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-08T09:26:42.894945+00:00"
     }
   ],
   "items": [
+    {
+      "id": "39ae73aa6da417a7b04c",
+      "title": "What will survive Friday’s U.S. crackdown on hemp intoxicants and full-spectrum CBD?",
+      "url": "https://hemptoday.net/what-will-survive-fridays-u-s-crackdown-on-hemp-intoxicants-and-full-spectrum-cbd/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T07:03:50+00:00",
+      "collectedAt": "2026-12-08T09:26:42.894945+00:00",
+      "excerpt": "U.S. businesses built around synthetic hemp-derived intoxicants and CBD have until Friday to see whether Congress will spare their products from a federal crackdown. Without a change in the law […]",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5ce15880b2b71c44950e.jpg",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Sheehy-Klobuchar-1000x635-revised.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a134bc5c3bb9318f48b78737ccaa25a9b5e51c23838d1f609a8d1b3304a8d8ee",
+        "sourceTitle": "What will survive Friday’s U.S. crackdown on hemp intoxicants and full-spectrum CBD?",
+        "sourceExcerpt": "U.S. businesses built around synthetic hemp-derived intoxicants and CBD have until Friday to see whether Congress will spare their products from a federal crackdown. Without a change in the law […]",
+        "title": "Qu’est-ce qui survivra à la répression américaine de vendredi contre les intoxicants au chanvre et le CBD à spectre complet?",
+        "excerpt": "Les entreprises américaines construites autour des intoxicants synthétiques dérivés du chanvre et du CBD ont jusqu’à vendredi pour voir si le Congrès épargnera leurs produits d’une répression fédérale […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T09:26:47.066022+00:00"
+      }
+    },
+    {
+      "id": "d631f01aa7f056859961",
+      "title": "Kann selbst angebautes Cannabis mit Cali Weed mithalten?",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/cali-weed/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-08T07:00:00+00:00",
+      "collectedAt": "2026-12-08T09:26:42.894945+00:00",
+      "excerpt": "Anzeige. Dieser Beitrag ist Teil einer bezahlten Werbekooperation mit Ganja Farmer. Text und Bildmaterial stammen vom Anbieter. Wertungen wie „unser Favorit“ sind deshalb die von Ganja Farmer und nicht die der…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-587794489d5dc265198b.png",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/gf-cali-weed-outdoor-1024x683.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "1daa7315eed86c7830e80fa543d662a7078508f26c3213b17a6c0f61bf2c358f",
+        "sourceTitle": "Kann selbst angebautes Cannabis mit Cali Weed mithalten?",
+        "sourceExcerpt": "Anzeige. Dieser Beitrag ist Teil einer bezahlten Werbekooperation mit Ganja Farmer. Text und Bildmaterial stammen vom Anbieter. Wertungen wie „unser Favorit“ sind deshalb die von Ganja Farmer und nicht die der…",
+        "title": "Peut-on concurrencer le cannabis cultivé soi-même avec Cali Weed ?",
+        "excerpt": "Publicité. Cet article fait partie d'une collaboration publicitaire avec Ganja Farmer. Le texte et les images proviennent du fournisseur […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-08T09:26:47.066022+00:00"
+      }
+    },
+    {
+      "id": "08e477c86e5227b21463",
+      "title": "Report: 14 States with Legal Cannabis Still Allow Employers to Fire People for Off-Duty Cannabis Use",
+      "url": "https://ganjapreneur.com/report-14-states-with-legal-cannabis-still-allow-employers-to-fire-people-for-off-duty-cannabis-use/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T05:42:30+00:00",
+      "collectedAt": "2026-12-08T09:26:42.894945+00:00",
+      "excerpt": "In 14 jurisdictions with legalized cannabis, employers can still fire someone for off-duty cannabis use, according to a new report from the American Cannabis Consumer Alliance. Those states include Alaska, Arizona…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d2f02eae26e98b1a7b53.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/smoking-joint-2.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ac983f42b8c9e8fa88cd5cc3cb0d84f8c47f25e2ed0507fab5e48e07e74860d6",
+        "sourceTitle": "Report: 14 States with Legal Cannabis Still Allow Employers to Fire People for Off-Duty Cannabis Use",
+        "sourceExcerpt": "In 14 jurisdictions with legalized cannabis, employers can still fire someone for off-duty cannabis use, according to a new report from the American Cannabis Consumer Alliance. Those states include Alaska, Arizona…",
+        "title": "14 États avec du cannabis légal permettent toujours aux employeurs de licencier des personnes pour usage de cannabis hors service",
+        "excerpt": "Dans 14 juridictions ayant légalisé le cannabis, les employeurs peuvent toujours licencier quelqu’un pour consommation de cannabis hors service, selon un nouveau rapport de l’American Cannabis Consumer Alliance […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T09:26:47.066022+00:00"
+      }
+    },
+    {
+      "id": "a6055bc56b3f9264adb2",
+      "title": "Two Antitrust Lawsuits in Missouri Allege Cannabis Company’s Ownership Model Violates Law",
+      "url": "https://ganjapreneur.com/two-antitrust-lawsuits-in-missouri-allege-cannabis-companys-ownership-model-violates-law/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T05:14:07+00:00",
+      "collectedAt": "2026-12-08T09:26:42.894945+00:00",
+      "excerpt": "Two antitrust lawsuits in Missouri allege that one company – Good Day Farms – controls more than a quarter of the state’s cannabis dispensaries through nearly 50 LLCs and with a handful of individuals, the Missouri…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d55c0f4e457dd318dacc.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/jaronside.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "17a35c20e845ceb372b8ba2ec251dd47bfcb2aaa0a8167a6a19c2c66dadff8a8",
+        "sourceTitle": "Two Antitrust Lawsuits in Missouri Allege Cannabis Company’s Ownership Model Violates Law",
+        "sourceExcerpt": "Two antitrust lawsuits in Missouri allege that one company – Good Day Farms – controls more than a quarter of the state’s cannabis dispensaries through nearly 50 LLCs and with a handful of individuals, the Missouri…",
+        "title": "Deux poursuites antitrust dans le Missouri allèguent que le modèle de propriété de Cannabis Company viole la loi",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T09:26:47.066022+00:00"
+      }
+    },
+    {
+      "id": "52708b37ea47f741aa86",
+      "title": "Researchers Win $6M Grant to Explore How Cannabis Use Influences Brain Health and Aging",
+      "url": "https://ganjapreneur.com/researchers-win-6m-grant-to-explore-how-cannabis-use-influences-brain-health-and-aging/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T05:04:54+00:00",
+      "collectedAt": "2026-12-08T09:26:42.894945+00:00",
+      "excerpt": "Researchers at the University of California, San Diego have received a $6 million grant from the National Institutes of Health (NIH) to explore whether THC and CBD can reprogram immune cells and influence pathways…",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d91ff520796d2b9cdbe3.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/trust-testing-feat.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4eeb6ac7a36219db84917d1cae19c633c51a53ace19ee936a83be5bf4b5d11cd",
+        "sourceTitle": "Researchers Win $6M Grant to Explore How Cannabis Use Influences Brain Health and Aging",
+        "sourceExcerpt": "Researchers at the University of California, San Diego have received a $6 million grant from the National Institutes of Health (NIH) to explore whether THC and CBD can reprogram immune cells and influence pathways…",
+        "title": "Des chercheurs remportent une subvention de 6 millions de dollars pour explorer comment la consommation de cannabis influence la santé du cerveau et le vieillissement",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T09:26:47.066022+00:00"
+      }
+    },
+    {
+      "id": "6d1ccf41a6a259d2a13b",
+      "title": "Meta-Analysis: No Differences in Overall Neurocognitive Performance Between Cannabis Consumers and Abstainers",
+      "url": "https://norml.org/blog/2026/12/07/meta-analysis-no-differences-in-overall-neurocognitive-performance-between-cannabis-consumers-and-abstainers/",
+      "source": "NORML",
+      "sourceFeed": "https://norml.org/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T20:24:23+00:00",
+      "collectedAt": "2026-12-08T09:26:42.894945+00:00",
+      "excerpt": "\"These conclusions should put to rest longstanding 'stoner-stupid' stereotypes, and they should assuage fears that cannabis' acute effects on the brain may persist long after exposure.\"",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e45a522e33b0b9cfbb23.jpg",
+      "credit": "NORML · image de l’article",
+      "imageSource": "https://norml.org/wp-content/uploads/2021/08/marijuana-brain.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2d7f2a5def422132e10e1c711a49d5a2ef9b82f81ef73403b5b96eb4769b321b",
+        "sourceTitle": "Meta-Analysis: No Differences in Overall Neurocognitive Performance Between Cannabis Consumers and Abstainers",
+        "sourceExcerpt": "\"These conclusions should put to rest longstanding 'stoner-stupid' stereotypes, and they should assuage fears that cannabis' acute effects on the brain may persist long after exposure.\"",
+        "title": "Méta-analyse: Aucune différence dans la performance neurocognitive globale entre les consommateurs de cannabis et les abstinents",
+        "excerpt": "Ces conclusions devraient mettre fin à des stéréotypes «stupides» de longue date, et elles devraient apaiser les craintes que les effets aigus du cannabis sur le cerveau puissent persister longtemps après l’exposition.",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T09:26:47.066022+00:00"
+      }
+    },
+    {
+      "id": "75e06ce9c5263db3f46b",
+      "title": "Nation’s Largest Employee-Owned Marijuana Company Marks First Anniversary Of New Business Structure",
+      "url": "https://www.marijuanamoment.net/nations-largest-employee-owned-marijuana-company-marks-first-anniversary-of-new-business-structure/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T19:56:26+00:00",
+      "collectedAt": "2026-12-08T09:26:42.894945+00:00",
+      "excerpt": "“The coolest part of this was that the company stays local, and you know it’s not being sold to some outside operator.” By Rebecca Rivas, Missouri Independent Nate Ruby’s mom caught him selling weed when he was 13 and…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9dfa84895e7807818454.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/12/nmweed-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "37dce4e0e6af7b37970a3032707f26aa238f55aab3d8dc031cc47e7f26ab4d09",
+        "sourceTitle": "Nation’s Largest Employee-Owned Marijuana Company Marks First Anniversary Of New Business Structure",
+        "sourceExcerpt": "“The coolest part of this was that the company stays local, and you know it’s not being sold to some outside operator.” By Rebecca Rivas, Missouri Independent Nate Ruby’s mom caught him selling weed when he was 13 and…",
+        "title": "La plus grande entreprise de marijuana appartenant à des employés du pays marque le premier anniversaire de la nouvelle structure d'entreprise",
+        "excerpt": "« Le plus cool, c’est que l’entreprise reste locale, et vous savez qu’elle n’est pas vendue à un opérateur extérieur. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T09:26:47.066022+00:00"
+      }
+    },
+    {
+      "id": "898dd9681fd49baf9eb4",
+      "title": "Virginia Will Launch Recreational Marijuana Sales Without Delay, Lawmaker Says, As Advocates Want More Time For Small Businesses To Compete",
+      "url": "https://www.marijuanamoment.net/virginia-will-launch-recreational-marijuana-sales-without-delay-lawmaker-says-as-advocates-want-more-time-for-small-businesses-to-compete/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-07T18:42:44+00:00",
+      "collectedAt": "2026-12-08T09:26:42.894945+00:00",
+      "excerpt": "“The launch will not be pushed back.” By Markus Schmidt, Virginia Mercury Virginia is sticking with July 1, 2027 as the start date for legal recreational marijuana sales despite calls from advocates and business owners…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-10457cc4ceb08206fc3b.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/elsa-olofsson-2HGA_mHtPtg-unsplash-1-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a4485878ac83830a7f5ecbc6d18adc289e9cbd2498af320e3136ac25be0475c9",
+        "sourceTitle": "Virginia Will Launch Recreational Marijuana Sales Without Delay, Lawmaker Says, As Advocates Want More Time For Small Businesses To Compete",
+        "sourceExcerpt": "“The launch will not be pushed back.” By Markus Schmidt, Virginia Mercury Virginia is sticking with July 1, 2027 as the start date for legal recreational marijuana sales despite calls from advocates and business owners…",
+        "title": "La Virginie lancera les ventes de marijuana récréative sans délai, déclare le législateur, car les avocats veulent plus de temps pour les petites entreprises à concurrencer",
+        "excerpt": "\"Le lancement ne sera pas repoussé.\" […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T09:26:47.066022+00:00"
+      }
+    },
     {
       "id": "64c4e63ccc467215571b",
       "title": "DEA’s Marijuana Rescheduling Process Is Charting A Path Toward Corporate Market Capture (Op-Ed)",
@@ -104,6 +374,27 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-07T18:10:48.472744+00:00"
       }
+    },
+    {
+      "id": "e5ad95f67c4d7385053a",
+      "title": "Asthme : après la légalisation du cannabis, les médicaments reculent de 7,7 %",
+      "url": "https://lecannabiste.com/asthme-apres-la-legalisation-du-cannabis-les-medicaments-reculent-de-77/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-07T18:08:00+00:00",
+      "collectedAt": "2026-12-08T09:26:42.894945+00:00",
+      "excerpt": "Après la légalisation récréative du cannabis dans plusieurs États américains, les délivrances de médicaments contre l'asthme reculent de 7,7 %, sans hausse des diagnostics ni des hospitalisations, selon une étude…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1bf60537c1d3f4e20fee.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/asthme-inhalateur-main.webp"
     },
     {
       "id": "462377e01cb0f44ad31c",
@@ -12265,9 +12556,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 302,
-    "eligible": 302,
+    "available": 310,
+    "eligible": 310,
     "status": "ok",
-    "updatedAt": "2026-12-07T18:10:48.472744+00:00"
+    "updatedAt": "2026-12-08T09:26:47.066022+00:00"
   }
 }
