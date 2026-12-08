@@ -1,13 +1,29 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-07T09:47:29Z",
-  "last_success": "2026-12-07T09:47:29Z",
+  "checked_at": "2026-12-08T09:38:07Z",
+  "last_success": "2026-12-08T09:38:07Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 2,
+  "new_items": 3,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFpLTTA2MkVveFhhUzdKa3piTVBaSUZVQjYtcFlfUjF1SE8tMFRKWnZ5eDBxRm5kUzZiaWdTNmVwUGxFV0l3ZTNPMG9rQXNCTHlfUlNSZU81NzdfSlFtazJGREFvWi1UbG5nNXhsSURONEptb2RnY2NhOTREMlZrSkt0VjRJeEJNWTRFVUVoeGRYVWE5bTRmZ0l4bzNwSTd5ZVoxYkVTUUVGX2VrSUJZMjFId1ZIenZMTGEzZ0tXbUxNX1Nz?oc=5",
+      "title": "Turning Point Brands (NYSE:TPB) Sales Jump Twenty-Seven Percent as Pouch Demand Soars - Kalkine Media",
+      "topic": "Papier & cônes",
+      "domain": "Kalkine Media",
+      "published_at": "2026-12-07T10:29:00Z",
+      "first_seen": "2026-12-08T09:38:07Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2NtYVNYNDJpeUtVZ3NGcWlOcWZta3FlMHNOdzJEZFdTWmdmdU16OW9LNjFHSVdHU3A5LWpsWHZ1X1hYdDREcHVQV3d6XzVjQU1UY1ctY2kyY2I5T3Q5NTNqNVFNdVk1a3d6cFJVS3ZHd3ptUWRWbDFSa09HUkEzckRneDhkVURpUDJsOQ?oc=5",
+      "title": "SKE rolls out new BAR 6K as low-cost option - Scottish Grocer & Convenience Retailer",
+      "topic": "Vape & accessoires",
+      "domain": "Scottish Grocer & Convenience Retailer",
+      "published_at": "2026-12-07T10:13:34Z",
+      "first_seen": "2026-12-08T09:38:07Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxaXVYUVlZMEltemxhY2NlSXJUdTRQM2VYNjY0Q2FzZzh5SzdhWFpxQ2Z1elFDY3hxbGFzanJFb1YzY0F2cUVtNVdqVEJURGFad01CUjl5cTFWVzdlRVpn?oc=5",
       "title": "Chen Zhiping Net Worth: $2 billion (December 2026) - CEOWORLD magazine",
@@ -31,6 +47,14 @@
       "domain": "Joe's Daily",
       "published_at": "2026-12-04T17:07:17Z",
       "first_seen": "2026-12-05T09:16:46Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGNmeFRCN1UwM0VOR1BWWGkwZVlwTWthRlA2RmpDZnZLRmx2OWVJbzNMVFc4clhaZl9JVDdMYjJlVEkxdl9IQk51VTVHaVl1V0QxRWZ3TE9lc3hDRk5JS19vUXB2WnliZi1uSGdiTE1fWC1UTkQ3aEZ5VXVWQk4wUDhGZVdYYnRZLVk1YjhWXzRXTmpSaURXWWJkUUd3UHVLcThKQmRuMlN1UTBGcGxub1ZZemhNczRrQzZWWXNXa1BlNUJtd3c?oc=5",
+      "title": "SKE BAR 15K enables wholesalers to respond to cost conscious vapers as VPD price hikes hit home - Wholesale Manager",
+      "topic": "Vape & accessoires",
+      "domain": "Wholesale Manager",
+      "published_at": "2026-12-04T14:16:27Z",
+      "first_seen": "2026-12-08T09:38:07Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSC1OSUF6RHp1N2xpOXRxcy1UMWNaQWlwSUhmNDlzYWYxSEpvbTdTRUhVNjNwUmxqaVoyblNRMHpOeEtRVGJ0cTV2ekJrQ3doYjZhUi1XZkZ0a2gtMjVoa3ZITXV0SzZHZ3VjMVNqZHMxRU1veFhkTVBXZGRkdGNudlB0UzJxQlBpNUhLQmpxOEZjNkhyc1BPOENIUnI3dmpZRTVBVXIzTEhMcFBtN1U4b2FxMlg5QQ?oc=5",
