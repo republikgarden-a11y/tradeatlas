@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-08T13:29:58.031187+00:00",
-  "lastSuccess": "2026-12-08T13:29:58.031187+00:00",
+  "attemptedAt": "2026-12-08T18:00:32.176729+00:00",
+  "lastSuccess": "2026-12-08T18:00:32.176729+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,167 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
+      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
+      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
+      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
+      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
+      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
+      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
+      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-08T13:29:58.031187+00:00"
+      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
     }
   ],
   "items": [
+    {
+      "id": "a31356647d7cd27f258e",
+      "title": "Federal Court Lifts Block On DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access",
+      "url": "https://www.marijuanamoment.net/federal-court-lifts-block-on-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T17:55:28+00:00",
+      "collectedAt": "2026-12-08T18:00:32.176729+00:00",
+      "excerpt": "A federal court has lifted a stay it had imposed last month blocking the Drug Enforcement Administration (DEA) from enforcing new restrictions it is placing on medical marijuana companies seeking federal registration…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a6f5e12bd8e18999a2b1.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/marijuana-legislation-bill-leaf-gavel.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "93ddbe615c0753a4f27e085386dac1f9ecc3f634382cb9be63fa0ed4e64b76b9",
+        "sourceTitle": "Federal Court Lifts Block On DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access",
+        "sourceExcerpt": "A federal court has lifted a stay it had imposed last month blocking the Drug Enforcement Administration (DEA) from enforcing new restrictions it is placing on medical marijuana companies seeking federal registration…",
+        "title": "La Cour fédérale lève le blocage des règles de la DEA sur la marijuana médicale qui, selon les entreprises et les États, bouleverseront les marchés et l'accès des patients",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T18:00:36.882847+00:00"
+      }
+    },
+    {
+      "id": "c22a4156f0b7590f1842",
+      "title": "DEA Says Federal Court ‘Mistakenly’ Overturned Its Stance That The Synthetic Cannabis Compound HHC Is Illegal",
+      "url": "https://www.marijuanamoment.net/dea-says-federal-court-mistakenly-overturned-its-stance-that-the-synthetic-cannabis-compound-hhc-is-illegal/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T14:26:08+00:00",
+      "collectedAt": "2026-12-08T18:00:32.176729+00:00",
+      "excerpt": "The Drug Enforcement Administration (DEA) is pushing back against a recent federal appeals court ruling that overturned a rule it issued based on the agency’s stance that a cannabinoid produced synthetically from…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a3b5456a89abd1747708.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2022/06/Copy-of-Outdoor-Cannabis-e1656086634729.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "b8f75718e803b89ec67bf14965b5199b474d54d816fb50c6438fafd22a600e5b",
+        "sourceTitle": "DEA Says Federal Court ‘Mistakenly’ Overturned Its Stance That The Synthetic Cannabis Compound HHC Is Illegal",
+        "sourceExcerpt": "The Drug Enforcement Administration (DEA) is pushing back against a recent federal appeals court ruling that overturned a rule it issued based on the agency’s stance that a cannabinoid produced synthetically from…",
+        "title": "La DEA affirme que la Cour fédérale a «malencontreusement» renversé sa position selon laquelle le composé de cannabis synthétique HHC est illégal",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T18:00:36.882847+00:00"
+      }
+    },
+    {
+      "id": "178df98171d7de1c2d28",
+      "title": "21.279 Fälle: Was die Krankenhauszahlen zu Cannabis hergeben, und was nicht",
+      "url": "https://www.hanf-magazin.com/wissenschaft/studien/f12-krankenhauszahlen-cannabis-2024-einordnung/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-08T14:00:00+00:00",
+      "collectedAt": "2026-12-08T18:00:32.176729+00:00",
+      "excerpt": "Die Zahl stimmt, der Vergleich ist der ungünstigste mögliche. Die vollständige Reihe seit 2019 zeigt, welcher Teil der Krankenhauszahlen tatsächlich steigt und welcher seit Jahren stillsteht. Der Beitrag 21.279 Fälle…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3eb352e1e0a2c9979a9a.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-makroaufnahme-einer-cannabisbluete-auf-he-featured-84546.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "d3f8f664e7d29dd94c66a68f6f12cd6edd62380a0792cfbc44e37e0b010b5178",
+        "sourceTitle": "21.279 Fälle: Was die Krankenhauszahlen zu Cannabis hergeben, und was nicht",
+        "sourceExcerpt": "Die Zahl stimmt, der Vergleich ist der ungünstigste mögliche. Die vollständige Reihe seit 2019 zeigt, welcher Teil der Krankenhauszahlen tatsächlich steigt und welcher seit Jahren stillsteht. Der Beitrag 21.279 Fälle…",
+        "title": "21.279 cas : ce que les chiffres des hôpitaux révèlent sur le cannabis, et ce que cela ne révèle pas",
+        "excerpt": "Le chiffre est exact, le comparatif est le pire possible. La série complète depuis 2019 montre quel pourcentage des données hospitalières augmente réellement et quel autre reste inchangé depuis plusieurs années […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-08T18:00:36.882847+00:00"
+      }
+    },
     {
       "id": "62f8210b81f32f535a8f",
       "title": "New Bipartisan Hemp Bill Adds Veterans-Focused Cannabinoid Therapy Program",
@@ -103,6 +204,40 @@
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-08T13:30:01.398536+00:00"
+      }
+    },
+    {
+      "id": "08a789491b9e4c477dbc",
+      "title": "Poland’s Kombinat Konopny earns first quarterly profit as sales of hemp textiles surge",
+      "url": "https://hemptoday.net/polands-kombinat-konopny-earns-first-quarterly-profit-as-sales-of-hemp-textiles-surge/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T13:17:00+00:00",
+      "collectedAt": "2026-12-08T18:00:32.176729+00:00",
+      "excerpt": "Polish hemp stalwart Kombinat Konopny edged above break-even in the third quarter, posting its first quarterly net profit as product sales rose 140% from a year earlier to 2.46 million […]",
+      "topics": [
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5821193d3bdde8f46333.jpg",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/kombinat-q3-art1000x635.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "b965ef7103cdcef0fd5e7233943e6bb5ac0f1143d9cf57918ff80c20404cf182",
+        "sourceTitle": "Poland’s Kombinat Konopny earns first quarterly profit as sales of hemp textiles surge",
+        "sourceExcerpt": "Polish hemp stalwart Kombinat Konopny edged above break-even in the third quarter, posting its first quarterly net profit as product sales rose 140% from a year earlier to 2.46 million […]",
+        "title": "Le Polonais Kombinat Konopny réalise son premier bénéfice trimestriel alors que les ventes de textiles de chanvre augmentent",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-08T18:00:36.882847+00:00"
       }
     },
     {
@@ -1008,9 +1143,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 25,
-    "eligible": 25,
+    "available": 29,
+    "eligible": 29,
     "status": "ok",
-    "updatedAt": "2026-12-08T13:30:01.398536+00:00"
+    "updatedAt": "2026-12-08T18:00:36.882847+00:00"
   }
 }
