@@ -1,75 +1,232 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-08T18:00:32.176729+00:00",
-  "lastSuccess": "2026-12-08T18:00:32.176729+00:00",
+  "attemptedAt": "2026-12-09T10:07:48.509549+00:00",
+  "lastSuccess": "2026-12-09T10:07:48.509549+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
+      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
+      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
+      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
+      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
+      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-08T18:00:32.176729+00:00"
+      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
     }
   ],
   "items": [
+    {
+      "id": "8682cb0fdf47123b29ab",
+      "title": "Cannabis et muscles : les gros consommateurs ont une poigne plus forte",
+      "url": "https://lecannabiste.com/cannabis-et-muscles-les-gros-consommateurs-ont-une-poigne-plus-forte/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-09T09:46:00+00:00",
+      "collectedAt": "2026-12-09T10:07:48.509549+00:00",
+      "excerpt": "Une étude américaine sur 2 971 adultes associe un usage important de cannabis à une force de préhension plus élevée, mais l'écart fond après ajustements et les chercheurs refusent d'y voir une recommandation.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9ab487e0eb3d03bafcfc.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/cannabis-force-main.webp"
+    },
+    {
+      "id": "af6394ebd4de40ec2091",
+      "title": "Constance Finley im Interview: „Was ein Extrakt kann, ist zweimal dasselbe sein“",
+      "url": "https://www.hanf-magazin.com/medizin/cannabismedizin-allgemein/constance-finley-interview-extrakt-bluete/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-09T09:18:44+00:00",
+      "collectedAt": "2026-12-09T10:07:48.509549+00:00",
+      "excerpt": "Die Herstellerin von Ganzpflanzenextrakten über das deutsche Blüten-Aus, warum der THC-Gehalt als Qualitätsmaß ausgedient hat und was sich am 11. Dezember in den USA ändert. Der Beitrag Constance Finley im Interview…",
+      "topics": [
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-238856e2e40160c2a5e8.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/constance-finley-garten-aufmacher.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "b390b911dc9759114f67c6ef24beeefdb3e32db3b3db5bef307735f248de262a",
+        "sourceTitle": "Constance Finley im Interview: „Was ein Extrakt kann, ist zweimal dasselbe sein“",
+        "sourceExcerpt": "Die Herstellerin von Ganzpflanzenextrakten über das deutsche Blüten-Aus, warum der THC-Gehalt als Qualitätsmaß ausgedient hat und was sich am 11. Dezember in den USA ändert. Der Beitrag Constance Finley im Interview…",
+        "title": "Constance Finley en interview : « Ce qu'un extrait peut faire, c'est en faire deux fois la même chose »",
+        "excerpt": "La productrice d'extrait de plante complète parle du blüten-arrêt allemand, de la raison pour laquelle la teneur en THC a cessé d'être un indicateur de qualité et de ce qui change le 11 décembre aux États-Unis […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-09T10:07:53.748077+00:00"
+      }
+    },
+    {
+      "id": "f39898fb0ce1f99a8454",
+      "title": "Samen und Sporen: Was Hanfgenetik und Pilzstämme gemeinsam haben",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/samen-und-sporen-was-hanfgenetik-und-pilzstaemme-gemeinsam-haben/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-09T07:00:00+00:00",
+      "collectedAt": "2026-12-09T10:07:48.509549+00:00",
+      "excerpt": "Anzeige. Sortennamen bei Cannabis und Stammnamen bei Psilocybe cubensis folgen ähnlichen Regeln. Wo die Parallele trägt, wo sie endet und wo das Recht beide Welten klar trennt. Der Beitrag Samen und Sporen: Was…",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5f219104ce73625447f1.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-hanfsamen-und-pilzmyzel-auf-werkbank-featured-84312.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "173115909e13e9f4161460ba0b3a8a0ad0eddf1b7e149365f55e4e60421946f3",
+        "sourceTitle": "Samen und Sporen: Was Hanfgenetik und Pilzstämme gemeinsam haben",
+        "sourceExcerpt": "Anzeige. Sortennamen bei Cannabis und Stammnamen bei Psilocybe cubensis folgen ähnlichen Regeln. Wo die Parallele trägt, wo sie endet und wo das Recht beide Welten klar trennt. Der Beitrag Samen und Sporen: Was…",
+        "title": "Sémiences et spores : ce que la génétique du chanvre et les tiges de champignons ont en commun",
+        "excerpt": "Publicité. Les noms de variétés chez le cannabis et les noms de souches chez Psilocybe cubensis suivent des règles similaires. Où la similarité s'applique, où elle s'arrête et où le droit sépare clairement les deux mondes […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-09T10:07:53.748077+00:00"
+      }
+    },
+    {
+      "id": "7b9885622bcf18d177b8",
+      "title": "DoorDash Will No Longer Allow Hemp Product Deliveries Through Its Platform Due To Federal Ban",
+      "url": "https://www.marijuanamoment.net/doordash-will-no-longer-allow-hemp-product-deliveries-through-its-platform-due-to-federal-ban/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T20:22:30+00:00",
+      "collectedAt": "2026-12-09T10:07:48.509549+00:00",
+      "excerpt": "The on-demand delivery platform DoorDash says it will no longer support sales of consumable hemp-derived products due to a federal ban that is set to take effect on Friday. As of Tuesday, the company said in an update…",
+      "topics": [
+        "Lois & société",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-bee24bb551d0cb9b9730.png",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/doordash-cannabis-hemp-marijuana-1024x614.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "151207b2412816c276165b4e7a3f5f1e714221100a21ecf96cc793473b16f9de",
+        "sourceTitle": "DoorDash Will No Longer Allow Hemp Product Deliveries Through Its Platform Due To Federal Ban",
+        "sourceExcerpt": "The on-demand delivery platform DoorDash says it will no longer support sales of consumable hemp-derived products due to a federal ban that is set to take effect on Friday. As of Tuesday, the company said in an update…",
+        "title": "DoorDash n'autorisera plus la livraison de produits en chanvre via sa plate-forme en raison de l'interdiction fédérale",
+        "excerpt": "La plate-forme de livraison à la demande DoorDash a déclaré qu'elle ne soutiendrait plus les ventes de produits consommables dérivés du chanvre en raison d'une interdiction fédérale qui devrait entrer en vigueur vendredi […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T10:07:53.748077+00:00"
+      }
+    },
+    {
+      "id": "171f6e1675635924dfa2",
+      "title": "House Funding Bill Would Not Delay This Week’s Hemp THC Product Ban, Leaving Industry’s Fate To Senate",
+      "url": "https://www.marijuanamoment.net/house-funding-bill-would-not-delay-this-weeks-hemp-thc-product-ban-leaving-industrys-fate-to-senate/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-08T19:48:22+00:00",
+      "collectedAt": "2026-12-09T10:07:48.509549+00:00",
+      "excerpt": "House leaders on Tuesday unveiled legislation to fund the government that does not include any provisions to prevent the federal recriminalization of hemp THC products that is currently scheduled to take effect on…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-19384b1743a94486a729.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/06/MaxPixel.freegreatpicture.com-Grass-Plant-Marijuana-Nature-Leaf-Hashish-3364697-e1549572889614.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e6f81bdb5ca0b86e29bfb3c8bc46f951866fc6c731e753c81078a7507282bf56",
+        "sourceTitle": "House Funding Bill Would Not Delay This Week’s Hemp THC Product Ban, Leaving Industry’s Fate To Senate",
+        "sourceExcerpt": "House leaders on Tuesday unveiled legislation to fund the government that does not include any provisions to prevent the federal recriminalization of hemp THC products that is currently scheduled to take effect on…",
+        "title": "Le projet de loi sur le financement de la maison ne retardera pas l'interdiction des produits de chanvre THC cette semaine, laissant le destin de l'industrie au Sénat",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T10:07:53.748077+00:00"
+      }
+    },
     {
       "id": "a31356647d7cd27f258e",
       "title": "Federal Court Lifts Block On DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access",
@@ -103,6 +260,26 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-08T18:00:36.882847+00:00"
       }
+    },
+    {
+      "id": "84a534319cd80bf89d89",
+      "title": "Tilray va fournir plus d’une demi-tonne de cannabis médical aux hôpitaux italiens",
+      "url": "https://www.newsweed.fr/tilray-va-fournir-plus-dune-demi-tonne-de-cannabis-medical-aux-hopitaux-italiens/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-08T15:08:11+00:00",
+      "collectedAt": "2026-12-09T10:07:48.509549+00:00",
+      "excerpt": "Tilray a remporté quatre des six lots d’un appel d’offres lancé par l’autorité régionale de santé de Toscane. Annoncé le 8 décembre 2026, ce contrat prévoit que la filiale italienne de la société, Tilray Medical Italia…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6ab7fd1e55fe68e188cd.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/tilray-italie-fournisseur-cannabis-medical.jpg"
     },
     {
       "id": "c22a4156f0b7590f1842",
@@ -408,6 +585,26 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-08T13:30:01.398536+00:00"
       }
+    },
+    {
+      "id": "82f40674e020fda866c2",
+      "title": "La Turquie vise le marché mondial du cannabis médical",
+      "url": "https://www.newsweed.fr/turquie-marche-mondial-cannabis-medical/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-08T09:38:30+00:00",
+      "collectedAt": "2026-12-09T10:07:48.509549+00:00",
+      "excerpt": "La Turquie pose désormais les bases d’une industrie du cannabis médical capable de rivaliser sur les marchés internationaux. S’appuyant sur son expertise agricole et son secteur pharmaceutique, le pays s’oriente…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-fa90f368d387203173ba.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/cannabis-medical-turquie.jpg"
     },
     {
       "id": "edf383524b1df1387729",
@@ -12930,9 +13127,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 321,
-    "eligible": 321,
+    "available": 325,
+    "eligible": 325,
     "status": "ok",
-    "updatedAt": "2026-12-08T18:00:36.882847+00:00"
+    "updatedAt": "2026-12-09T10:07:53.748077+00:00"
   }
 }
