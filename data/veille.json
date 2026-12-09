@@ -1,13 +1,61 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-08T09:38:07Z",
-  "last_success": "2026-12-08T09:38:07Z",
+  "checked_at": "2026-12-09T10:14:13Z",
+  "last_success": "2026-12-09T10:14:13Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 3,
+  "new_items": 6,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRkNaR1dXT0FCNG8tVlpCaEJ6NTdfTl94V21fVHRhR1BJVDV2VVhjSUc5UXQ3X2dVVnZZZFFWaG9FX0lya3hPbDdfSjg2MTVrSC1WZEM3MW1Hc3I0LTRaZktPcXRyaEU5LWRfSEJLSktjWmt1cmx4MmpJMmpKUVhsUU96UURwMG55TnEzZmgtU2RIbFZvdTVJblVYREZuLVF4THF3cXIxQ0djMk1Ga3ZvTm94Nk9NLXNDTGlsT2FOZ0prU0poU1ItQWNZVWpQeXhjbmxPb21XbVlfMmFEVlBBd0c4VUlSM1Q1UndpSlEtVVVwbFZ5eGtuSnp4eUhkeUZ3SnluN0pIUGQ4dW95SktlU3o3UVhlbHJQb3RzR1ViZjlSTldjZmlOZw?oc=5",
+      "title": "Ban on sale, storage of smoking materialCP prohibits rolling papers, Gogo cones and Perfect Rolls for two months - Dailyhunt",
+      "topic": "Vape & accessoires",
+      "domain": "Dailyhunt",
+      "published_at": "2026-12-09T00:49:59Z",
+      "first_seen": "2026-12-09T10:14:13Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xMkhIYVFZU3ZPYUhSMUxHYnlkbXh4RjlHN2cwWG9RN3NXYXlHYmRScndaQVlwejhwa0R3?oc=5",
+      "title": "GE Impact: Ahmedabad Police Extends Gogo Paper Ban to Online Marketplaces – Gujarat Exclusive - Howl.Link",
+      "topic": "Vape & accessoires",
+      "domain": "Howl.Link",
+      "published_at": "2026-12-08T21:08:06Z",
+      "first_seen": "2026-12-09T10:14:13Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4ydjEzUkhUZGJqVWg5M2RJS3h0UHZuenRtMVhfVERFamg2OUNBV1dPdFI4X2VZWGFjZG5UYU1MeU5TWUJxWmJqdHNRXzhjeHhHbVowd1hJNmIzLTFiZ05VSTFtaFBiVHQ5ZTR2dHJpMTAtZ3g0QVVGY3JB?oc=5",
+      "title": "Ahmedabad Police Ban Rolling Papers and Smoking Cones - Urban Acres",
+      "topic": "Vape & accessoires",
+      "domain": "Urban Acres",
+      "published_at": "2026-12-08T15:09:44Z",
+      "first_seen": "2026-12-09T10:14:13Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONlFBdGN4T1otcXBJM1dZZUZXM1FKMkYwT25sMEhZLVNlVkFvWlVGSm1uR1BHWkdxUFBZaklraDVzVkhXeVI4NXliNmdBU2Z5cEQtMnJnMXhOX1FFU0o3dHh0SDNxYk8tLXdKMDdEb05DdEZHTjh1Wlg1bkM2OXlRaWRudW5EOC11dDN2QzVlekkwdVBZcno2MGhVNVdnWU45Q3FmMDU0VWM4dF85QlgwZldkX0hkTzlLYUwwc2F5MjcxeVpGTnQtcHFoaWI2a19vaWlQbFlGdFBlMlFFSGc?oc=5",
+      "title": "Ahmedabad Police Ban Sale and Storage of Rolling Papers, Smoking Cones Across City Until February - Gujarat Samachar",
+      "topic": "Vape & accessoires",
+      "domain": "Gujarat Samachar",
+      "published_at": "2026-12-08T14:32:21Z",
+      "first_seen": "2026-12-09T10:14:13Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObWNzeUtENVVZNkRURXlvdGt2ODdFd0J1Uk52eUY0T1cwTm9rQnpEV3ZPbUpoWHdmUUtFdm5iNDJTR3hzT3hYejVLXzFKNkNjTjQ2cVdHTFlDOXJSeWNfWWxKX0VHSVRyM3FkREhYeHI0cGRXZW1odk9GTTM3cnRZbXdMeFRleDJWaWoyUFNXZ204dHJaM2I3S2lwbG84UjZyTWhJbDlraTJqM1k?oc=5",
+      "title": "STORZ & BICKEL Unveils X-Pad Accessory for VOLCANO HYBRID - TipRanks",
+      "topic": "Vape & accessoires",
+      "domain": "TipRanks",
+      "published_at": "2026-12-08T12:46:30Z",
+      "first_seen": "2026-12-09T10:14:13Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUVSSFFaZGtKUFhkc1V3bHloX1FHeXVNZW54YmtZM3ctdGNvLWg4a05BLUFncXNsZ2xBa2QxNlZDT2NQODZBdHBlcFJ3djl1N0hNU2RGbW8yenJHeDEtMFJmc2dYSVJ6LXFtMkc2QTFNUkhoUk9VVUM2TnVZOGFELThGbG5HOTZ4OFJaRk5LWWZKdldwenZMUFNRQzRVYjhkTWZVcnBYVmJUdw?oc=5",
+      "title": "Smoore Grants 1,080,000 Awarded Shares to Five Employees - TipRanks",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TipRanks",
+      "published_at": "2026-12-07T12:15:32Z",
+      "first_seen": "2026-12-09T10:14:13Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFpLTTA2MkVveFhhUzdKa3piTVBaSUZVQjYtcFlfUjF1SE8tMFRKWnZ5eDBxRm5kUzZiaWdTNmVwUGxFV0l3ZTNPMG9rQXNCTHlfUlNSZU81NzdfSlFtazJGREFvWi1UbG5nNXhsSURONEptb2RnY2NhOTREMlZrSkt0VjRJeEJNWTRFVUVoeGRYVWE5bTRmZ0l4bzNwSTd5ZVoxYkVTUUVGX2VrSUJZMjFId1ZIenZMTGEzZ0tXbUxNX1Nz?oc=5",
       "title": "Turning Point Brands (NYSE:TPB) Sales Jump Twenty-Seven Percent as Pouch Demand Soars - Kalkine Media",
