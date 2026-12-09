@@ -1,75 +1,369 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-09T13:50:19.102086+00:00",
-  "lastSuccess": "2026-12-09T13:50:19.102086+00:00",
+  "attemptedAt": "2026-12-09T18:27:43.636500+00:00",
+  "lastSuccess": "2026-12-09T18:27:43.636500+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
+      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
+      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
+      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
+      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
+      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
+      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
+      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
     }
   ],
   "items": [
+    {
+      "id": "9b1f7046d608ee17f313",
+      "title": "More Than 30 GOP Lawmakers Rally To Federally Ban Hemp THC Products This Week",
+      "url": "https://www.marijuanamoment.net/more-than-30-gop-lawmakers-rally-to-federally-ban-hemp-thc-products-this-week/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-09T17:01:53+00:00",
+      "collectedAt": "2026-12-09T18:27:43.636500+00:00",
+      "excerpt": "A group of 31 Republican members of Congress sent a letter urging leaders to allow a federal ban on hemp THC products to take effect as scheduled on Friday without further delay. Led by Rep. Mary Miller (R-IL), the…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f6d6e3017b3a752c4b30.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/16041577621_7eb25d0564_k.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0beb11db010f19b26c20b9bd696f08d9d6d79c2df4c300c6242d497e720936f4",
+        "sourceTitle": "More Than 30 GOP Lawmakers Rally To Federally Ban Hemp THC Products This Week",
+        "sourceExcerpt": "A group of 31 Republican members of Congress sent a letter urging leaders to allow a federal ban on hemp THC products to take effect as scheduled on Friday without further delay. Led by Rep. Mary Miller (R-IL), the…",
+        "title": "Plus de 30 législateurs républicains se rassemblent pour interdire les produits à base de chanvre THC cette semaine",
+        "excerpt": "Un groupe de 31 membres républicains du Congrès a envoyé une lettre exhortant les dirigeants à permettre à une interdiction fédérale des produits à base de chanvre THC de prendre effet comme prévu vendredi sans plus tarder […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T18:27:48.057878+00:00"
+      }
+    },
+    {
+      "id": "ed8b4e989b5f00f82955",
+      "title": "Inside Poland's Medical Cannabis Supply Chain: Who Supplies the €60m Market?",
+      "url": "https://businessofcannabis.com/inside-polands-medical-cannabis-supply-chain-who-supplies-a-45-million-plus/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-09T16:48:58+00:00",
+      "collectedAt": "2026-12-09T18:27:43.636500+00:00",
+      "excerpt": "Poland first domestic cultivators are beggining to emerge, but who supplies its current import-only market?",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c6d3aa7d9ec844f8080f.jpg",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/7cae8b67-055d-4dd7-88bc-ba0cc22ef33c/mxgd3fzw-marcin-jozwiak-kGoPcmpPT7c-unsplash.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3ea963503508ee7e45084bb15669b2abfccee9e7cd99b3306f9191270f061bba",
+        "sourceTitle": "Inside Poland's Medical Cannabis Supply Chain: Who Supplies the €60m Market?",
+        "sourceExcerpt": "Poland first domestic cultivators are beggining to emerge, but who supplies its current import-only market?",
+        "title": "À l'intérieur de la chaîne d'approvisionnement du cannabis médical en Pologne: qui approvisionne le marché de 60 millions de livres sterling?",
+        "excerpt": "La Pologne commence à demander l’émergence de cultivateurs nationaux, mais qui approvisionne son marché actuel à l’importation seulement ?",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T18:27:48.057878+00:00"
+      }
+    },
+    {
+      "id": "b33a827d6a6be9d46b72",
+      "title": "CBD en complément alimentaire : le premier feu vert européen tombe à 2 mg par jour",
+      "url": "https://lecannabiste.com/cbd-en-complement-alimentaire-le-premier-feu-vert-europeen-tombe-a-2-mg-par-jour/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-09T16:31:00+00:00",
+      "collectedAt": "2026-12-09T18:27:43.636500+00:00",
+      "excerpt": "L'EFSA a jugé un CBD sûr en complément alimentaire pour la première fois, mais seulement une version synthétique à 2 mg par jour, tandis que les extraits de plante restent bloqués.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-710af1d640471b007a1e.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/une-cbd-europe.webp"
+    },
+    {
+      "id": "3442390908cc5d77d093",
+      "title": "Federal Hemp Restrictions Scheduled For This Week Could Make America’s Dementia Care Crisis Worse (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/federal-hemp-restrictions-scheduled-for-this-week-could-make-americas-dementia-care-crisis-worse-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-09T15:58:07+00:00",
+      "collectedAt": "2026-12-09T18:27:43.636500+00:00",
+      "excerpt": "“The problem was never that hemp was legal. It was that it was never properly regulated. The solution is to finish that work, not to undo it.” By Brad Feuer, Healer She is 97, has vascular dementia and still lives at…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-7bb0ba05fd16c3f6e4c7.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/02/cbd-infos-tCZVzr9TvxQ-unsplash-1-e1739542301633.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "7c6f98122540226dd9e9b07455d3d7961e63ccb054ff73fd3b2873db9604e14c",
+        "sourceTitle": "Federal Hemp Restrictions Scheduled For This Week Could Make America’s Dementia Care Crisis Worse (Op-Ed)",
+        "sourceExcerpt": "“The problem was never that hemp was legal. It was that it was never properly regulated. The solution is to finish that work, not to undo it.” By Brad Feuer, Healer She is 97, has vascular dementia and still lives at…",
+        "title": "Les restrictions fédérales sur le chanvre prévues pour cette semaine pourraient aggraver la crise des soins de la démence aux États-Unis (Tribune)",
+        "excerpt": "« Le problème n’a jamais été que le chanvre était légal. Il n’a jamais été correctement réglementé. La solution est de terminer ce travail, pas de le défaire. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T18:27:48.057878+00:00"
+      }
+    },
+    {
+      "id": "f0832bf0b7b883cdeb43",
+      "title": "Portland, Oregon to Consider Restructuring Cannabis Licensing and Late Fees",
+      "url": "https://ganjapreneur.com/portland-oregon-to-consider-restructuring-cannabis-licensing-and-late-fees/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-09T15:33:16+00:00",
+      "collectedAt": "2026-12-09T18:27:43.636500+00:00",
+      "excerpt": "Officials in Portland, Oregon, are considering stricter rules for the city’s cannabis licensing and late fees after some $300,000 has gone uncollected since 2018, KATU reports. Portland’s Deferred Payment program, which…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-138e1f29ffde06d25bf9.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/12/portland-river.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "035fa606840db81fb628b15700bf6aae29bb968c79d936696f19bde85a6e32e6",
+        "sourceTitle": "Portland, Oregon to Consider Restructuring Cannabis Licensing and Late Fees",
+        "sourceExcerpt": "Officials in Portland, Oregon, are considering stricter rules for the city’s cannabis licensing and late fees after some $300,000 has gone uncollected since 2018, KATU reports. Portland’s Deferred Payment program, which…",
+        "title": "Portland, Oregon, envisage de restructurer les licences de cannabis et les frais de retard",
+        "excerpt": "Les responsables de Portland, dans l’Oregon, envisagent des règles plus strictes pour l’octroi de licences de cannabis et les frais de retard de la ville après qu’environ 300 000 $ n’ont pas été collectés depuis 2018, rapporte KATU […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T18:27:48.057878+00:00"
+      }
+    },
+    {
+      "id": "953bc085b29a2fc2c8a6",
+      "title": "Report: Missouri Cannabis Industry Supports Over 43,000 Jobs",
+      "url": "https://ganjapreneur.com/report-missouri-cannabis-industry-supports-over-43000-jobs/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-09T15:31:27+00:00",
+      "collectedAt": "2026-12-09T18:27:43.636500+00:00",
+      "excerpt": "\\An economic impact study of Missouri’s cannabis industry found that the sector supports approximately 43,400 jobs statewide and generates about $6.6 billion in economic output for the industry’s ancillary services, the…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5b5f03f969c340b87716.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/03/paper-bag-cannabis.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3161c62760661b24855119b4004c8cf62909c9e9472766bf721493b9609e3d86",
+        "sourceTitle": "Report: Missouri Cannabis Industry Supports Over 43,000 Jobs",
+        "sourceExcerpt": "\\An economic impact study of Missouri’s cannabis industry found that the sector supports approximately 43,400 jobs statewide and generates about $6.6 billion in economic output for the industry’s ancillary services, the…",
+        "title": "L’industrie du cannabis du Missouri soutient plus de 43 000 emplois",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T18:27:48.057878+00:00"
+      }
+    },
+    {
+      "id": "373347ca94179c2f534c",
+      "title": "Hemp THC Product Ban Remains On Track For Friday Under Senate And House Funding Bills",
+      "url": "https://www.marijuanamoment.net/hemp-thc-product-ban-remains-on-track-for-friday-under-senate-and-house-funding-bills/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-09T14:52:35+00:00",
+      "collectedAt": "2026-12-09T18:27:43.636500+00:00",
+      "excerpt": "There are no provisions to prevent the federal recriminalization of hemp THC products that is currently scheduled to take effect on Friday in large-scale government funding bills released by leaders in either chamber of…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-09ad368a3a89d8e17a27.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-hand-leaf-1-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f2e092aa8bb2fe49c93e25e10a21f5f98bcd534ecf11e8ec4848099b618692c2",
+        "sourceTitle": "Hemp THC Product Ban Remains On Track For Friday Under Senate And House Funding Bills",
+        "sourceExcerpt": "There are no provisions to prevent the federal recriminalization of hemp THC products that is currently scheduled to take effect on Friday in large-scale government funding bills released by leaders in either chamber of…",
+        "title": "L'interdiction des produits de chanvre THC reste sur la bonne voie pour vendredi en vertu des projets de loi de financement du Sénat et de la Chambre",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T18:27:48.057878+00:00"
+      }
+    },
+    {
+      "id": "de10ccdfadafb3c75c4f",
+      "title": "Medical Marijuana Business Sues DEA Over Right To Serve Patients Visiting From Other States",
+      "url": "https://www.marijuanamoment.net/medical-marijuana-business-sues-dea-over-right-to-serve-patients-visiting-from-other-states/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-09T14:19:46+00:00",
+      "collectedAt": "2026-12-09T18:27:43.636500+00:00",
+      "excerpt": "An Arkansas medical marijuana company is suing the Drug Enforcement Administration (DEA) over restrictions the agency is imposing on its ability to sell cannabis to patients visiting from other states in order to…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c2d839ac1a8d391c5b9c.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/07/7691494420_d23972b01c_b.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "bd19c09cdeed2a68d0f3586c9b4f23acc82c72dd01cf369c34f99ef0dc774840",
+        "sourceTitle": "Medical Marijuana Business Sues DEA Over Right To Serve Patients Visiting From Other States",
+        "sourceExcerpt": "An Arkansas medical marijuana company is suing the Drug Enforcement Administration (DEA) over restrictions the agency is imposing on its ability to sell cannabis to patients visiting from other states in order to…",
+        "title": "Medical Marijuana Business poursuit DEA sur le droit de servir les patients en visite d'autres États",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T18:27:48.057878+00:00"
+      }
+    },
+    {
+      "id": "24adb018fe528fe5f8d5",
+      "title": "Cannabis bei MS: Wo die Daten belastbar sind und wo nicht",
+      "url": "https://www.hanf-magazin.com/medizin/hanfmedizin-bei-erkrankungen/cannabis-multiple-sklerose-studienlage-evidenz/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-09T14:00:00+00:00",
+      "collectedAt": "2026-12-09T18:27:43.636500+00:00",
+      "excerpt": "Ein Gastbeitrag des MS Info Channel geht die randomisierten Studien zu Cannabis bei Multipler Sklerose durch und trennt dabei konsequent, was objektiv gemessen und was von Betroffenen selbst eingeschätzt wurde. Der…",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f69b9ce3173f239e7926.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-nahaufnahme-einer-cannabisbluete-mit-harz-featured-84569.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "b43ae2e5f8490a49a7758d50f9ca96474bb23925542b4a3e1979cadc0098e172",
+        "sourceTitle": "Cannabis bei MS: Wo die Daten belastbar sind und wo nicht",
+        "sourceExcerpt": "Ein Gastbeitrag des MS Info Channel geht die randomisierten Studien zu Cannabis bei Multipler Sklerose durch und trennt dabei konsequent, was objektiv gemessen und was von Betroffenen selbst eingeschätzt wurde. Der…",
+        "title": "Cannabis chez les patients atteints de maladie de Charcot : où les données sont fiables et où non",
+        "excerpt": "Un article de contributeur du MS Info Channel examine les études randomisées sur le cannabis chez les patients atteints de maladie de Charcot et distingue clairement ce qui a été mesuré objectivement et ce qui a été évalué par les patients eux-mêmes […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-09T18:27:48.057878+00:00"
+      }
+    },
     {
       "id": "5c56983cd4673e5a7678",
       "title": "Cannabis Stocks Today — Tuesday 08 December 2026: Tilray trades just below $2",
@@ -13059,202 +13353,6 @@
         "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
         "translatedAt": "2026-11-13T08:48:41.797806+00:00"
       }
-    },
-    {
-      "id": "68df20d073c8523abbc2",
-      "title": "Glaucome : l’usage quotidien de cannabis associé à 39 % de risque en moins",
-      "url": "https://lecannabiste.com/glaucome-lusage-quotidien-de-cannabis-associe-a-39-de-risque-en-moins/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-09T17:52:00+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "Une vaste étude américaine associe l'usage quotidien de cannabis à moins de glaucome, sans pour autant prouver un effet protecteur.",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules"
-      ],
-      "kind": "Article",
-      "image": "assets/live-fe13e201f2df793ba67e.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/gros-plan-oeil-humain.webp"
-    },
-    {
-      "id": "0b13bd502e7767328ad6",
-      "title": "La faillite de Bedrocan retarde la réforme du cannabis médical aux Pays-Bas",
-      "url": "https://www.newsweed.fr/faillite-bedrocan-retarde-reforme-cannabis-medical-pays-bas/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-09T17:00:40+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "La faillite de Bedrocan continue de bouleverser le cannabis médical aux Pays-Bas. Dans une note gouvernementale datée du 26 octobre 2026, le ministère néerlandais de la Santé reconnaît que la disparition de l’actuel…",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-38a893beb8e120afbd77.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/bedrocan-reforme-cannabis-medical-pays-bas.jpg"
-    },
-    {
-      "id": "e11b8691562460863cce",
-      "title": "New Hampshire : les démocrates rouvrent la voie à la légalisation du cannabis",
-      "url": "https://lecannabiste.com/new-hampshire-les-democrates-rouvrent-la-voie-a-la-legalisation-du-cannabis/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-09T15:42:00+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "La victoire démocrate dans les deux chambres du New Hampshire rouvre la voie à la légalisation du cannabis récréatif, dernier État fermé de Nouvelle-Angleterre.",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-4a3fe121ac94d1d5d079.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/vote-legalisation-new-hampshire.webp"
-    },
-    {
-      "id": "c22be41b548798138873",
-      "title": "Pennsylvania: Senate Flip Provides Pathway for Adult-Use Legalization",
-      "url": "https://norml.org/blog/2026/11/09/pennsylvania-senate-flip-provides-pathway-for-adult-use-legalization/",
-      "source": "NORML",
-      "sourceFeed": "https://norml.org/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-09T15:08:09+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "\"For far too long, Pennsylvania has existed as an island of cannabis prohibition. It is high time for lawmakers to regulate the adult-use market and put an end to the failed policy of marijuana prohibition in the…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-650b87821ff89086024e.png",
-      "credit": "NORML · image de l’article",
-      "imageSource": "https://norml.org/wp-content/uploads/2026/11/pennsylvania-marijuana-sign.png",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "2974c9c6607be4471a89943e193e3afe615d28b8225580d26ff9136d38f2c533",
-        "sourceTitle": "Pennsylvania: Senate Flip Provides Pathway for Adult-Use Legalization",
-        "sourceExcerpt": "\"For far too long, Pennsylvania has existed as an island of cannabis prohibition. It is high time for lawmakers to regulate the adult-use market and put an end to the failed policy of marijuana prohibition in the…",
-        "title": "Pennsylvanie: le changement de majorité au Sénat ouvre la voie à la légalisation de l’usage adulte du cannabis",
-        "excerpt": "\"Pendant trop longtemps, la Pennsylvanie a existé comme une île de prohibition du cannabis […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "44fe420fcf133728476c",
-      "title": "3 Monate Frist für Nepals Regierung: Oberstes Gericht ordnet Regeln für Hanf an",
-      "url": "https://www.hanf-magazin.com/politik/international/nepal-oberstes-gericht-hanf-regeln-frist/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-09T15:00:00+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "Nepals Oberstes Gericht verpflichtet die Regierung, Regeln für den kontrollierten Hanfanbau zu erlassen. Das Urteil stammt vom Mai 2025, lesbar ist es erst seit wenigen Tagen, und wann die Frist zu laufen beginnt, ist…",
-      "topics": [
-        "Lois & société",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-cf4293867c1687d9e4de.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-makroaufnahme-eines-einzelnen-hanfblatte-featured-83881.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "98df5776930bf2a56074cccbd50e73f8e70be8252ffe83f0e6440d89ef55096e",
-        "sourceTitle": "3 Monate Frist für Nepals Regierung: Oberstes Gericht ordnet Regeln für Hanf an",
-        "sourceExcerpt": "Nepals Oberstes Gericht verpflichtet die Regierung, Regeln für den kontrollierten Hanfanbau zu erlassen. Das Urteil stammt vom Mai 2025, lesbar ist es erst seit wenigen Tagen, und wann die Frist zu laufen beginnt, ist…",
-        "title": "3 mois de délai pour le gouvernement du Népal : le Tribunal suprême fixe des règles pour le chanvre",
-        "excerpt": "Le Tribunal suprême du Népal oblige le gouvernement à établir des règles pour l'exploitation contrôlée du chanvre […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "bc843627841a3a95c3f1",
-      "title": "Missouri AG Suing Four Retailers for Illegal Cannabis Sales",
-      "url": "https://ganjapreneur.com/missouri-ag-suing-four-retailers-for-illegal-cannabis-sales/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-09T14:54:54+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "Missouri Attorney General Catherine Hanaway announced last week that her office is suing four retailers for allegedly selling illegal THC products that were falsely marketed as hemp. Hanaway’s office also said that the…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-dd5fa17d1e26cbe84ffd.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/lawsuit-rejected.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "16a51497c084d270bea649bea97f1c228a13fa71629b73efdd5623e97b84f275",
-        "sourceTitle": "Missouri AG Suing Four Retailers for Illegal Cannabis Sales",
-        "sourceExcerpt": "Missouri Attorney General Catherine Hanaway announced last week that her office is suing four retailers for allegedly selling illegal THC products that were falsely marketed as hemp. Hanaway’s office also said that the…",
-        "title": "Le procureur général du Missouri poursuit quatre détaillants pour vente illégale de cannabis",
-        "excerpt": "La procureure générale du Missouri, Catherine Hanaway, a annoncé la semaine dernière que son bureau poursuivait quatre détaillants pour avoir prétendument vendu des produits illégaux de THC faussement commercialisés sous le nom de chanvre […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "1a782b5e7cbe7e9ab399",
-      "title": "Kentucky Medical Cannabis Program Surpasses 30,000 Patients",
-      "url": "https://ganjapreneur.com/kentucky-medical-cannabis-program-surpasses-30000-patients/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-09T14:54:47+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "More than 30,000 patients have registered for the Kentucky medical cannabis program, WNKY reports. Lt. Gov. Jacqueline Coleman (D) announced the milestone last Thursday during the weekly Team Kentucky update. Officials…",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-4db309a90d846a98ba5d.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/09/medical-cannabis.jpeg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "501af3d1dc17370f6780d37bcd12a482cd9b919ff9d6362574f4d7c4f66c723a",
-        "sourceTitle": "Kentucky Medical Cannabis Program Surpasses 30,000 Patients",
-        "sourceExcerpt": "More than 30,000 patients have registered for the Kentucky medical cannabis program, WNKY reports. Lt. Gov. Jacqueline Coleman (D) announced the milestone last Thursday during the weekly Team Kentucky update. Officials…",
-        "title": "Le programme de cannabis médical du Kentucky dépasse les 30 000 patients",
-        "excerpt": "Plus de 30 000 patients se sont inscrits au programme de cannabis médical du Kentucky, rapporte WNKY. Le lieutenant-gouverneur Jacqueline Coleman (D) a annoncé cette étape jeudi dernier lors de la mise à jour hebdomadaire de l'équipe du Kentucky […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13263,9 +13361,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 329,
-    "eligible": 329,
+    "available": 333,
+    "eligible": 333,
     "status": "ok",
-    "updatedAt": "2026-12-09T13:50:21.766399+00:00"
+    "updatedAt": "2026-12-09T18:27:48.057878+00:00"
   }
 }
