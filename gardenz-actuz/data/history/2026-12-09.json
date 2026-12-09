@@ -1,75 +1,211 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-09T10:07:48.509549+00:00",
-  "lastSuccess": "2026-12-09T10:07:48.509549+00:00",
+  "attemptedAt": "2026-12-09T13:50:19.102086+00:00",
+  "lastSuccess": "2026-12-09T13:50:19.102086+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
+      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
+      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
+      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
+      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
+      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
+      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
+      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-09T10:07:48.509549+00:00"
+      "checkedAt": "2026-12-09T13:50:19.102086+00:00"
     }
   ],
   "items": [
+    {
+      "id": "5c56983cd4673e5a7678",
+      "title": "Cannabis Stocks Today — Tuesday 08 December 2026: Tilray trades just below $2",
+      "url": "https://businessofcannabis.com/cannabis-stocks-today-tuesday-08-december-2026-tilray-trades-just-below-2/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-09T13:21:46+00:00",
+      "collectedAt": "2026-12-09T13:50:19.102086+00:00",
+      "excerpt": "Cannabis equities are mixed early in the New York session on Tuesday, with US trading intraday and roughly 15 minutes past the open. OTC-quoted names often lag by a trading day, so several…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6cd6c58497e886559024.png",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/bedf243a-8a0b-4798-b03d-db8796efdc67/mx7o6nhw-Cash-Companies-Cannabis-41.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "54b49a059c3013831bd5d2dd75f8ce87eb9580ffe471ee0c9d52fa32259549a0",
+        "sourceTitle": "Cannabis Stocks Today — Tuesday 08 December 2026: Tilray trades just below $2",
+        "sourceExcerpt": "Cannabis equities are mixed early in the New York session on Tuesday, with US trading intraday and roughly 15 minutes past the open. OTC-quoted names often lag by a trading day, so several…",
+        "title": "Cannabis Stocks Aujourd'hui Mardi 08 Décembre 2026: Tilray se négocie juste en dessous de 2 $",
+        "excerpt": "Les actions de cannabis sont mélangées au début de la session de New York mardi, avec des échanges intrajournaliers aux États-Unis et environ 15 minutes après l’ouverture […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T13:50:21.766399+00:00"
+      }
+    },
+    {
+      "id": "05222ef522176b72eb34",
+      "title": "Congressional Defense Bills Would Extend Military Psychedelics Research Program Until 2033",
+      "url": "https://www.marijuanamoment.net/congressional-defense-bills-would-extend-military-psychedelics-research-program-until-2033/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-09T13:19:48+00:00",
+      "collectedAt": "2026-12-09T13:50:19.102086+00:00",
+      "excerpt": "Leaders in the House and Senate have released competing large-scale defense bills that both contain identical provisions to extend a psychedelics research effort at the Department of Defense (DOD) for an additional six…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-061829129521d4554da9.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/05/us-capitol-congress-psilocybin-psychedelic-mushroom.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f909fe786c04d59ae73c2bf0214fe7cf97112c443466ea73af938342dbdb7b03",
+        "sourceTitle": "Congressional Defense Bills Would Extend Military Psychedelics Research Program Until 2033",
+        "sourceExcerpt": "Leaders in the House and Senate have released competing large-scale defense bills that both contain identical provisions to extend a psychedelics research effort at the Department of Defense (DOD) for an additional six…",
+        "title": "Les projets de loi de défense du Congrès prolongeraient le programme de recherche psychédélique militaire jusqu'en 2033",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T13:50:21.766399+00:00"
+      }
+    },
+    {
+      "id": "b68dcc24074833c1e408",
+      "title": "New York Governor Proposes Cutting Marijuana Business Fees And Easing Industry Regulations",
+      "url": "https://www.marijuanamoment.net/new-york-governor-proposes-cutting-marijuana-business-fees-and-easing-industry-regulations/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-09T12:16:57+00:00",
+      "collectedAt": "2026-12-09T13:50:19.102086+00:00",
+      "excerpt": "New York’s governor is including large cuts to dozens of fees imposed on marijuana businesses and a relaxation of several rules that cannabis industry operators need to follow in a large-scale “regulatory reset” package…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-fe0c81f79fbe10176871.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/Wild-Creek-Visit_Max-Jackson_ILCE-7RM3_0014.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "c8cb5f8c096404220220a5a4496f0ee9ecb2364f51cc1df624192966ff694576",
+        "sourceTitle": "New York Governor Proposes Cutting Marijuana Business Fees And Easing Industry Regulations",
+        "sourceExcerpt": "New York’s governor is including large cuts to dozens of fees imposed on marijuana businesses and a relaxation of several rules that cannabis industry operators need to follow in a large-scale “regulatory reset” package…",
+        "title": "Le gouverneur de New York propose de réduire les frais d’affaires liés à la marijuana et d’assouplir la réglementation de l’industrie",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T13:50:21.766399+00:00"
+      }
+    },
+    {
+      "id": "c804a346fb6883c0cb48",
+      "title": "Court lets DEA cannabis biz restrictions take effect (Newsletter: December 9, 2026)",
+      "url": "https://www.marijuanamoment.net/court-lets-dea-cannabis-biz-restrictions-take-effect-newsletter-december-9-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-09T11:12:05+00:00",
+      "collectedAt": "2026-12-09T13:50:19.102086+00:00",
+      "excerpt": "Hemp debate in Congress continues as Friday ban approaches; DEA criticizes court’s HHC ruling; DoorDash stops delivering hemp products Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3deab65b940210eed367.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517248_1920-e1541068407515.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "7366b37b0e5e001c6825c955677eb7a6f122d050e0de5257350a8904f6d6d0a4",
+        "sourceTitle": "Court lets DEA cannabis biz restrictions take effect (Newsletter: December 9, 2026)",
+        "sourceExcerpt": "Hemp debate in Congress continues as Friday ban approaches; DEA criticizes court’s HHC ruling; DoorDash stops delivering hemp products Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+        "title": "La Cour laisse les restrictions du secteur du cannabis de la DEA entrer en vigueur (Newsletter: 9 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-09T13:50:21.766399+00:00"
+      }
+    },
     {
       "id": "8682cb0fdf47123b29ab",
       "title": "Cannabis et muscles : les gros consommateurs ont une poigne plus forte",
@@ -561,9 +697,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 13,
-    "eligible": 13,
+    "available": 17,
+    "eligible": 17,
     "status": "ok",
-    "updatedAt": "2026-12-09T10:07:53.748077+00:00"
+    "updatedAt": "2026-12-09T13:50:21.766399+00:00"
   }
 }
