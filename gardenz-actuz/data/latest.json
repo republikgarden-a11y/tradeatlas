@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-09T18:27:43.636500+00:00",
-  "lastSuccess": "2026-12-09T18:27:43.636500+00:00",
+  "attemptedAt": "2026-12-10T10:17:47.209242+00:00",
+  "lastSuccess": "2026-12-10T10:17:47.209242+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,233 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
+      "checkedAt": "2026-12-10T10:17:47.209242+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
+      "checkedAt": "2026-12-10T10:17:47.209242+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
+      "checkedAt": "2026-12-10T10:17:47.209242+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
+      "checkedAt": "2026-12-10T10:17:47.209242+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
+      "count": 7,
+      "checkedAt": "2026-12-10T10:17:47.209242+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-10T10:17:47.209242+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-10T10:17:47.209242+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-10T10:17:47.209242+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-09T18:27:43.636500+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-10T10:17:47.209242+00:00"
     }
   ],
   "items": [
+    {
+      "id": "740242151059346aef65",
+      "title": "Hanf-Glossar: 61 Begriffe aus Anbau, Produkt und Recht",
+      "url": "https://www.hanf-magazin.com/allgemeines-zum-thema-hanf/hanf-glossar-begriffe/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-10T07:00:00+00:00",
+      "collectedAt": "2026-12-10T10:17:47.209242+00:00",
+      "excerpt": "Wer sich in Hanf einliest, stolpert innerhalb weniger Minuten über Curing, PPFD, Allgemeinverfügung und Rosin. Dieses Glossar erklärt rund fünfzig Begriffe aus Anbau, Produkten, Chemie und Recht, kurz und ohne…",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-43869cf8b65783a6320f.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/10/hm-nahaufnahme-von-hanfblaettern-im-gegenlic-inline_0-83405.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "ce788e4c26e8ce49b488d268805a9ded8e49a1641dbe830f05f2e4f26f0318f0",
+        "sourceTitle": "Hanf-Glossar: 61 Begriffe aus Anbau, Produkt und Recht",
+        "sourceExcerpt": "Wer sich in Hanf einliest, stolpert innerhalb weniger Minuten über Curing, PPFD, Allgemeinverfügung und Rosin. Dieses Glossar erklärt rund fünfzig Begriffe aus Anbau, Produkten, Chemie und Recht, kurz und ohne…",
+        "title": "Glossaire du chanvre : 61 termes d'agriculture, de produit et de droit",
+        "excerpt": "Qui s'initie au chanvre, heurte en quelques minutes les notions de curing, PPFD, disposition générale et rosin […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-10T10:17:51.482492+00:00"
+      }
+    },
+    {
+      "id": "4087de5c209a925ed7a3",
+      "title": "Als die Satire wahr wurde: Die Keramik-Bong von Gmundner",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/marihuana-konsumprodukte/gmundner-keramik-bong-manufaktur-satire-serienprodukt/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-10T06:44:30+00:00",
+      "collectedAt": "2026-12-10T10:17:47.209242+00:00",
+      "excerpt": "Ein Satireportal erfand die Keramik-Bong, eine Manufaktur aus dem Jahr 1492 baute sie nach. Wie aus einem Witz ein Serienprodukt mit drei Dekoren wurde. Der Beitrag Als die Satire wahr wurde: Die Keramik-Bong von…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3340c9c32ade53b3a750.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/gmundner-keramik-bong-drei-dekore.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "e6ff02a0ed990a5d2f567d287677ab04a3d64a9ce969814b70684e0a3f591eb6",
+        "sourceTitle": "Als die Satire wahr wurde: Die Keramik-Bong von Gmundner",
+        "sourceExcerpt": "Ein Satireportal erfand die Keramik-Bong, eine Manufaktur aus dem Jahr 1492 baute sie nach. Wie aus einem Witz ein Serienprodukt mit drei Dekoren wurde. Der Beitrag Als die Satire wahr wurde: Die Keramik-Bong von…",
+        "title": "Quand la satire s'est révélée vraie : la bouteille en céramique de Gmundner",
+        "excerpt": "Un portail de satire a conçu la bouteille en céramique, une manufacture datant de 1492 l'a reproduite. Comment un simple jeu d'esprit est devenu un produit de série avec trois décors […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-10T10:17:51.482492+00:00"
+      }
+    },
+    {
+      "id": "443a66afeb57ca46f120",
+      "title": "House GOP Government Funding Plan Does Not Include Federal Hemp Industry Protections",
+      "url": "https://ganjapreneur.com/house-gop-government-funding-plan-does-not-include-federal-hemp-industry-protections/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-10T06:04:13+00:00",
+      "collectedAt": "2026-12-10T10:17:47.209242+00:00",
+      "excerpt": "A government funding plan unveiled on Tuesday by House Republicans does not contain any provisions to halt the federal intoxicating hemp ban, due to take effect December 11, The Hill reports. The ‘skinny’ continuing…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-cda8efc798d3b092e494.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/leafabstract.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4a83228d0c13f28d972c5ef3c39db8782b6e47dbb7b7e85594f0bebe37f70c2b",
+        "sourceTitle": "House GOP Government Funding Plan Does Not Include Federal Hemp Industry Protections",
+        "sourceExcerpt": "A government funding plan unveiled on Tuesday by House Republicans does not contain any provisions to halt the federal intoxicating hemp ban, due to take effect December 11, The Hill reports. The ‘skinny’ continuing…",
+        "title": "Le plan de financement du gouvernement de la Chambre GOP n'inclut pas les protections fédérales de l'industrie du chanvre",
+        "excerpt": "Un plan de financement du gouvernement dévoilé mardi par les républicains de la Chambre ne contient aucune disposition visant à mettre fin à l'interdiction fédérale du chanvre enivrant, qui doit entrer en vigueur le 11 décembre, rapporte The Hill […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-10T10:17:51.482492+00:00"
+      }
+    },
+    {
+      "id": "f732590ea2ce7ff5d63f",
+      "title": "Pennsylvania Lawmakers Add Cannabis to Alcohol and Tobacco Committee",
+      "url": "https://ganjapreneur.com/pennsylvania-lawmakers-add-cannabis-to-alcohol-and-tobacco-committee/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-10T06:01:30+00:00",
+      "collectedAt": "2026-12-10T10:17:47.209242+00:00",
+      "excerpt": "Pennsylvania lawmakers added “cannabis” to their Alcohol and Tobacco Committee, officially making it the Alcohol, Cannabis and Tobacco Committee. Sen. Marty Flynn (D) will serve as committee chair in the upcoming…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-06e7e510c276c62ef2c1.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/minnesota-hemp-brewing.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "957db38af37e5306aaba0d69476df2b39d0fe147d2af41b68db935acf2778d3c",
+        "sourceTitle": "Pennsylvania Lawmakers Add Cannabis to Alcohol and Tobacco Committee",
+        "sourceExcerpt": "Pennsylvania lawmakers added “cannabis” to their Alcohol and Tobacco Committee, officially making it the Alcohol, Cannabis and Tobacco Committee. Sen. Marty Flynn (D) will serve as committee chair in the upcoming…",
+        "title": "Les législateurs de Pennsylvanie ajoutent du cannabis au comité sur l'alcool et le tabac",
+        "excerpt": "Les législateurs de Pennsylvanie ont ajouté le «cannabis» à leur comité sur l’alcool et le tabac, ce qui en fait officiellement le comité sur l’alcool, le cannabis et le tabac […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-10T10:17:51.482492+00:00"
+      }
+    },
+    {
+      "id": "28360e0177e6ec80cc79",
+      "title": "New Minnesota Cannabis Industry Rules to Take Effect Jan. 1",
+      "url": "https://ganjapreneur.com/new-minnesota-cannabis-industry-rules-to-take-effect-jan-1/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-10T06:01:21+00:00",
+      "collectedAt": "2026-12-10T10:17:47.209242+00:00",
+      "excerpt": "Starting January 1, adult-use cannabis edibles and beverages in Minnesota will be allowed to contain up to 100 milligrams of non-psychoactive cannabinoids. Currently, so-called “ratio” products were only available to…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6072e42016f5bd4264b0.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/07/edible-products.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "7e87d73cd8aab21c0e6257e1cb9d70839b83b2f17284bb615879f41bdca349b8",
+        "sourceTitle": "New Minnesota Cannabis Industry Rules to Take Effect Jan. 1",
+        "sourceExcerpt": "Starting January 1, adult-use cannabis edibles and beverages in Minnesota will be allowed to contain up to 100 milligrams of non-psychoactive cannabinoids. Currently, so-called “ratio” products were only available to…",
+        "title": "Les règles de l'industrie du cannabis du New Minnesota entreront en vigueur le 1er janvier",
+        "excerpt": "À compter du 1er janvier, les boissons et produits comestibles à base de cannabis destinés aux adultes du Minnesota pourront contenir jusqu’à 100 milligrammes de cannabinoïdes non psychoactifs […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-10T10:17:51.482492+00:00"
+      }
+    },
     {
       "id": "9b1f7046d608ee17f313",
       "title": "More Than 30 GOP Lawmakers Rally To Federally Ban Hemp THC Products This Week",
@@ -13126,233 +13293,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-11-13T08:48:41.797806+00:00"
       }
-    },
-    {
-      "id": "4e357162281874a5d1c0",
-      "title": "Village Farms développe sa production de cannabis aux Pays-Bas, son activité en Europe bondit de 75%",
-      "url": "https://www.newsweed.fr/village-farms-developpe-production-cannabis-pays-bas/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-10T09:48:05+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "Le producteur canadien de cannabis Village Farms International poursuit son expansion aux Pays-Bas, où son deuxième site de culture, situé à Groningen, est désormais entièrement planté et se prépare à monter en…",
-      "topics": [
-        "Économie",
-        "Culture"
-      ],
-      "kind": "Article",
-      "image": "assets/live-807d79dd332caf147a69.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/leli-holland-production-cannabis.jpg"
-    },
-    {
-      "id": "b187cc4717ce111e57da",
-      "title": "French hemp industry seeks political support to double acreage and expand markets",
-      "url": "https://hemptoday.net/french-hemp-industry-seeks-political-support-to-double-acreage-and-expand-markets/",
-      "source": "HempToday",
-      "sourceFeed": "https://hemptoday.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-10T07:17:55+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "France’s industrial hemp industry is seeking commitments from candidates in the country’s 2027 presidential election to support a doubling of cultivation area, protect agricultural subsidies and expand markets for hemp…",
-      "topics": [
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-a111dd264e253d6c8ee1.jpg",
-      "credit": "HempToday · image de l’article",
-      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/11/cavac-biofib-1000x635-1.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "0895a54c5556076a962635dd4341a3b8d9df2d41cdb89678250c1d163f355b88",
-        "sourceTitle": "French hemp industry seeks political support to double acreage and expand markets",
-        "sourceExcerpt": "France’s industrial hemp industry is seeking commitments from candidates in the country’s 2027 presidential election to support a doubling of cultivation area, protect agricultural subsidies and expand markets for hemp…",
-        "title": "L’industrie française du chanvre cherche un soutien politique pour doubler la superficie et élargir les marchés",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "20834b63b6d1298c7801",
-      "title": "New Missouri Hemp and Cannabis Industry Rules Take Effect This Week",
-      "url": "https://ganjapreneur.com/new-missouri-hemp-and-cannabis-industry-rules-take-effect-this-week/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-10T07:09:15+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "Beginning Thursday, hemp-derived THC products, including delta-8 and THCA products, will be classified as “marijuana” in Missouri and only allowed to be sold at retailers with state-issued marijuana facility licenses…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-6072e42016f5bd4264b0.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/07/edible-products.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "9101af14eafffee0f7ebbb4ec6caf0c6e190469d8873672e57faee19a215bcdd",
-        "sourceTitle": "New Missouri Hemp and Cannabis Industry Rules Take Effect This Week",
-        "sourceExcerpt": "Beginning Thursday, hemp-derived THC products, including delta-8 and THCA products, will be classified as “marijuana” in Missouri and only allowed to be sold at retailers with state-issued marijuana facility licenses…",
-        "title": "Les nouvelles règles de l'industrie du chanvre et du cannabis du Missouri entrent en vigueur cette semaine",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "f59f310bf67f269691f0",
-      "title": "Four Michigan Communities Vote to Expand or Allow Cannabis Industry Operations During Election Day",
-      "url": "https://ganjapreneur.com/four-michigan-communities-vote-to-expand-or-allow-cannabis-industry-operations-during-election-day/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-10T07:05:00+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "Six Michigan communities voted on Election Day on local cannabis business operations, MLive reports. Four of the communities voted to expand or allow industry operations, while one voted to reduce licenses and another…",
-      "topics": [
-        "Lois & société",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-2a6ce604d4538dbd6932.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/mass-psych-initiative.jpeg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "03838b01f38a99d4f1b391545490c1e598976cd542681d9642a66b520f921e86",
-        "sourceTitle": "Four Michigan Communities Vote to Expand or Allow Cannabis Industry Operations During Election Day",
-        "sourceExcerpt": "Six Michigan communities voted on Election Day on local cannabis business operations, MLive reports. Four of the communities voted to expand or allow industry operations, while one voted to reduce licenses and another…",
-        "title": "Quatre communautés du Michigan votent pour étendre ou permettre les opérations de l'industrie du cannabis pendant le jour du scrutin",
-        "excerpt": "Six communautés du Michigan ont voté le jour de l’élection sur les activités commerciales locales du cannabis, rapporte MLive […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "794eac891c8353d36e12",
-      "title": "Workers at Zen Leaf Dispensary in Highland Park, IL End Relationship with Union",
-      "url": "https://ganjapreneur.com/workers-at-zen-leaf-dispensary-in-highland-park-il-end-relationship-with-union/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-10T07:03:00+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "Workers at Zen Leaf Dispensary in Highland Park, Illinois, last week received final approval to decertify their membership in the United Food and Commercial Workers (UFCW) Local 881. The workers voted 10-1 in October to…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-c00cb9e1f4b881617597.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/02/signatures.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "fbfd4c7b4006651bf73cae0cbe508966d149ca870cd39ab3d32b19b28da88db8",
-        "sourceTitle": "Workers at Zen Leaf Dispensary in Highland Park, IL End Relationship with Union",
-        "sourceExcerpt": "Workers at Zen Leaf Dispensary in Highland Park, Illinois, last week received final approval to decertify their membership in the United Food and Commercial Workers (UFCW) Local 881. The workers voted 10-1 in October to…",
-        "title": "Les travailleurs du dispensaire Zen Leaf à Highland Park, IL mettent fin à leur relation avec le syndicat",
-        "excerpt": "Les travailleurs du dispensaire Zen Leaf à Highland Park, dans l'Illinois, ont reçu la semaine dernière l'approbation finale pour décertifier leur adhésion à la section locale 881 des Travailleurs unis de l'alimentation et du commerce (TUAC) […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "ebd7b96cd3199aa3c953",
-      "title": "Halb so viel Morphin: Studie testet Cannabinoide bei akutem Nervenschmerz",
-      "url": "https://www.hanf-magazin.com/medizin/cannabismedizin-allgemein/cannabinoid-formulierung-morphin-einsparung-rct/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-10T07:00:00+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "Opioide einzusparen ist ein erklärtes Ziel der Schmerzmedizin. Eine israelische Studie hat geprüft, ob eine einzelne Dosis einer Cannabinoid-Zubereitung das in der Notaufnahme leistet. Das Ergebnis ist deutlich, die…",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-5191ff8ee40ea1891dc7.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/10/hm-makroaufnahme-feiner-hanffasern-in-natuer-featured-83410.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "c1019d73c7d08b2c2780e845910036e29b2ff3b29f1c1e722ba7bd80d0d234ca",
-        "sourceTitle": "Halb so viel Morphin: Studie testet Cannabinoide bei akutem Nervenschmerz",
-        "sourceExcerpt": "Opioide einzusparen ist ein erklärtes Ziel der Schmerzmedizin. Eine israelische Studie hat geprüft, ob eine einzelne Dosis einer Cannabinoid-Zubereitung das in der Notaufnahme leistet. Das Ergebnis ist deutlich, die…",
-        "title": "Moitié moins de morphine : étude sur les cannabinoïdes pour les douleurs nerveuses aiguës",
-        "excerpt": "Éviter les opioïdes est un objectif clair de la médecine de la douleur. Une étude israélienne a examiné si une dose unique d'une préparation à base de cannabinoïdes peut remplacer les traitements en urgence […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "e4b6c538fa8a940c60b7",
-      "title": "BioBloom fresh teeth: Innovative Zahnpflege mit Hydroxylapatit, Probiotika und CBD",
-      "url": "https://www.hanf-magazin.com/produktvorstellungen/biobloom-fresh-teeth-zahnpulver/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-10T06:47:50+00:00",
-      "collectedAt": "2026-11-11T14:48:56.642634+00:00",
-      "excerpt": "Anzeige / entgeltliche Einschaltung · Dieser Beitrag entsteht in bezahlter Kooperation mit BioBloom. Auswahl, Recherche und Bewertung der Inhalte liegen beim Hanf Magazin. Zahnpulver erlebt seit einigen Jahren ein…",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-ee6e529113d5ca494251.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/10/biobloom-zahnpulver-hero.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "6dcfb275d24d44dc09ff873a4e192cea7eb8062e61b3eef268b0a3dafcafae4a",
-        "sourceTitle": "BioBloom fresh teeth: Innovative Zahnpflege mit Hydroxylapatit, Probiotika und CBD",
-        "sourceExcerpt": "Anzeige / entgeltliche Einschaltung · Dieser Beitrag entsteht in bezahlter Kooperation mit BioBloom. Auswahl, Recherche und Bewertung der Inhalte liegen beim Hanf Magazin. Zahnpulver erlebt seit einigen Jahren ein…",
-        "title": "BioBloom, dents fraîches : soin dentaire innovant avec de l'hydroxyapatite, des probiotiques et du CBD",
-        "excerpt": "Publicité / participation rémunérée · Cet article est produit dans une collaboration payée avec BioBloom. La sélection, la recherche et l'évaluation des contenus relèvent du Hanf Magazin […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13361,9 +13301,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 333,
-    "eligible": 333,
+    "available": 332,
+    "eligible": 332,
     "status": "ok",
-    "updatedAt": "2026-12-09T18:27:48.057878+00:00"
+    "updatedAt": "2026-12-10T10:17:51.482492+00:00"
   }
 }
