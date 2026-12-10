@@ -1,13 +1,95 @@
 {
   "schema": 1,
-  "status": "ok",
-  "checked_at": "2026-12-09T10:14:13Z",
-  "last_success": "2026-12-09T10:14:13Z",
+  "status": "partial",
+  "checked_at": "2026-12-10T10:22:12Z",
+  "last_success": "2026-12-10T10:22:12Z",
   "topics_checked": 4,
-  "successful_topics": 4,
-  "new_items": 6,
-  "errors": [],
+  "successful_topics": 3,
+  "new_items": 14,
+  "errors": [
+    "Google News · Vape & accessoires: HTTP 429 HTTP Error 429: Too Many Requests"
+  ],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PeEh0cmtBa3N5eXIxWHlGRjJCZ25BOWF6WVZqbm5PR2ZOM2Z0NldiSnVSS2xuYWJiREtqbjBXTXBmN2ZTdTl2WmZxRGRBV3hRcW1KUEtzTTYyT0NOX0xWN3FoTk40QWhpM0dISVFtVlNPLTJrNFE?oc=5",
+      "title": "CLSA Slashes Smoore Target Price to HK$8.03 as Weak European Atomization ODM Weighs on Profit Forecasts - BigGo Finance",
+      "topic": "Fabricants & marques suivis",
+      "domain": "BigGo Finance",
+      "published_at": "2026-12-10T03:25:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGw1VzBFdE1fR05yUGFERjJWNTluNnpzc3JKd1ZOOUl6SUxhUmk0d1I0OVlCcmtOOUZEcjd3STJ1aEw2Ty1xVmFVTlRjZFpGcXhGaUFnRHp6T1hHcWpCdEhDT21DUGdSMU5HOGFiZ2NJNVpVaWZGQ3c4UVF2bjY0R3BWVUNrVXl2UldxdFRoak5VbE5rekZiNzRSQzNMMGZvQzkxZkVpbW5Hd09Jak9RRHV5b2NKTVpvVTZzbjFoLTZwSngwbXFPdENPay0waFNuR2c?oc=5",
+      "title": "Republic Technologies Appoints Lixin & Ethos CPAs as New Auditor, Replacing Davidson & Company - Kalkine Media",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Kalkine Media",
+      "published_at": "2026-12-10T00:52:17Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmdjNTQ2dzg3dlRjblZVd2E2b1BuN1hjNUw4TVhONzhmei1Ea09EbWFWdHdmNEpBRzY5UEdDeDJiY0FRR2pnWkY1ekc3N1puWHotcl9xVTR6SUY4UHBQWFFXczBnT1hETU5raURmazlVT20wN3Rub3B4THFFaS1lVFRHNEVIRFQtYjY4ek5pa2xqcUtrVGlVd1lDdjUyZzVLa3c?oc=5",
+      "title": "Republic Technologies Replaces Davidson & Company With Lixin & Ethos CPAs as Auditor - Wisevoter",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Wisevoter",
+      "published_at": "2026-12-10T00:12:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXF3SUdaeU42Mk55ZUlmTHFVVmhKUVV6S1ZuNHhkSEJVYXk0VkVmdVBBZ2NxZ01yelpISTVzQUg1eFF4T1ZHSHNiLWk1S3JwWjJiYlYydFk4aUdvWGltMDFmakJNT3VVMV83YUlMU3Q2NFhmTDhiT05URVgxMWo3di12ZWZUZTg0SHlLR3N2Y0JEaDhKbHZkVTMxZllTOXBWOEFaV2x3Y0ZES2hlVk5kZllOUzIzck9YcjlReTJHYk9ZbXB6dFRLV05GdGdsUQ?oc=5",
+      "title": "ZetaChain: ZetaLabs adds ZETA locking for extra AI queries - 10 Dec 2026 - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-10T00:01:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWUFmMFpGb3htNTZWS1k5YWR3eVVPN0ZSY0hlQ0Vma0NiSWdZMmp0dWVUenJ2bDMwUE5xS2JKNVpBQmc3dHN0dllRc3VYN0JETC1nUG03MjRBemZlT3BWOS1TZm1yN3Z6VU1sY0JPTXduXzBfUWFqZEVzUFF4bFh0c1pDcG01QUlkQmZLWkRMQVA0YWNQWmFDLTdzZS1pNDZoZkdPRHd3ekdDYkZiNHJRQTllVi1jZXhaSERLSTJkbVVTTEhOaTFPNQ?oc=5",
+      "title": "Venice Token: Annual VVV emissions fall to 1.8 million - 05 Jan 2027 - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWVBGUHBYaGNpenA2OWVDZmJMbWxxX1ZYWGRaSDhHQV9IRVRnZEpaTkRVc3lHYks3cWFwRGFtOERueVh3aXZnUnJ5V3RWQS01SkFQMVY4dGNNWDh3UGoyTDQzQTJSNzlLd0hSaW5DVGQxWXF2Nzg0Tkk3cEVWVHB4Y0VjS3Q0WXpNb3FOeEYxc1V2Zk5uVmVET3NFZ0tWMHVaeHhCNXpUel9HREpFZTlQQ0dMR3VNOEt2R1JhWUtXOXpNUFR3UzJWMnJzS0p6RVVn?oc=5",
+      "title": "Bluerock Private Real Estate Fund Director Purchased Shares Worth Over $3M - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-09T23:30:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3kzLW9xbmFleW00UHRybzJxeEV2dk5vaGlPM2x4enpKMDRtT2pDWTdXSG1VWEw0eDF5a3JGT21ZOTcyQ3VBUmo3Z0FFRFhmUFN6b1RubXZrOFhNUlY3dXkxQVN1N0FScTRWcktUc0k0cGpsdVo3UzdRaDlOakNWMFJHRWlaa3lYS21FOVpoQ2NFS1M4LXo3YTlTYzBsck52NVFqclIwck82MUdpNzdzVmtnbFlTa3dtdlhuRDZiQWhaZw?oc=5",
+      "title": "Republic Technologies Inc. (DOCT) Appoints Lixin & Ethos as Auditor - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-09T23:23:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVpFSlFuaG1pbE1qc2JrdFJxaU9ac1FqckN5cjlsOWZhVXd4UFA3WmxRSkRPRUJjbmt4ODdmWU9ENEdNczNUNVFHTG96MmFYV3RyWVotMFNVekM5cU11M0NoaEtoQTh5cFpaMDB2aHpIMnl2UVluSG9VZnlsNzFhMHg1YkRjUzVaXzhDU3V1WEJFY2ktX0tFOHdFTGtUdzFpZXlKVlpvb2RkeDFZSUctRQ?oc=5",
+      "title": "Republic Technologies Inc. Announces Change of Auditor - Business Wire",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Business Wire",
+      "published_at": "2026-12-09T23:23:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yazVuNkhTdHdBbHcwLUVwQUNBa2s4V294SzNxWF9ETGd4YTJyNktadDhycko2TzJGeXJQYmQ5TjhVcEdMWXVyTFQ5eHZOMUt2R3ZHWUZrcm9memhFTXF2SWhqTU9HeTgxNVlF?oc=5",
+      "title": "格隆汇快讯 - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-09T23:01:28Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SOGFORjhrZFlSeDdiblFOcjFabGZaMUhGc0FKWWx1LVdLb3lRcjlGbE1rTDdUc2t2bG9rZ3FoWGI1dWx6TFFfenRnVmFYaEN5YXU5WV9fR3M3WnFvT3RwM0hmTHNwblJjWnRhbHdnSmhQdC1qS2ZjYQ?oc=5",
+      "title": "Celebrating a Greener Future with TerraCycle - Trulieve",
+      "topic": "Packaging & chanvre",
+      "domain": "Trulieve",
+      "published_at": "2026-12-09T22:09:52Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRkNaR1dXT0FCNG8tVlpCaEJ6NTdfTl94V21fVHRhR1BJVDV2VVhjSUc5UXQ3X2dVVnZZZFFWaG9FX0lya3hPbDdfSjg2MTVrSC1WZEM3MW1Hc3I0LTRaZktPcXRyaEU5LWRfSEJLSktjWmt1cmx4MmpJMmpKUVhsUU96UURwMG55TnEzZmgtU2RIbFZvdTVJblVYREZuLVF4THF3cXIxQ0djMk1Ga3ZvTm94Nk9NLXNDTGlsT2FOZ0prU0poU1ItQWNZVWpQeXhjbmxPb21XbVlfMmFEVlBBd0c4VUlSM1Q1UndpSlEtVVVwbFZ5eGtuSnp4eUhkeUZ3SnluN0pIUGQ4dW95SktlU3o3UVhlbHJQb3RzR1ViZjlSTldjZmlOZw?oc=5",
       "title": "Ban on sale, storage of smoking materialCP prohibits rolling papers, Gogo cones and Perfect Rolls for two months - Dailyhunt",
@@ -15,6 +97,14 @@
       "domain": "Dailyhunt",
       "published_at": "2026-12-09T00:49:59Z",
       "first_seen": "2026-12-09T10:14:13Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYlh0Nl9qdldTVnlIX19zcmd1NHZHeVAwNlVoc0RGYUEzenE0NVljWVBSTGY2bXFMY1BLNXVmWk9Dd0NaYjdlTUVxUUxtZ0RlU1FFaXg2b3dYaE54ZzJwcHVnUTFmbjNMeGJoRWRHdlJqQk1NWExhdDlYaGlOck43RGNVMm02UHozbjNvemJ6dlBKYWhVWExBdTJsSzJQb19sMnc0anR4ekdCVkVpdXdhQWZvcXVVc3ZfLWEwT1E4NUdDcGFxbUV3?oc=5",
+      "title": "Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xMkhIYVFZU3ZPYUhSMUxHYnlkbXh4RjlHN2cwWG9RN3NXYXlHYmRScndaQVlwejhwa0R3?oc=5",
@@ -33,6 +123,14 @@
       "first_seen": "2026-12-09T10:14:13Z"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObEpEX3Y5WWZzeExMNU43NDlKY0szeER0VHhnV24zUkRNRUtWRU02NFlUdmhsME5ZaHpWdGRHUmJFa3dMNWhVeEVtUUtKdG56MTZ5QnJTUEQtUllvVDFKakVvXzQxT2hZdjhmOUZXN0FiUXZWRmMyY2hqRm1YdEgyeHhONHNIWHZ1SXlqdXdsZ1dMYjN1VWhiakpRdDZlSlBMMVF4Z1JSMWkwSmpFSjFMM0RlSEN2X1JnNzJiNXhpOUlzNS1zOWtHa1BR?oc=5",
+      "title": "Cathie Wood buys $7 million in AMD stock following robotics acquisition - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-08T14:54:30Z",
+      "first_seen": "2026-12-10T10:22:12Z"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONlFBdGN4T1otcXBJM1dZZUZXM1FKMkYwT25sMEhZLVNlVkFvWlVGSm1uR1BHWkdxUFBZaklraDVzVkhXeVI4NXliNmdBU2Z5cEQtMnJnMXhOX1FFU0o3dHh0SDNxYk8tLXdKMDdEb05DdEZHTjh1Wlg1bkM2OXlRaWRudW5EOC11dDN2QzVlekkwdVBZcno2MGhVNVdnWU45Q3FmMDU0VWM4dF85QlgwZldkX0hkTzlLYUwwc2F5MjcxeVpGTnQtcHFoaWI2a19vaWlQbFlGdFBlMlFFSGc?oc=5",
       "title": "Ahmedabad Police Ban Sale and Storage of Rolling Papers, Smoking Cones Across City Until February - Gujarat Samachar",
       "topic": "Vape & accessoires",
@@ -47,6 +145,14 @@
       "domain": "TipRanks",
       "published_at": "2026-12-08T12:46:30Z",
       "first_seen": "2026-12-09T10:14:13Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlcwaVMxSFJrS1Y4MzNUYlF3cUNnRExWWnFhSWRoYmF2LWd3anplMzVDRE9ZOTdGSWxFSWhwcXVXdXdLTFpkbDdVZEx0X0doZ2V4dHdHT3NpYjVaYkNYWXViUzY4V0l6b3lzamZMSmZnZ01mY2NWSTd3b1JaMmQyUVZ2NDNFd3FLd2U1TlJXSldVMmRqalFv?oc=5",
+      "title": "December Asset Allocation Guidelines - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-07T19:00:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUVSSFFaZGtKUFhkc1V3bHloX1FHeXVNZW54YmtZM3ctdGNvLWg4a05BLUFncXNsZ2xBa2QxNlZDT2NQODZBdHBlcFJ3djl1N0hNU2RGbW8yenJHeDEtMFJmc2dYSVJ6LXFtMkc2QTFNUkhoUk9VVUM2TnVZOGFELThGbG5HOTZ4OFJaRk5LWWZKdldwenZMUFNRQzRVYjhkTWZVcnBYVmJUdw?oc=5",
@@ -71,6 +177,14 @@
       "domain": "Scottish Grocer & Convenience Retailer",
       "published_at": "2026-12-07T10:13:34Z",
       "first_seen": "2026-12-08T09:38:07Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaF9wdTY3M3Mxa3hQaHJoWFc0MWNrQVIzTjZDanZ1bHR6bXVJcXNkS0lYektmaFU2d1hxZDZzN2lfaHRuY0tjeDdvVnBtU1dTVWxRMnBkUzNiaDVpbWVLUHRUR3E5bnRNRmdZdVE2YUR2TW9ZYmdJSU1ubzlIUjBubWZQaE85YzNpNFZJdmdxWkJVWGd2dzZVYkMzVk1PNTNXd0F0eUw1TkVjNk5fTXFiRkVsT1NIVWVObzhmYWFNM0F4ZEI0SGNHSS1kd01vejJfcGc?oc=5",
+      "title": "Weekly Recap: Price hikes may support gains and Nomura's preferred Buy pick - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-07T01:00:00Z",
+      "first_seen": "2026-12-10T10:22:12Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxaXVYUVlZMEltemxhY2NlSXJUdTRQM2VYNjY0Q2FzZzh5SzdhWFpxQ2Z1elFDY3hxbGFzanJFb1YzY0F2cUVtNVdqVEJURGFad01CUjl5cTFWVzdlRVpn?oc=5",
@@ -854,54 +968,6 @@
       "topic": "Vape & accessoires",
       "domain": "Programming Insider",
       "published_at": "2026-11-06T12:44:47Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUnFobFJSeHllYWtYOGM0QlJjQjlPcEdZTWxWMTYxTkJTZkVYV1N4UFBkQm1KNk1WSXQ0S3A4TlNacTRfQ25pY0x2Qi1vb3dIRWFuTkpYak4wR180dmhKTFNWS3hYbGRSOGxHb19CRmN3LTVxRTZmQzN3ZEtzcnN0cnpndmZKRDJlejNVWmtiUnhHN1RqRmFDU1FiMXRQb0ltMW9TM282VQ?oc=5",
-      "title": "The Feed: Family-Owned Antica Italia Opens In Cicero - Indianapolis Monthly",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Indianapolis Monthly",
-      "published_at": "2026-11-06T02:10:19Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV3hTT1RqV0NCV2h3R2NsMEtGZkwzT19nc0NvZ2dwV3RNa1NOekZHbjFQVWdWYmlQak55MWRuXzVZcGExZUh4YURaQWMxTzlaZWwtb3RROS15bVUxUHowN0dtTlhGUQ?oc=5",
-      "title": "Republic Technologies Inc. (DOCT.CN) Seasonal returns chart - Yahoo Finance UK",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo Finance UK",
-      "published_at": "2026-11-05T19:57:15Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOVjJOSG02RV9xZHJ5VDBia1lqeGt5MjhUVXBEWXlJc1lRT1FnWmctcGFzX0FGeGNTU3RKam1sV0hkYmdYbUx0M0xUdlF1cVlFT3ZUdGVWVG9XVTlMSjlIMmZlTFVLYUplQ1ZxWDFmWXBmUVpFTmI3UTVWcVBWMkdrVkJDMVc2YWVXTk9kYmNsZnpSSXFmZnJxdWxhdEF3NExqNEVDYVRzTEhHSjB5b0xvMDh3QzJ0ek91bXB1Yi1CcFA0S2kxeFdCQjhKUGZkdEhvV3gxQks0Q3ZHMjJjOWpUVmQxSm5IVUxrSks2dHBYem9fcER3aW9remxHWTRwaHNBaFAtTFBkSmhJTUk5enFCV3VVZTlhRUd0a3dVbHRVdWZHR3p3OFIwalAxc20wLWhVNVdBdThIcw?oc=5",
-      "title": "Special report｜Indonesia's Vape Industry Has 200 Manufacturers and $1.7 Billion in Investment. Could a Regulatory Divide Derail Its Rise as the World's No. 2 Manufacturing Hub After Shenzhen? - 2Firsts",
-      "topic": "Fabricants & marques suivis",
-      "domain": "2Firsts",
-      "published_at": "2026-11-05T07:28:46Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jYldBOVNrUmJaN2E3M0pJMGY2alUtOXR0WVdlNjVSTWJodHYtNlBhZlUxN1pZVjhkaHZTYm13QzM2Mlg1MVZPZEV0YVNWRXpEckFWM3JoV1F1cWlaNVdB?oc=5",
-      "title": "Smoore International Holdings Limited (58K.F) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo! Finance Canada",
-      "published_at": "2026-11-04T16:27:05Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZzJKT0ZtcjZsNUFwM0xkWlNRWXJ3NkNpRjlDUDlqTXB6QVh5YjBDaXM3c2VDcURrUXgwaXNLZTJYZnlzNnJMV3l0UWZYek9mWGMwTjlzLWp4RHlHTVVMSXQwLUVQNjFoaHA3U1YxUUtlUmlMMFB4Mi1nYzBsVjJQaGxrQ0pnX01LZnhoRi1FcTYwWnZaUk9OV21ldk9BeEczN2ViOFdPN3FSTlBzUU9aVlZZdjl4Vl9UemFtNHpqamdac3BpNzhXYWFVY3d1dW5PR29TVDI4bmFVMmpfbmFrUlZScVhfTE8yU2tfctIB8gFBVV95cUxQNjROZFhOSkpGMFA1clJTWjk4N2ZzeTV2dXlqeFJZUERkclNqbW9rR01fSWxpQU5sWDNQYlg4NHRpa1RXSVdEODZOS1ZvMFZTWmNFMEVoQVJYUm9QeU5lVGhiS2hFek41aFRCdEFGRXZOeFYtNU54SFphY1VyMnJzZ1ZMQmVmLWtJYjFIYnV5c1NHVEptdlkzdTFtdURBaTY4NTFpb3lwWWNCVnVzWjNtdUVHcm1BdVRJeDJFNTB6bTJHanRUS1NLbjlhRGNhblI3ZHJWR1V3SlNPSk16RGJCV0oyOFV3N0lXa3FkbFpCdnIwZw?oc=5",
-      "title": "What Smoore International Bears Saw Before The Fall - Simply Wall St",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Simply Wall St",
-      "published_at": "2026-11-04T03:41:02Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRl94a0c2QktwQWtqbVJSNFJsMU4wVjFZUHRIckpzOHI3cDZTeW55NUJwT21aRTg3dzRndTFncnYtQi1OWFVfcURLZmhCMUVqQU1GTHFjWm1lWi1FakduZ2xnSnE4cTViQTdhQzh1SVBLUHlFd3l4YkVVTzR4NmQydWpXSXVzelpvNm5PVXpaUEs2amV0T2lGaXZpTFZnVnRZWi1yWWNiS3ItQ1Zo?oc=5",
-      "title": "Turning Point Brands Declares Common Stock Dividend - Business Wire",
-      "topic": "Vape & accessoires",
-      "domain": "Business Wire",
-      "published_at": "2026-11-02T21:30:00Z",
       "first_seen": "2026-11-09T13:53:22Z"
     }
   ]
