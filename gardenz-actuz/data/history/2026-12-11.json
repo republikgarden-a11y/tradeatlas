@@ -1,76 +1,143 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-11T05:51:55.159715+00:00",
-  "lastSuccess": "2026-12-11T05:51:55.159715+00:00",
-  "status": "partial",
+  "attemptedAt": "2026-12-11T08:32:19.701469+00:00",
+  "lastSuccess": "2026-12-11T08:32:19.701469+00:00",
+  "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-11T05:51:55.159715+00:00"
+      "checkedAt": "2026-12-11T08:32:19.701469+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-11T05:51:55.159715+00:00",
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 3,
+      "checkedAt": "2026-12-11T08:32:19.701469+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-11T05:51:55.159715+00:00"
+      "checkedAt": "2026-12-11T08:32:19.701469+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-11T05:51:55.159715+00:00"
+      "checkedAt": "2026-12-11T08:32:19.701469+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-11T05:51:55.159715+00:00"
+      "count": 7,
+      "checkedAt": "2026-12-11T08:32:19.701469+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-11T05:51:55.159715+00:00"
+      "checkedAt": "2026-12-11T08:32:19.701469+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-11T05:51:55.159715+00:00"
+      "checkedAt": "2026-12-11T08:32:19.701469+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-11T05:51:55.159715+00:00"
+      "checkedAt": "2026-12-11T08:32:19.701469+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-11T05:51:55.159715+00:00"
+      "checkedAt": "2026-12-11T08:32:19.701469+00:00"
     }
   ],
   "items": [
+    {
+      "id": "1063f8ea173037789f83",
+      "title": "Wer die Blüten bewegt: Der pharmazeutische Großhandel zum geplanten Versandverbot",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/wer-die-blueten-bewegt-der-pharmazeutische-grosshandel-zum-geplanten-versandverbot/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-11T07:00:00+00:00",
+      "collectedAt": "2026-12-11T08:32:19.701469+00:00",
+      "excerpt": "Über die geplante Novelle des Medizinal-Cannabisgesetzes haben Ärzteverbände, Apotheken, Patientenorganisationen und Anwälte gesprochen. Eine Gruppe fehlte bisher in der Debatte, obwohl sie die Ware physisch bewegt: der…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-211fe56db06b40228d45.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/phagro-thomas-porstner-medizinalcannabis-grosshandel.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "ce20c9abdce4173549fdbedb4778d7cc572e6d80a0c14f5fc87127b0316cc79c",
+        "sourceTitle": "Wer die Blüten bewegt: Der pharmazeutische Großhandel zum geplanten Versandverbot",
+        "sourceExcerpt": "Über die geplante Novelle des Medizinal-Cannabisgesetzes haben Ärzteverbände, Apotheken, Patientenorganisationen und Anwälte gesprochen. Eine Gruppe fehlte bisher in der Debatte, obwohl sie die Ware physisch bewegt: der…",
+        "title": "Qui bouge les fleurs : le grand distributeur pharmaceutique face à la prohibition prévue du transport",
+        "excerpt": "Sur la nouvelle version prévue du règlement médical du cannabis, des syndicats d'hommes de médecine, des pharmacies, des associations de patients et des avocats ont échangé […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-11T08:32:24.026237+00:00"
+      }
+    },
+    {
+      "id": "a88b95aae6b09c1f075e",
+      "title": "Seit dem 11. Dezember gilt in den USA eine andere Hanf-Definition, und plötzlich schaut die Branche nach Europa",
+      "url": "https://www.hanf-magazin.com/wirtschaft/us-hanfdefinition-branche-schaut-nach-europa/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-11T06:46:08+00:00",
+      "collectedAt": "2026-12-11T08:32:19.701469+00:00",
+      "excerpt": "Tim Robinson näht in Morganton, North Carolina, Rauchtaschen von Hand. Als wir ihn Anfang Dezember fragten, wie das Geschäft läuft, antwortete er ausführlich und freundlich und schob dann einen Satz hinterher, der uns…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ea6d4b159f1bc014761d.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-einzelnes-hanfblatt-mit-gezackten-raender-featured-84875.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "3a89e4880594a2ee2e58a5af406ed8db7a55eaae7930428186e9b7b548bc535b",
+        "sourceTitle": "Seit dem 11. Dezember gilt in den USA eine andere Hanf-Definition, und plötzlich schaut die Branche nach Europa",
+        "sourceExcerpt": "Tim Robinson näht in Morganton, North Carolina, Rauchtaschen von Hand. Als wir ihn Anfang Dezember fragten, wie das Geschäft läuft, antwortete er ausführlich und freundlich und schob dann einen Satz hinterher, der uns…",
+        "title": "Depuis le 11 décembre, aux États-Unis, une autre définition du chanvre est en vigueur, et soudainement, l'industrie regarde l'Europe",
+        "excerpt": "Tim Robinson confectionne à mains des sacs de fumée à Morganton, en Caroline du Nord […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-11T08:32:24.026237+00:00"
+      }
+    },
     {
       "id": "987b96fc9e7a88eff191",
       "title": "Feds Issue New Marijuana Banking Guidance, Pledging Not To Penalize Institutions Serving DEA-Registered Businesses",
@@ -523,6 +590,27 @@
       }
     },
     {
+      "id": "f821f7c4d3ac76598f80",
+      "title": "Chanvre au THC : l’interdiction fédérale tombe vendredi aux États-Unis, dernier recours en justice",
+      "url": "https://lecannabiste.com/chanvre-au-thc-linterdiction-federale-tombe-vendredi-aux-etats-unis-dernier-recours-en-justice/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-10T10:40:00+00:00",
+      "collectedAt": "2026-12-11T08:32:19.701469+00:00",
+      "excerpt": "Le plafond de 0,4 mg de THC par contenant entre en vigueur vendredi aux États-Unis, emportant une filière à 38,7 milliards de dollars, malgré un ultime recours en justice.",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b0159335aae04a620513.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/une-chanvre-thc-interdiction-usa.webp"
+    },
+    {
       "id": "a7c387ce885b6d624374",
       "title": "L’Allemagne dépasse les 500 clubs de culture de cannabis, mais la bureaucratie freine son expansion",
       "url": "https://www.newsweed.fr/allemagne-depasse-500-clubs-culture-cannabis/",
@@ -717,9 +805,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 17,
-    "eligible": 17,
+    "available": 19,
+    "eligible": 19,
     "status": "ok",
-    "updatedAt": "2026-12-11T05:52:01.136104+00:00"
+    "updatedAt": "2026-12-11T08:32:24.026237+00:00"
   }
 }
