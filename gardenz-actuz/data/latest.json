@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-12T01:33:19.178646+00:00",
-  "lastSuccess": "2026-12-12T01:33:19.178646+00:00",
+  "attemptedAt": "2026-12-12T05:52:31.730567+00:00",
+  "lastSuccess": "2026-12-12T05:52:31.730567+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,63 +10,63 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-12T01:33:19.178646+00:00"
+      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-12T01:33:19.178646+00:00"
+      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-12T01:33:19.178646+00:00"
+      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-12T01:33:19.178646+00:00"
+      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-12T01:33:19.178646+00:00"
+      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-12T01:33:19.178646+00:00"
+      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-12T01:33:19.178646+00:00"
+      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-12T01:33:19.178646+00:00"
+      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-12T01:33:19.178646+00:00"
+      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
     }
   ],
   "items": [
@@ -692,8 +692,8 @@
         "Santé & recherche"
       ],
       "kind": "Article",
-      "image": "",
-      "credit": "",
+      "image": "assets/live-dc3b1a38fa2c5e2cea8a.jpg",
+      "credit": "Business of Cannabis · image de l’article",
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "en",
@@ -707,7 +707,8 @@
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-12T01:33:24.223317+00:00"
-      }
+      },
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/ee45b82e-568c-422c-8e91-1162e8ccb143/mxits73g-abdulai-sayni-u2EjDa_hYJI-unsplash__1_.jpg"
     },
     {
       "id": "a39122d7ddf3c7879cce",
@@ -726,8 +727,8 @@
         "Chanvre"
       ],
       "kind": "Article",
-      "image": "",
-      "credit": "",
+      "image": "assets/live-d7d7d55c78a2c06ded89.png",
+      "credit": "Business of Cannabis · image de l’article",
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "en",
@@ -741,7 +742,8 @@
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-12T01:33:24.223317+00:00"
-      }
+      },
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/1478fc5e-6d49-4eb1-bd25-ee6423eb4eb6/mx8rx7by-Newsletter-7.webp"
     },
     {
       "id": "1063f8ea173037789f83",
@@ -13584,6 +13586,6 @@
     "available": 339,
     "eligible": 339,
     "status": "ok",
-    "updatedAt": "2026-12-12T01:33:24.223317+00:00"
+    "updatedAt": "2026-12-12T05:52:33.336864+00:00"
   }
 }
