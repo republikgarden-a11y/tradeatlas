@@ -1,75 +1,141 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-12T05:52:31.730567+00:00",
-  "lastSuccess": "2026-12-12T05:52:31.730567+00:00",
+  "attemptedAt": "2026-12-12T08:45:24.064624+00:00",
+  "lastSuccess": "2026-12-12T08:45:24.064624+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     }
   ],
   "items": [
+    {
+      "id": "d3eb61b5406510bd1862",
+      "title": "CSC Minga scheitert vor Gericht: Ein Recht auf Mitwirkung reicht nicht",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/csc-minga-scheitert-vor-gericht-ein-recht-auf-mitwirkung-reicht-nicht/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-12T07:02:43+00:00",
+      "collectedAt": "2026-12-12T08:45:24.064624+00:00",
+      "excerpt": "Der Cannabis Social Club Minga aus Forstinning in Oberbayern bekommt weiterhin keine Erlaubnis für den gemeinschaftlichen Eigenanbau. Das Verwaltungsgericht München hat Ende November die Klage des Vereins gegen den…",
+      "topics": [
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b916c6274f3c4f61b6d1.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-nahaufnahme-einer-cannabisbluete-mit-oran-featured-84460-1.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "5e762919241d4bff903432c3e42e5053c58b72a9ba419aa90b3c7e18c22535fb",
+        "sourceTitle": "CSC Minga scheitert vor Gericht: Ein Recht auf Mitwirkung reicht nicht",
+        "sourceExcerpt": "Der Cannabis Social Club Minga aus Forstinning in Oberbayern bekommt weiterhin keine Erlaubnis für den gemeinschaftlichen Eigenanbau. Das Verwaltungsgericht München hat Ende November die Klage des Vereins gegen den…",
+        "title": "Le projet de loi du CSC Minga échoue devant la justice : un droit de participation ne suffit pas",
+        "excerpt": "Le Cannabis Social Club Minga, basé à Forstinning en Bavière, ne reçoit toujours pas autorisation pour un cultiveur communautaire […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-12T08:45:28.371869+00:00"
+      }
+    },
+    {
+      "id": "4bb7b88ef5f24f2cda65",
+      "title": "51 Paragrafen nach deutschem Vorbild: Finnland startet neuen Anlauf zur Cannabis-Legalisierung",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/51-paragrafen-nach-deutschem-vorbild-finnland-startet-neuen-anlauf-zur-cannabis/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-12T07:00:00+00:00",
+      "collectedAt": "2026-12-12T08:45:24.064624+00:00",
+      "excerpt": "In Finnland läuft ein neuer Anlauf zur Legalisierung von Cannabis, und diesmal dient Deutschland als Vorlage. Die Bürgerinitiative „Kannabislaki“ (Cannabisgesetz) der Finnischen Cannabis-Vereinigung sieht Eigenanbau und…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-576b061f43a67814e4ab.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-einzelnes-gruenes-cannabisblatt-mit-zacke-featured-84243.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "a59cbd71d3de9e8865a8db1a82aaf9bce1acfdc0085030e8318e800ff6284c66",
+        "sourceTitle": "51 Paragrafen nach deutschem Vorbild: Finnland startet neuen Anlauf zur Cannabis-Legalisierung",
+        "sourceExcerpt": "In Finnland läuft ein neuer Anlauf zur Legalisierung von Cannabis, und diesmal dient Deutschland als Vorlage. Die Bürgerinitiative „Kannabislaki“ (Cannabisgesetz) der Finnischen Cannabis-Vereinigung sieht Eigenanbau und…",
+        "title": "51 articles selon le modèle allemand : la Finlande lance un nouveau projet de légalisation du cannabis",
+        "excerpt": "En Finlande, un nouveau projet de légalisation du cannabis est lancé, et cette fois-ci, l'Allemagne sert de modèle […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-12T08:45:28.371869+00:00"
+      }
+    },
     {
       "id": "cf773ca5dadf22ab5a35",
       "title": "Colorado Governor And Willie Nelson Team Up To Slam New Federal Hemp Ban",
@@ -13351,230 +13417,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-11-12T13:22:29.350067+00:00"
       }
-    },
-    {
-      "id": "6f87cfa16487017f6585",
-      "title": "Cannabis Stocks Today — Thursday 12 November 2026: GrowGeneration sits at $1.26",
-      "url": "https://businessofcannabis.com/cannabis-stocks-today-thursday-12-november-2026-growgeneration-sits-at-1-26/",
-      "source": "Business of Cannabis",
-      "sourceFeed": "https://businessofcannabis.com/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-11-12T08:26:30+00:00",
-      "collectedAt": "2026-11-12T17:58:30.187453+00:00",
-      "excerpt": "Cannabis stocks sit slightly lower on Thursday morning, with the US market in pre-market trading and most quotes reflecting Wednesday’s close. The AdvisorShares Pure US Cannabis ETF (MSOS) trades at $4.08, down 0.5%…",
-      "topics": [
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-6cd6c58497e886559024.webp",
-      "credit": "Business of Cannabis · image de l’article",
-      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/02/Cash-Companies-Cannabis-41.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "2b8ca8f391f04a08253905c28fb10e4e5f1d1f785cfd61c36413daa08b1e5875",
-        "sourceTitle": "Cannabis Stocks Today — Thursday 12 November 2026: GrowGeneration sits at $1.26",
-        "sourceExcerpt": "Cannabis stocks sit slightly lower on Thursday morning, with the US market in pre-market trading and most quotes reflecting Wednesday’s close. The AdvisorShares Pure US Cannabis ETF (MSOS) trades at $4.08, down 0.5%…",
-        "title": "Les stocks de cannabis aujourd'hui jeudi 12 novembre 2026: GrowGeneration s'élève à 1,26 $",
-        "excerpt": "Les actions de cannabis restent légèrement en baisse jeudi matin, le marché américain étant en pré-marché et la plupart des cotations reflétant la clôture de mercredi […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "6b032cbcd67456254992",
-      "title": "North Carolina House Minority Leader Says Chamber Could Take Up Medical Cannabis Bill Next Year",
-      "url": "https://ganjapreneur.com/north-carolina-house-minority-leader-says-chamber-could-take-up-medical-cannabis-bill-next-year/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-12T08:14:39+00:00",
-      "collectedAt": "2026-11-12T09:15:10.123425+00:00",
-      "excerpt": "North Carolina House Minority Leader Robert Reives (D), who is running for House speaker with the Democratic Party’s backing, indicated on Tuesday that the new Democratic majority in the chamber will likely take up a…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-800c5a826e14bb3388f1.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/north-carolina-bill-dead.jpeg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "7bdf1fdfb03077e2cbe33ec7a6559841db8568c1839cb7fc18a0c0e0870fc986",
-        "sourceTitle": "North Carolina House Minority Leader Says Chamber Could Take Up Medical Cannabis Bill Next Year",
-        "sourceExcerpt": "North Carolina House Minority Leader Robert Reives (D), who is running for House speaker with the Democratic Party’s backing, indicated on Tuesday that the new Democratic majority in the chamber will likely take up a…",
-        "title": "Le chef de la minorité de la Chambre de Caroline du Nord dit que la Chambre pourrait adopter la loi sur le cannabis médical l'année prochaine",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "c4854eacd062ed1cc26f",
-      "title": "Study: Men Who Occasionally Use Cannabis Feel Stronger Effects Than Women With Similar Habits",
-      "url": "https://ganjapreneur.com/study-men-who-occasionally-use-cannabis-feel-stronger-effects-than-women-with-similar-habits/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-12T08:14:22+00:00",
-      "collectedAt": "2026-11-12T09:15:10.123425+00:00",
-      "excerpt": "A study by University of California, Los Angeles (UCLA) researchers found that men who occasionally consume cannabis have stronger reactions than women with similar consumption habits, even though the amount of THC in…",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules"
-      ],
-      "kind": "Article",
-      "image": "assets/live-557d194012e8ad0d32bd.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/buds.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "ef9b6e38be10c4916464e38bf2e3eaef5a7d7216f8eadc11a2f409132c50deb7",
-        "sourceTitle": "Study: Men Who Occasionally Use Cannabis Feel Stronger Effects Than Women With Similar Habits",
-        "sourceExcerpt": "A study by University of California, Los Angeles (UCLA) researchers found that men who occasionally consume cannabis have stronger reactions than women with similar consumption habits, even though the amount of THC in…",
-        "title": "Les hommes qui consomment occasionnellement du cannabis ressentent des effets plus forts que les femmes ayant des habitudes similaires",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "a3eb630496bd7bef15c6",
-      "title": "Workers at District Cannabis Cultivation Facility Vote to Join Union",
-      "url": "https://ganjapreneur.com/workers-at-district-cannabis-cultivation-facility-vote-to-join-union/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-12T08:13:23+00:00",
-      "collectedAt": "2026-11-12T09:15:10.123425+00:00",
-      "excerpt": "Workers at District Cannabis’ Hagerstown, Maryland, facility have voted to join United Food & Commercial Workers Union (UFCW) Local 27. The eight employees work in post-production, packaging, and sorting at the…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-b45a9e055fbce6b42e70.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/dea-confirm.jpeg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "a04d8d1d00f147df0fccf72642c85ce979695f3d55c363c14dbfa3bf6a14553d",
-        "sourceTitle": "Workers at District Cannabis Cultivation Facility Vote to Join Union",
-        "sourceExcerpt": "Workers at District Cannabis’ Hagerstown, Maryland, facility have voted to join United Food & Commercial Workers Union (UFCW) Local 27. The eight employees work in post-production, packaging, and sorting at the…",
-        "title": "Les travailleurs de l’installation de culture de cannabis de district votent pour rejoindre le syndicat",
-        "excerpt": "Les travailleurs de l’usine de District Cannabis de Hagerstown, dans le Maryland, ont voté pour rejoindre la section locale 27 de l’Union des travailleurs et travailleuses de l’alimentation et du commerce (UFCW) […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "2b2fb19bba397f237903",
-      "title": "Cannabis médical : le Brésil franchit le cap du million de patients",
-      "url": "https://lecannabiste.com/cannabis-medical-le-bresil-franchit-le-cap-du-million-de-patients/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-12T07:28:00+00:00",
-      "collectedAt": "2026-11-12T09:15:10.123425+00:00",
-      "excerpt": "Avec plus d'un million de patients, le marché brésilien du cannabis médical change d'échelle, tout en restant dépendant des importations étrangères.",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-e898cb10b33435d2edc5.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/pharmacie-bresil.webp"
-    },
-    {
-      "id": "ee80b5c0d5a8a14d7a8e",
-      "title": "Europa investiert in Hanffaser-Verarbeitung, Deutschland verliert seine Anbauer",
-      "url": "https://www.hanf-magazin.com/nutzhanf/rohstoffe-aus-hanf/europa-hanffaser-verarbeitung-deutschland-verliert-anbauer/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-12T07:00:00+00:00",
-      "collectedAt": "2026-11-12T09:15:10.123425+00:00",
-      "excerpt": "Frankreich, Portugal und Polen bauen Verarbeitungskapazitaet fuer Hanffaser auf. Deutschlands Flaeche ist 2026 sogar gewachsen, die Zahl der Betriebe hat sich seit 2022 aber halbiert. Was das ueber den eigentlichen…",
-      "topics": [
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-a154c0d2af25e50788dd.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-industriehalle-mit-gestapelten-hanffaser-featured-83766.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "ed90868117ac0485daced5d07908600e21c4d5eb5263661c69891ca3f3ba368c",
-        "sourceTitle": "Europa investiert in Hanffaser-Verarbeitung, Deutschland verliert seine Anbauer",
-        "sourceExcerpt": "Frankreich, Portugal und Polen bauen Verarbeitungskapazitaet fuer Hanffaser auf. Deutschlands Flaeche ist 2026 sogar gewachsen, die Zahl der Betriebe hat sich seit 2022 aber halbiert. Was das ueber den eigentlichen…",
-        "title": "L'Europe investit dans le traitement du fibres de chanvre, l'Allemagne perd ses cultivateurs",
-        "excerpt": "La France, le Portugal et la Pologne développent leurs capacités de traitement de fibres de chanvre. La superficie allemande est même passée en 2026, mais le nombre d'entreprises a été réduit à moitié depuis 2022 […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
-    },
-    {
-      "id": "cd6547ae71cf43dc3984",
-      "title": "Koala CBD vorgestellt: CBD-Blüten ab 3 Euro pro Gramm, Berliner Marke mit Laborprüfung und eigenen Läden",
-      "url": "https://www.hanf-magazin.com/produktvorstellungen/koala-cbd-vorstellung-blueten-oele-samen/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-12T06:27:18+00:00",
-      "collectedAt": "2026-11-12T09:15:10.123425+00:00",
-      "excerpt": "Anzeige. Dieser Beitrag entstand in bezahlter Kooperation mit Koala CBD. Auswahl, Recherche und Bewertung der Inhalte liegen beim Hanf Magazin. Links zum Shop sind Partner-Links. Wer in Deutschland nach CBD-Blüten…",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-3c546e4a495fcd1d60d8.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/koala-cbd-blueten-theke.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "01f86b6a60ff9ac1749b5f871b984787be0b97ba6105cdabcabf9ddfe2ef0152",
-        "sourceTitle": "Koala CBD vorgestellt: CBD-Blüten ab 3 Euro pro Gramm, Berliner Marke mit Laborprüfung und eigenen Läden",
-        "sourceExcerpt": "Anzeige. Dieser Beitrag entstand in bezahlter Kooperation mit Koala CBD. Auswahl, Recherche und Bewertung der Inhalte liegen beim Hanf Magazin. Links zum Shop sind Partner-Links. Wer in Deutschland nach CBD-Blüten…",
-        "title": "Koala CBD présenté : fleurs à base de CBD à partir de 3 euros par gramme, marque de Berlin avec analyse laboratoire et boutiques propres",
-        "excerpt": "Publicité. Cet article a été produit dans une collaboration payée avec Koala CBD. La sélection, la recherche et l'évaluation des contenus relèvent du Hanf Magazin. Les liens vers le site de vente sont des liens partenaires […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-13T08:48:41.797806+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13583,9 +13425,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 339,
-    "eligible": 339,
+    "available": 335,
+    "eligible": 335,
     "status": "ok",
-    "updatedAt": "2026-12-12T05:52:33.336864+00:00"
+    "updatedAt": "2026-12-12T08:45:28.371869+00:00"
   }
 }

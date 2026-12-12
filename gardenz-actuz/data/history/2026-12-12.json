@@ -1,75 +1,141 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-12T05:52:31.730567+00:00",
-  "lastSuccess": "2026-12-12T05:52:31.730567+00:00",
+  "attemptedAt": "2026-12-12T08:45:24.064624+00:00",
+  "lastSuccess": "2026-12-12T08:45:24.064624+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-12T05:52:31.730567+00:00"
+      "checkedAt": "2026-12-12T08:45:24.064624+00:00"
     }
   ],
   "items": [
+    {
+      "id": "d3eb61b5406510bd1862",
+      "title": "CSC Minga scheitert vor Gericht: Ein Recht auf Mitwirkung reicht nicht",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/csc-minga-scheitert-vor-gericht-ein-recht-auf-mitwirkung-reicht-nicht/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-12T07:02:43+00:00",
+      "collectedAt": "2026-12-12T08:45:24.064624+00:00",
+      "excerpt": "Der Cannabis Social Club Minga aus Forstinning in Oberbayern bekommt weiterhin keine Erlaubnis für den gemeinschaftlichen Eigenanbau. Das Verwaltungsgericht München hat Ende November die Klage des Vereins gegen den…",
+      "topics": [
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b916c6274f3c4f61b6d1.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-nahaufnahme-einer-cannabisbluete-mit-oran-featured-84460-1.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "5e762919241d4bff903432c3e42e5053c58b72a9ba419aa90b3c7e18c22535fb",
+        "sourceTitle": "CSC Minga scheitert vor Gericht: Ein Recht auf Mitwirkung reicht nicht",
+        "sourceExcerpt": "Der Cannabis Social Club Minga aus Forstinning in Oberbayern bekommt weiterhin keine Erlaubnis für den gemeinschaftlichen Eigenanbau. Das Verwaltungsgericht München hat Ende November die Klage des Vereins gegen den…",
+        "title": "Le projet de loi du CSC Minga échoue devant la justice : un droit de participation ne suffit pas",
+        "excerpt": "Le Cannabis Social Club Minga, basé à Forstinning en Bavière, ne reçoit toujours pas autorisation pour un cultiveur communautaire […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-12T08:45:28.371869+00:00"
+      }
+    },
+    {
+      "id": "4bb7b88ef5f24f2cda65",
+      "title": "51 Paragrafen nach deutschem Vorbild: Finnland startet neuen Anlauf zur Cannabis-Legalisierung",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/51-paragrafen-nach-deutschem-vorbild-finnland-startet-neuen-anlauf-zur-cannabis/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-12T07:00:00+00:00",
+      "collectedAt": "2026-12-12T08:45:24.064624+00:00",
+      "excerpt": "In Finnland läuft ein neuer Anlauf zur Legalisierung von Cannabis, und diesmal dient Deutschland als Vorlage. Die Bürgerinitiative „Kannabislaki“ (Cannabisgesetz) der Finnischen Cannabis-Vereinigung sieht Eigenanbau und…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-576b061f43a67814e4ab.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-einzelnes-gruenes-cannabisblatt-mit-zacke-featured-84243.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "a59cbd71d3de9e8865a8db1a82aaf9bce1acfdc0085030e8318e800ff6284c66",
+        "sourceTitle": "51 Paragrafen nach deutschem Vorbild: Finnland startet neuen Anlauf zur Cannabis-Legalisierung",
+        "sourceExcerpt": "In Finnland läuft ein neuer Anlauf zur Legalisierung von Cannabis, und diesmal dient Deutschland als Vorlage. Die Bürgerinitiative „Kannabislaki“ (Cannabisgesetz) der Finnischen Cannabis-Vereinigung sieht Eigenanbau und…",
+        "title": "51 articles selon le modèle allemand : la Finlande lance un nouveau projet de légalisation du cannabis",
+        "excerpt": "En Finlande, un nouveau projet de légalisation du cannabis est lancé, et cette fois-ci, l'Allemagne sert de modèle […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-12T08:45:28.371869+00:00"
+      }
+    },
     {
       "id": "cf773ca5dadf22ab5a35",
       "title": "Colorado Governor And Willie Nelson Team Up To Slam New Federal Hemp Ban",
@@ -821,9 +887,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 21,
-    "eligible": 21,
+    "available": 23,
+    "eligible": 23,
     "status": "ok",
-    "updatedAt": "2026-12-12T05:52:33.336864+00:00"
+    "updatedAt": "2026-12-12T08:45:28.371869+00:00"
   }
 }
