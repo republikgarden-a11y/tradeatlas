@@ -1,0 +1,241 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-13T23:50:41.598343+00:00",
+  "lastSuccess": "2026-12-13T23:50:41.598343+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-13T23:50:41.598343+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-13T23:50:41.598343+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 6,
+      "checkedAt": "2026-12-13T23:50:41.598343+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-13T23:50:41.598343+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 6,
+      "checkedAt": "2026-12-13T23:50:41.598343+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-13T23:50:41.598343+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-13T23:50:41.598343+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-13T23:50:41.598343+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-13T23:50:41.598343+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "81137edc4ae0b46a70c6",
+      "title": "Virginia Launches Screening Portal For Marijuana Social Equity Business Licenses",
+      "url": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-13T17:34:12+00:00",
+      "collectedAt": "2026-12-13T23:50:41.598343+00:00",
+      "excerpt": "“If the authority wants this program to truly work, it has to give the applicants a clear processing timeline and enough time to compete.” By Markus Schmidt, Virginia Mercury Charlene Morring and her husband Brent have…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-65e39ff1ddc4e96d99c2.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/WCF-Outdoor_Max-Jackson_ILCE-7RM3_0091.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "56e1f2921a36973f2996c74b429a638f15bc1b3a7ebe2d2b0a388438c62f206d",
+        "sourceTitle": "Virginia Launches Screening Portal For Marijuana Social Equity Business Licenses",
+        "sourceExcerpt": "“If the authority wants this program to truly work, it has to give the applicants a clear processing timeline and enough time to compete.” By Markus Schmidt, Virginia Mercury Charlene Morring and her husband Brent have…",
+        "title": "Virginia lance un portail de dépistage pour les licences d'entreprise d'équité sociale de marijuana",
+        "excerpt": "« Si l’autorité veut que ce programme fonctionne vraiment, elle doit donner aux candidats un calendrier de traitement clair et suffisamment de temps pour concourir. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-13T23:50:45.114258+00:00"
+      }
+    },
+    {
+      "id": "609bd2ca88849cfce220",
+      "title": "Newsom Pledges To Legalize Marijuana Nationally If Elected President, Crediting Snoop Dogg With Normalizing Cannabis Culture",
+      "url": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-13T15:40:51+00:00",
+      "collectedAt": "2026-12-13T23:50:41.598343+00:00",
+      "excerpt": "California Gov. Gavin Newsom (D) says he would move to legalize marijuana nationwide if he’s elected president—calling the continued criminalization of cannabis “ridiculous” as he prepares to leave statewide office amid…",
+      "topics": [
+        "Lois & société",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-18efc2984013e9c41b8b.png",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/12/snoop-dogg-gavin-newsom-marijuana-cannabis-1024x614.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "cd6450cef21a8357dc6ca0c7059cd122366840a3ba06fbd872a7260ccb843fc0",
+        "sourceTitle": "Newsom Pledges To Legalize Marijuana Nationally If Elected President, Crediting Snoop Dogg With Normalizing Cannabis Culture",
+        "sourceExcerpt": "California Gov. Gavin Newsom (D) says he would move to legalize marijuana nationwide if he’s elected president—calling the continued criminalization of cannabis “ridiculous” as he prepares to leave statewide office amid…",
+        "title": "Newsom s’engage à légaliser la marijuana à l’échelle nationale si elle est élue présidente, créditant Snoop Dogg de la normalisation de la culture du cannabis",
+        "excerpt": "Gov […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-13T23:50:45.114258+00:00"
+      }
+    },
+    {
+      "id": "166931462c31ad45bb9a",
+      "title": "Täglicher Cannabiskonsum: 1,2 Millionen in Großbritannien, am häufigsten in der Lebensmitte",
+      "url": "https://www.hanf-magazin.com/wissenschaft/studien/taeglicher-cannabiskonsum-1-2-millionen-in-grossbritannien-am-haeufigsten-in-der/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-13T14:00:00+00:00",
+      "collectedAt": "2026-12-13T23:50:41.598343+00:00",
+      "excerpt": "Rund 1,2 Millionen Erwachsene in Großbritannien konsumieren nach einer neuen Schätzung täglich oder fast täglich Cannabis. Die Studie im Fachjournal Addiction räumt dabei mit einem verbreiteten Bild auf: Häufiger Konsum…",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-53cc6d3f9f6b907b54f8.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-reife-cannabispflanze-in-der-wachstumsph-featured-84144.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "5b8b06f0f241d38dd99d023f28ba02ac8b55944b1de9515c76f160a2b5553b94",
+        "sourceTitle": "Täglicher Cannabiskonsum: 1,2 Millionen in Großbritannien, am häufigsten in der Lebensmitte",
+        "sourceExcerpt": "Rund 1,2 Millionen Erwachsene in Großbritannien konsumieren nach einer neuen Schätzung täglich oder fast täglich Cannabis. Die Studie im Fachjournal Addiction räumt dabei mit einem verbreiteten Bild auf: Häufiger Konsum…",
+        "title": "Consommation quotidienne de cannabis : 1,2 million de personnes en Grande-Bretagne, principalement dans la période de la vie active",
+        "excerpt": "Environ 1,2 million de personnes adultes en Grande-Bretagne consomment régulièrement ou presque quotidiennement du cannabis, selon une nouvelle estimation […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-13T23:50:45.114258+00:00"
+      }
+    },
+    {
+      "id": "f8608e7a0e675db57226",
+      "title": "Finlande : un projet de loi citoyen veut légaliser le cannabis sur le modèle allemand",
+      "url": "https://lecannabiste.com/finlande-un-projet-de-loi-citoyen-veut-legaliser-le-cannabis-sur-le-modele-allemand/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-13T08:12:00+00:00",
+      "collectedAt": "2026-12-13T23:50:41.598343+00:00",
+      "excerpt": "Après le rejet d'un premier texte en février, la Finlande relance une initiative citoyenne pour légaliser le cannabis sur le modèle allemand des clubs non lucratifs, avec 50 000 soutiens à réunir avant le 22 avril 2027.",
+      "topics": [
+        "Lois & société",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4a7a88026e89418cdd37.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/finlande-cannabis-modele-allemand.webp"
+    },
+    {
+      "id": "6fb0ab730f81ffd0cc0a",
+      "title": "10.000 Kronen im Monat: Schweden streicht Cannabis-Rezepturen aus dem Kostenschutz",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/10-000-kronen-im-monat-schweden-streicht-cannabis-rezepturen-aus-dem-kostenschutz/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-13T07:00:00+00:00",
+      "collectedAt": "2026-12-13T23:50:41.598343+00:00",
+      "excerpt": "In Schweden verlieren Cannabispatienten zum 1. Dezember 2026 einen wichtigen finanziellen Schutz. Die Arzneimittelbehörde TLV nimmt individuell hergestellte Trinklösungen mit Dronabinol oder Cannabidiol aus dem…",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-41e7c0aaedf5808da929.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-getrocknete-cannabisbluete-auf-naturbelas-featured-84235.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "10c80b11f0a8b9b3381a65f52e24b572c97de1efd782e5e383672d469bdfecbf",
+        "sourceTitle": "10.000 Kronen im Monat: Schweden streicht Cannabis-Rezepturen aus dem Kostenschutz",
+        "sourceExcerpt": "In Schweden verlieren Cannabispatienten zum 1. Dezember 2026 einen wichtigen finanziellen Schutz. Die Arzneimittelbehörde TLV nimmt individuell hergestellte Trinklösungen mit Dronabinol oder Cannabidiol aus dem…",
+        "title": "10 000 couronnes par mois : la Suède supprime les prescriptions de cannabis du régime de protection des coûts",
+        "excerpt": "Les patients en cannabis en Suède perdent un protection financière importante à partir du 1er décembre 2026 […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-13T23:50:45.114258+00:00"
+      }
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-14",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 4,
+    "eligible": 4,
+    "status": "ok",
+    "updatedAt": "2026-12-13T23:50:45.114258+00:00"
+  }
+}
