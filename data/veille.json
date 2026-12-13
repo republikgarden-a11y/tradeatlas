@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-13T00:17:22Z",
-  "last_success": "2026-12-13T00:17:22Z",
+  "checked_at": "2026-12-13T23:55:31Z",
+  "last_success": "2026-12-13T23:55:31Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 10,
+  "new_items": 0,
   "errors": [],
   "articles": [
     {
@@ -23,6 +23,14 @@
       "domain": "stupidDOPE",
       "published_at": "2026-12-12T01:13:51Z",
       "first_seen": "2026-12-13T00:17:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSFljSi1Rc2NjUTU5RkpZaFRUU3F1ZVN1ZWJiQTBIYnpNeFdxY0Z0SGp5aUZ5SlpOZ2FEWUdqQzhKY2VmdWN6XzEwamdnQThoaENudTItRnVBR2wya0c1SnpmUQ?oc=5",
+      "title": "Tel Aviv Museum of Art marks 120 years of Bezalel with rare exhibition - The Jerusalem Post",
+      "topic": "Vape & accessoires",
+      "domain": "The Jerusalem Post",
+      "published_at": "2026-12-11T20:51:43Z",
+      "first_seen": "2026-12-02T10:50:38Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekVENUladjA0X2VJSkF2WkZYa1pDSTBDRkl1Z2tYZ2FuUVpmWExKdk1xU2FrdzZzdXoza3pYR1ZIaWRxNVFJc21YSjVVaTZqaHBMSnZpLWhHUUx2aExZREpSMHhENXFrWThhVU16NVpGaTRQWWlTbjlCYVVXcTR5Z0NwSy1ubjUxRjBaRDNwdWhVeXNva0dmQzJTLW94LW02eEJwZzM5M3pBVlRLRW5pTFZqeTh2LU5qWmlSRUQzNjAxMEphdUlhWThUVlZVQ0Z3S1E?oc=5",
@@ -374,14 +382,6 @@
       "topic": "Vape & accessoires",
       "domain": "Cincinnati Enquirer",
       "published_at": "2026-12-02T00:57:00Z",
-      "first_seen": "2026-12-02T10:50:38Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSFljSi1Rc2NjUTU5RkpZaFRUU3F1ZVN1ZWJiQTBIYnpNeFdxY0Z0SGp5aUZ5SlpOZ2FEWUdqQzhKY2VmdWN6XzEwamdnQThoaENudTItRnVBR2wya0c1SnpmUQ?oc=5",
-      "title": "Tel Aviv Museum of Art marks 120 years of Bezalel with rare exhibition - The Jerusalem Post",
-      "topic": "Vape & accessoires",
-      "domain": "The Jerusalem Post",
-      "published_at": "2026-12-01T21:54:42Z",
       "first_seen": "2026-12-02T10:50:38Z"
     },
     {
