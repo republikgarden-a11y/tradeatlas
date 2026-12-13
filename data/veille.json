@@ -1,19 +1,77 @@
 {
   "schema": 1,
-  "status": "error",
-  "checked_at": "2026-12-12T01:40:38Z",
-  "last_success": "2026-12-10T10:22:12Z",
-  "topics_checked": 5,
-  "successful_topics": 0,
-  "new_items": 0,
-  "errors": [
-    "Google News · Papier & cônes: HTTP 503 HTTP Error 503: Service Unavailable",
-    "Google News · Vape & accessoires: HTTP 503 HTTP Error 503: Service Unavailable",
-    "Google News · Packaging & chanvre: HTTP 503 HTTP Error 503: Service Unavailable",
-    "Google News · Fabricants & marques suivis: HTTP 503 HTTP Error 503: Service Unavailable",
-    "GDELT secours: HTTPError HTTP Error 429: Too Many Requests"
-  ],
+  "status": "ok",
+  "checked_at": "2026-12-13T00:17:22Z",
+  "last_success": "2026-12-13T00:17:22Z",
+  "topics_checked": 4,
+  "successful_topics": 4,
+  "new_items": 10,
+  "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0Fnb3BrOUY4eXRnUHNZdmxhNGxaUUFLcFY2M0U4QVN2aHk4RjVPcjNHQ3lfaWRNZWtWWkpERzRXOFA3bmhLUUF3TktDNTg0a2VtQldLN3h1RW9wd3NRcU5BcVZlbUxBMUF4U0tvQmpJWUtTRGVvZW11WXZDUlNUM1B5UnRXX3NwaUdqVl9mTUhkcVEzdjJfOHpILVlacmh4?oc=5",
+      "title": "Calyx Containers cultivates a new approach to cannabis packaging - Design World",
+      "topic": "Packaging & chanvre",
+      "domain": "Design World",
+      "published_at": "2026-12-12T14:56:33Z",
+      "first_seen": "2026-12-13T00:17:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUXI2anNVMmN1c3lRcy1xM0dlR3dMQlBHZEpNMU5kNXZCQkZFT1g0eHc1M19xb2c0U1BnVTdTT09jY01SX1dJdkRmLWtxVkhCaU9uOVlNekFQbWd0ZHJBTWZTMlZ4dXpIV29aVmE0OXczZHF6RDNsaGM2TGk0RUhVTFEzMXlpN3dsWkRCUU9B?oc=5",
+      "title": "Kelner LE 81 Marks Henke Kelner’s 81st Birthday With 2,500 Boxes of a 7 x 52 Toro Imperial - stupidDOPE",
+      "topic": "Fabricants & marques suivis",
+      "domain": "stupidDOPE",
+      "published_at": "2026-12-12T01:13:51Z",
+      "first_seen": "2026-12-13T00:17:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekVENUladjA0X2VJSkF2WkZYa1pDSTBDRkl1Z2tYZ2FuUVpmWExKdk1xU2FrdzZzdXoza3pYR1ZIaWRxNVFJc21YSjVVaTZqaHBMSnZpLWhHUUx2aExZREpSMHhENXFrWThhVU16NVpGaTRQWWlTbjlCYVVXcTR5Z0NwSy1ubjUxRjBaRDNwdWhVeXNva0dmQzJTLW94LW02eEJwZzM5M3pBVlRLRW5pTFZqeTh2LU5qWmlSRUQzNjAxMEphdUlhWThUVlZVQ0Z3S1E?oc=5",
+      "title": "Smoore Repurchases 803,000 Shares Under General Mandate - The Globe and Mail",
+      "topic": "Fabricants & marques suivis",
+      "domain": "The Globe and Mail",
+      "published_at": "2026-12-11T19:35:35Z",
+      "first_seen": "2026-12-13T00:17:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkhfUFB1QkYyT1RmMlZaQlRwSjM0d1QtYXEyUVJSTTVqb01fTFJvQlNzTW1PMlkxUm56b285WkJXcTFmMERaNXZSeUFoV3ZxRlI0ckdXWlJaTnVBVzZvamV4dTI1VmlobWZ6OG1BMmc4QTNJZEZXRXdWZy1BT21ET09oNV8xc0pJVExoZjdrRDR6MWpGYVlieE1HUW5Mcnc?oc=5",
+      "title": "See inside vibrant new taco and margarita spot in Norwich - Norwich Evening News",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Norwich Evening News",
+      "published_at": "2026-12-11T06:00:00Z",
+      "first_seen": "2026-12-13T00:17:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV2lsY2YyLTlYUFBmeldIcHJuM0YydC1WR2VZWmFsVENJRjJLTnlIWFhjNHk2MFA2SHRvSktfSHRzNGluS3ZzOUNRbTNrMmEtUFdfQ1VqdjZ3NHJYOWpqdXlrTGhiOS16ZHBkX2ZFVUtjbU9nMzRyZzlLcVF4YWZLTXl0OGNFZw?oc=5",
+      "title": "CICC Cuts SMOORE INTL (06969.HK) TP to HKD10; Growth in Europe and US Atomized E-cigarettes Expected Next Year - AAstocks",
+      "topic": "Fabricants & marques suivis",
+      "domain": "AAstocks",
+      "published_at": "2026-12-11T04:36:00Z",
+      "first_seen": "2026-12-13T00:17:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDFLR0Z0c3cxc0MtTzNHemt5ak1VMEUzRmo1OE1iU1RjdlJSUm54M1FQNDMtM1dBZzFoTXB5ZGYzUDVfWEZmUlNKbHRkdFJJa3dOMlp1eEx0eWI3bXZZMnl2alF4dGUzZk9DWEhuZ29wc3RGclNKVzZ2azBSOGR4OTA1TWdIZ1ZCUUE?oc=5",
+      "title": "Prime Time Episode 392: Sean Knutsen; CEO, Boveda - Cigar Coop",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Cigar Coop",
+      "published_at": "2026-12-10T19:06:50Z",
+      "first_seen": "2026-12-13T00:17:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbU1SU1N2c2Y1d3FkQkVxUEpVV2htRV8zWF9kTnM1NEg0ZkJPalYzMi11cV9mNXVFQ29GMDZyT1V1UlVlZFgyTWxQd2VhN1ZRcmxUSEZWaDdxSWFVa2Q4cUtNR0FkRUNrb0RISnA3MHVYRW5nZ096NTl4T1BzcGxQZkQ0eDlheHJPX3c?oc=5",
+      "title": "Cigar Aficionado’s 2026 Holiday Gift Guide - Cigar Aficionado",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Cigar Aficionado",
+      "published_at": "2026-12-10T08:00:00Z",
+      "first_seen": "2026-12-13T00:17:22Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tZDNzUmgzTW9VVzIxUkxJTUVZLWI3UmI0anNNbWRTMjVzTWNVYUs5cTFXUGJDcHdHWXQ1eExRN2pSVENVdXBpMk1HclpEdGd1UDJFWk4tTVgzd3RfNFVuTHBlcVRlekI1QTdrdFFQcmJqU0Yya0E?oc=5",
+      "title": "Tianfeng Securities Backs Xiaomi Group as Smartphone ASPs Hit Record High, EV Monthly Deliveries Top 50,000 Units - BigGo Finance",
+      "topic": "Fabricants & marques suivis",
+      "domain": "BigGo Finance",
+      "published_at": "2026-12-10T07:56:00Z",
+      "first_seen": "2026-12-13T00:17:22Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PeEh0cmtBa3N5eXIxWHlGRjJCZ25BOWF6WVZqbm5PR2ZOM2Z0NldiSnVSS2xuYWJiREtqbjBXTXBmN2ZTdTl2WmZxRGRBV3hRcW1KUEtzTTYyT0NOX0xWN3FoTk40QWhpM0dISVFtVlNPLTJrNFE?oc=5",
       "title": "CLSA Slashes Smoore Target Price to HK$8.03 as Weak European Atomization ODM Weighs on Profit Forecasts - BigGo Finance",
@@ -95,12 +153,28 @@
       "first_seen": "2026-12-10T10:22:12Z"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeEVHNXg4MnpxbnVPWFl3UmlTZmVqdmhESTl4YldkZk1IYlVxdUcwMlBoeGtCWnFZTVVGWGNDSnRHRXVHcDBDX3gwcmdvNTNUYlhPamw0TzZZMGZEUk1qMkZrckd0RlBzUElGVTZISGlleFVJbmJBamJ5RGhPTUJvVm8taGFNTVAwTEJDZVJwMW5QaDcyUVRfLVNyaG04M2VpdU5lY1IxM1Z6ckxmX2pNNkRSclVYUQ?oc=5",
+      "title": "Republic Technologies Appoints Lixin & Ethos as Successor Auditor - TipRanks",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TipRanks",
+      "published_at": "2026-12-09T08:00:00Z",
+      "first_seen": "2026-12-13T00:17:22Z"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRkNaR1dXT0FCNG8tVlpCaEJ6NTdfTl94V21fVHRhR1BJVDV2VVhjSUc5UXQ3X2dVVnZZZFFWaG9FX0lya3hPbDdfSjg2MTVrSC1WZEM3MW1Hc3I0LTRaZktPcXRyaEU5LWRfSEJLSktjWmt1cmx4MmpJMmpKUVhsUU96UURwMG55TnEzZmgtU2RIbFZvdTVJblVYREZuLVF4THF3cXIxQ0djMk1Ga3ZvTm94Nk9NLXNDTGlsT2FOZ0prU0poU1ItQWNZVWpQeXhjbmxPb21XbVlfMmFEVlBBd0c4VUlSM1Q1UndpSlEtVVVwbFZ5eGtuSnp4eUhkeUZ3SnluN0pIUGQ4dW95SktlU3o3UVhlbHJQb3RzR1ViZjlSTldjZmlOZw?oc=5",
       "title": "Ban on sale, storage of smoking materialCP prohibits rolling papers, Gogo cones and Perfect Rolls for two months - Dailyhunt",
       "topic": "Vape & accessoires",
       "domain": "Dailyhunt",
       "published_at": "2026-12-09T00:49:59Z",
       "first_seen": "2026-12-09T10:14:13Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQVmxBN19RQVlZSjE5dW9IcDBqNXlsQVFkSXRvVHNVMzljT1F4MmlWN1o0bi11cVlTeGg1OGNWUy1DdXJfMUFkZzlRNHBXTk12VE4xTDBLMkRjM0IyNlN2NDg4WnJBNVpZRXlDeWpwOUctRzh4N0FxN2ozaUE1Yk45TDROWkc1eGtnLTI1QnZXYU5Dblc2d0wyOTdTdUwzZVNXQUZ3amhpUExUX0YxSk1pQ2dzcVFPWHpZUnNDb1I4dTQ4YjU3UDRQNFdVR2RseUhrczNPd2VfNnFfdnJkZVVaSHVjcVZQNExqSmY4aEZBTklfX0F4ZUJOUURYeVZKcGx6ZVBNckREamlXZWJDaTFXd190azNPRjZOdUlZSGZKSFUxZlI5LVo3YnpR?oc=5",
+      "title": "Ban on sale, storage of smoking materialCP prohibits rolling papers, Gogo cones and Perfect Rolls for two months - Dailyhunt",
+      "topic": "Vape & accessoires",
+      "domain": "Dailyhunt",
+      "published_at": "2026-12-09T00:49:11Z",
+      "first_seen": "2026-12-13T00:17:22Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYlh0Nl9qdldTVnlIX19zcmd1NHZHeVAwNlVoc0RGYUEzenE0NVljWVBSTGY2bXFMY1BLNXVmWk9Dd0NaYjdlTUVxUUxtZ0RlU1FFaXg2b3dYaE54ZzJwcHVnUTFmbjNMeGJoRWRHdlJqQk1NWExhdDlYaGlOck43RGNVMm02UHozbjNvemJ6dlBKYWhVWExBdTJsSzJQb19sMnc0anR4ekdCVkVpdXdhQWZvcXVVc3ZfLWEwT1E4NUdDcGFxbUV3?oc=5",
@@ -893,86 +967,6 @@
       "domain": "2Firsts",
       "published_at": "2026-11-11T06:23:48Z",
       "first_seen": "2026-11-11T09:16:45Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb250cmN4anpIbzVMVjJnYTBwcUFyRkRfcUhycUFvS2NDd2FUa3o4TjNFMk1MUjUxWDQ5cE1hMi1ZT1AxMHJCOXF4UEl2cERUeUM3a3VTeHp6Y3JXS3pHVFZBZ3FWQTNZdHBaLUdRbFFjYjFZNkFJYVRvSjNWLWl6aURoNm9BanRrSEJoQ2g1eE1yRUtsRXpSeg?oc=5",
-      "title": "Smoore Repurchases HK$24 Million of Shares - TipRanks",
-      "topic": "Fabricants & marques suivis",
-      "domain": "TipRanks",
-      "published_at": "2026-11-09T12:38:56Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY25iN3JySU5hN01PN0FHdm9XWE5HTEFwTW1tOHh1Q09qZkJTNlFQNl9KQmk0NkkyRzJOMS1TaXl4QktrN29lcmdZNTdFajkxZEsxUlNhODQ1eXFud21tWVJVWXZYUUY5NTBidlJweVhUQ1hleE1fZWJYQnZHcHpIRHUwc1RybVFRSzJxR1c2ODlsQWxVdURILWtuS3d2WDlsZXZVYVdhbFQ4aUpEWVZGRXFqZ3Y?oc=5",
-      "title": "Turning Point Brands Announces Third Quarter 2026 Results - Business Wire",
-      "topic": "Vape & accessoires",
-      "domain": "Business Wire",
-      "published_at": "2026-11-09T12:30:00Z",
-      "first_seen": "2026-11-11T09:16:45Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqQmlyYlpaYklHMUpiTjNZMHFpUV9fN0l5ZVQtTTBGNmV4TnV2eS1EUDV6S0gxa2dMX2NqMGR1dzdkYkNlU0NwY0Jwelhwd05NckVjOQ?oc=5",
-      "title": "Price performance - Yahoo Finance Australia",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo Finance Australia",
-      "published_at": "2026-11-09T11:42:15Z",
-      "first_seen": "2026-11-10T09:12:57Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fdDhYRGtWbUVDU05LZ0N1LVNHSl9OMHhjd2FPVWQ3eGJ6MlNJNVl3bFpRaGdYUDFjTEl4SnZqYmxZUVNTVmdISzV6SW9nRHNyem5pemFaMEtuZHMtWDJyN3NSd0lkVk5PTnc?oc=5",
-      "title": "Smoore International Holdings Limited (58K.F) Analyst Insights, Price Targets & Recommendations - Yahoo! Finance Canada",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo! Finance Canada",
-      "published_at": "2026-11-09T10:12:38Z",
-      "first_seen": "2026-11-10T09:12:57Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM3ktY1VucC1Fam5EZXh0S09kTzhSUWsyR3dzUUxZMWRYWi1YOVltclhTbFJIUDNOdGRNNnVzby1mSjJvZjVpdnlMVmdkMkdkZHN0VWx3RE5JOXhUVDlOSnZydTVVb3NlZzVaUl84SE02clE1bXF4ekxjT1RoRHczX0Q2T0RUWl9ITkhUaGtwb0RsNU1kd0xj?oc=5",
-      "title": "Cannabis Packaging Design in New York: Why the Jar Matters - stupidDOPE",
-      "topic": "Packaging & chanvre",
-      "domain": "stupidDOPE",
-      "published_at": "2026-11-07T08:00:00Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUduU0h6bjd1MktWX195ZVBaZnFpZ2pjRDdwNzBEaGN0SWM3RnJ4UktCMXh2YXNsRDJKOFdiVEMwRG03Y3BhbUI4blNxYlNvallHTXY0N1hJa2I1RWJneVJiNEY5anhTTzlKQXBLcWg3NjlPb0J3UlNkT2IzT2RLckRhdFUxTFRyZnd1TDhWVjVvMm9wSFAwN0530gFWQVVfeXFMTzdrU2Q4WUxhek1XeHhabjVMOXprMk40S2VZNjdfNFhSUUw0UU5fMmdtTHpEMXcwclI1Uy1mUXB3alJKNy0yYkdvb0llMEVCVVV4MGFsVEE?oc=5",
-      "title": "LA Judge Won't Toss $1.7M Freight Suit Against Vape Biz - Law360",
-      "topic": "Vape & accessoires",
-      "domain": "Law360",
-      "published_at": "2026-11-07T02:56:55Z",
-      "first_seen": "2026-11-12T09:22:24Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWHNZSGpXRnlYbFBidHlOZzE0M0FNaldIMmFaZ1QyTEd6ZXVoRU1yeEFEOGxJZ2wyc3FiZ0FueDhLYjV6VE95U2QzeDV6QllVVzVjVWRCdllzOHFrRGFnMHBxT1FXVWJqLU9EWUFzR0RWSzFwTjJYa0s3S2p0akRpRzlCeERHcktKLTJyd085OVdCelZiVWFHcUM4U3JkV2Q3VzBVSl9fNmzSAVZBVV95cUxPN2tTZDhZTGF6TVd4eFpuNUw5emsyTjRLZVk2N180WFJRTDRRTl8yZ21MekQxdzByUjVTLWZRcHdqUko3LTJiR29vSWUwRUJVVXgwYWxUQQ?oc=5",
-      "title": "LA Judge Won't Toss $1.7M Freight Suit Against Vape Biz - Law360",
-      "topic": "Vape & accessoires",
-      "domain": "Law360",
-      "published_at": "2026-11-07T02:56:55Z",
-      "first_seen": "2026-11-10T09:12:57Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83a1NkOFlMYXpNV3h4Wm41TDl6azJONEtlWTY3XzRYUlFMNFFOXzJnbUx6RDF3MHJSNVMtZlFwd2pSSjctMmJHb29JZTBFQlVVeDBhbFRB0gFWQVVfeXFMTzdrU2Q4WUxhek1XeHhabjVMOXprMk40S2VZNjdfNFhSUUw0UU5fMmdtTHpEMXcwclI1Uy1mUXB3alJKNy0yYkdvb0llMEVCVVV4MGFsVEE?oc=5",
-      "title": "LA Judge Won't Toss $1.7M Freight Suit Against Vape Biz - Law360",
-      "topic": "Vape & accessoires",
-      "domain": "Law360",
-      "published_at": "2026-11-07T02:56:00Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdUs4WFhNbjlWb3hUeFV2U1RLNWt5Z3NoZGF0LThBV2xCSHFEeEkxeGhKQ0J4Ti1zWnZjR1lJd09ncDlneHVPR2Zpdkx2SkJ5V2pvVjk3WldtRXI4bVI0aTM5cU1jRlRCSXA2emg0bThSWC1QZ2pFUTEwNWsxZXdvbnV1VGM1eFZlSkt5VDh2bUVJREprQ0VOcEV6WWN5RDg0ckhibVI5UW1PZVJ6SDh2S25VckZkaURiRGNtbTFRUmhBQ3Z5cjdSVktDcXNiZzJnQ1BSTjhLNzJTeXhqMFUtU3plempmWEtiY3h2YWMwYlo?oc=5",
-      "title": "Federal Judge Allows Lawsuit Against Hemp Vape Manufacturer to Proceed Following $4.8 Million Seizure and Felony Arrests - The Marijuana Herald",
-      "topic": "Vape & accessoires",
-      "domain": "The Marijuana Herald",
-      "published_at": "2026-11-06T23:17:50Z",
-      "first_seen": "2026-11-09T13:53:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTU56cFJiTTBaUkdMZ0pBaUNmTGtmSElKa3A3emN4bUNqTHNKZFlDTDJoSGpPQzJRbnVGLXBuek04ZUFxYkpNb2t6bHdRMDQ1Ny1YQjBrZmdvWUtYUDc2YnRuNE15UDBPZlFvajA1alJvUmtNRDN3V25XejJlVWpOT2p0bWRUQUVsdDlicVVuNWlQdw?oc=5",
-      "title": "Modern Vape Devices: What Users Expect Beyond Performance - Programming Insider",
-      "topic": "Vape & accessoires",
-      "domain": "Programming Insider",
-      "published_at": "2026-11-06T12:44:47Z",
-      "first_seen": "2026-11-09T13:53:22Z"
     }
   ]
 }
