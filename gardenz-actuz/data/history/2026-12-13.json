@@ -1,0 +1,376 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-13T00:10:30.531961+00:00",
+  "lastSuccess": "2026-12-13T00:10:30.531961+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-13T00:10:30.531961+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-13T00:10:30.531961+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 10,
+      "checkedAt": "2026-12-13T00:10:30.531961+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-13T00:10:30.531961+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 7,
+      "checkedAt": "2026-12-13T00:10:30.531961+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-13T00:10:30.531961+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-13T00:10:30.531961+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-13T00:10:30.531961+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-13T00:10:30.531961+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "4725833bc5ddc59e003f",
+      "title": "Pennsylvania GOP Senator Says There’s ‘Greater Willingness’ To Legalize Marijuana Now That Democrats Have A Majority",
+      "url": "https://www.marijuanamoment.net/pennsylvania-gop-senator-says-theres-greater-willingness-to-legalize-marijuana-now-that-democrats-have-a-majority/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-12T18:07:29+00:00",
+      "collectedAt": "2026-12-13T00:10:30.531961+00:00",
+      "excerpt": "“I remain committed to working with colleagues on both sides of the aisle to establish a responsible, well-regulated adult-use cannabis market.” By Ian Karbal, Pennsylvania Capital-Star Republican Sen. Dan Laughlin says…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-fe0c81f79fbe10176871.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/Wild-Creek-Visit_Max-Jackson_ILCE-7RM3_0014.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d4256fb086f127ec2478ad3b37f1a2882d12ba04e993dff066db45f5d2c77fd2",
+        "sourceTitle": "Pennsylvania GOP Senator Says There’s ‘Greater Willingness’ To Legalize Marijuana Now That Democrats Have A Majority",
+        "sourceExcerpt": "“I remain committed to working with colleagues on both sides of the aisle to establish a responsible, well-regulated adult-use cannabis market.” By Ian Karbal, Pennsylvania Capital-Star Republican Sen. Dan Laughlin says…",
+        "title": "Le sénateur républicain de Pennsylvanie dit qu’il y a une «plus grande volonté» de légaliser la marijuana maintenant que les démocrates ont une majorité",
+        "excerpt": "« Je reste déterminé à travailler avec des collègues des deux côtés de l’allée pour établir un marché du cannabis responsable et bien réglementé pour les adultes. » Par Ian Karbal, sénateur républicain Capital-Star de Pennsylvanie […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-13T00:10:35.023285+00:00"
+      }
+    },
+    {
+      "id": "5c90a6d624e05a5a070a",
+      "title": "New Jersey Regulators Double Marijuana Equity Tax, But Stop Short Of Maximum Rate",
+      "url": "https://www.marijuanamoment.net/new-jersey-regulators-double-marijuana-equity-tax-but-stop-short-of-maximum-rate/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-12T15:14:42+00:00",
+      "collectedAt": "2026-12-13T00:10:30.531961+00:00",
+      "excerpt": "“What we really need to do is make sure the marketplace and the industry has some predictability.” By Nikita Biryukov, New Jersey Monitor The New Jersey Cannabis Regulatory Commission voted unanimously to double an…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4298010c9977ad486d6e.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-31.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "53c14af3dcde9e4878a9d1d0839baa3e258d2635de2460218cac15c589fe8867",
+        "sourceTitle": "New Jersey Regulators Double Marijuana Equity Tax, But Stop Short Of Maximum Rate",
+        "sourceExcerpt": "“What we really need to do is make sure the marketplace and the industry has some predictability.” By Nikita Biryukov, New Jersey Monitor The New Jersey Cannabis Regulatory Commission voted unanimously to double an…",
+        "title": "Les régulateurs du New Jersey doublent l'impôt sur les actions de marijuana, mais s'arrêtent avant le taux maximal",
+        "excerpt": "« Ce que nous devons vraiment faire, c’est nous assurer que le marché et l’industrie ont une certaine prévisibilité. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-13T00:10:35.023285+00:00"
+      }
+    },
+    {
+      "id": "96508318cc0209ab57c2",
+      "title": "Cannabis : chez les ados américains, l’usage n’a jamais été si bas",
+      "url": "https://lecannabiste.com/cannabis-chez-les-ados-americains-lusage-na-jamais-ete-si-bas/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-12T14:28:00+00:00",
+      "collectedAt": "2026-12-13T00:10:30.531961+00:00",
+      "excerpt": "La grande enquête annuelle américaine montre un usage de cannabis au plus bas chez les adolescents, alors même que la légalisation gagne du terrain.",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5b9fca65b3ad2a7cb80a.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/ados-cannabis-plus-bas.webp"
+    },
+    {
+      "id": "b42ad036277744cd5654",
+      "title": "Piatella Hash: Herkunft, Cold Cure und was davon belegt ist",
+      "url": "https://www.hanf-magazin.com/drogenkunde/piatella-hash/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-12T14:00:00+00:00",
+      "collectedAt": "2026-12-13T00:10:30.531961+00:00",
+      "excerpt": "Piatella ist kalt gereifter Eiswasserhasch aus Barcelona. Was zu Herkunft, Cold Cure, Wirkstoffgehalt und Rechtslage belegt ist, und was nur Händlertext. Der Beitrag Piatella Hash: Herkunft, Cold Cure und was davon…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ae2066a7ae3df38f4545.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-makroaufnahme-der-harzdruesen-an-einer-l-featured-84580.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "17211008e1cd7e2c94087522cee032df8e0aebfd46a53cd1194216c7c65c1c65",
+        "sourceTitle": "Piatella Hash: Herkunft, Cold Cure und was davon belegt ist",
+        "sourceExcerpt": "Piatella ist kalt gereifter Eiswasserhasch aus Barcelona. Was zu Herkunft, Cold Cure, Wirkstoffgehalt und Rechtslage belegt ist, und was nur Händlertext. Der Beitrag Piatella Hash: Herkunft, Cold Cure und was davon…",
+        "title": "Piatella Hash : Origine, traitement froid et ce qui en est prouvé",
+        "excerpt": "Piatella est un hash de eau-froid provenant de Barcelone. Ce qui est prouvé concernant son origine, son traitement froid, sa teneur en composants actifs et son cadre juridique, et ce qui ne fait que constituer un texte de vente […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-13T00:10:35.023285+00:00"
+      }
+    },
+    {
+      "id": "675741c8254769c93492",
+      "title": "Texas Regulators Will Keep Enforcing State Hemp Laws As Federal Ban Takes Effect, With New Lieutenant Governor Reiterating Support For THC Industry",
+      "url": "https://www.marijuanamoment.net/texas-regulators-will-keep-enforcing-state-hemp-laws-as-federal-ban-takes-effect-with-new-lieutenant-governor-reiterating-support-for-thc-industry/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-12T13:45:42+00:00",
+      "collectedAt": "2026-12-13T00:10:30.531961+00:00",
+      "excerpt": "Texas regulators say they will keep enforcing the state’s existing hemp laws now that a federal ban on hemp THC products has taken effect—and the state’s incoming Democratic lieutenant governor says she agrees with Sen.…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ce608d8b003a82699214.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/texas-flag-marijuana-cannabis-leaf.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "05a8964a041f98d51283adddbee0bab86106a023706fbc9ade084c474419f0eb",
+        "sourceTitle": "Texas Regulators Will Keep Enforcing State Hemp Laws As Federal Ban Takes Effect, With New Lieutenant Governor Reiterating Support For THC Industry",
+        "sourceExcerpt": "Texas regulators say they will keep enforcing the state’s existing hemp laws now that a federal ban on hemp THC products has taken effect—and the state’s incoming Democratic lieutenant governor says she agrees with Sen.…",
+        "title": "Les régulateurs du Texas continueront d'appliquer les lois sur le chanvre de l'État à mesure que l'interdiction fédérale entrera en vigueur, le nouveau lieutenant-gouverneur réitérant son soutien à l'industrie du THC",
+        "excerpt": "Les régulateurs du Texas disent qu’ils continueront à appliquer les lois existantes sur le chanvre de l’État maintenant qu’une interdiction fédérale sur les produits de chanvre THC a pris effet – et le nouveau lieutenant-gouverneur démocrate de l’État dit qu’elle est d’accord avec Sen […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-13T00:10:35.023285+00:00"
+      }
+    },
+    {
+      "id": "791ed56fd5c7e792a2da",
+      "title": "Weihnachtsgeschenke 2026 für alle, die Cannabis lieben oder selbst anbauen",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/weihnachtsgeschenke-2026-cannabis-anbau-rqs/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-12T10:00:00+00:00",
+      "collectedAt": "2026-12-13T00:10:30.531961+00:00",
+      "excerpt": "Sechs Geschenkideen von RQS für Anbau- und Cannabisfans, vom Infusionsgerät bis zum Growzelt. Mit Preisen und Tipps zur Auswahl. Der Beitrag Weihnachtsgeschenke 2026 für alle, die Cannabis lieben oder selbst anbauen…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3fa74dc424be6549371f.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/rqs-weihnachtsgeschenke-2026-aufmacher.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "18c33886fcd0add60920dbab5761e3621e74d1f2737529671d6649cc0cba9510",
+        "sourceTitle": "Weihnachtsgeschenke 2026 für alle, die Cannabis lieben oder selbst anbauen",
+        "sourceExcerpt": "Sechs Geschenkideen von RQS für Anbau- und Cannabisfans, vom Infusionsgerät bis zum Growzelt. Mit Preisen und Tipps zur Auswahl. Der Beitrag Weihnachtsgeschenke 2026 für alle, die Cannabis lieben oder selbst anbauen…",
+        "title": "Offres de Noël 2026 pour tous ceux qui aiment le cannabis ou qui le cultivent eux-mêmes",
+        "excerpt": "Six idées de cadeaux de RQS pour amateurs de culture de cannabis et de plantes, allant du dispositif d'infusion au tente de culture. Avec des prix et des conseils d'achat […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-13T00:10:35.023285+00:00"
+      }
+    },
+    {
+      "id": "d3eb61b5406510bd1862",
+      "title": "CSC Minga scheitert vor Gericht: Ein Recht auf Mitwirkung reicht nicht",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/csc-minga-scheitert-vor-gericht-ein-recht-auf-mitwirkung-reicht-nicht/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-12T07:02:43+00:00",
+      "collectedAt": "2026-12-12T08:45:24.064624+00:00",
+      "excerpt": "Der Cannabis Social Club Minga aus Forstinning in Oberbayern bekommt weiterhin keine Erlaubnis für den gemeinschaftlichen Eigenanbau. Das Verwaltungsgericht München hat Ende November die Klage des Vereins gegen den…",
+      "topics": [
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b916c6274f3c4f61b6d1.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-nahaufnahme-einer-cannabisbluete-mit-oran-featured-84460-1.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "5e762919241d4bff903432c3e42e5053c58b72a9ba419aa90b3c7e18c22535fb",
+        "sourceTitle": "CSC Minga scheitert vor Gericht: Ein Recht auf Mitwirkung reicht nicht",
+        "sourceExcerpt": "Der Cannabis Social Club Minga aus Forstinning in Oberbayern bekommt weiterhin keine Erlaubnis für den gemeinschaftlichen Eigenanbau. Das Verwaltungsgericht München hat Ende November die Klage des Vereins gegen den…",
+        "title": "Le projet de loi du CSC Minga échoue devant la justice : un droit de participation ne suffit pas",
+        "excerpt": "Le Cannabis Social Club Minga, basé à Forstinning en Bavière, ne reçoit toujours pas autorisation pour un cultiveur communautaire […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-12T08:45:28.371869+00:00"
+      }
+    },
+    {
+      "id": "4bb7b88ef5f24f2cda65",
+      "title": "51 Paragrafen nach deutschem Vorbild: Finnland startet neuen Anlauf zur Cannabis-Legalisierung",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/51-paragrafen-nach-deutschem-vorbild-finnland-startet-neuen-anlauf-zur-cannabis/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-12T07:00:00+00:00",
+      "collectedAt": "2026-12-12T08:45:24.064624+00:00",
+      "excerpt": "In Finnland läuft ein neuer Anlauf zur Legalisierung von Cannabis, und diesmal dient Deutschland als Vorlage. Die Bürgerinitiative „Kannabislaki“ (Cannabisgesetz) der Finnischen Cannabis-Vereinigung sieht Eigenanbau und…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-576b061f43a67814e4ab.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-einzelnes-gruenes-cannabisblatt-mit-zacke-featured-84243.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "a59cbd71d3de9e8865a8db1a82aaf9bce1acfdc0085030e8318e800ff6284c66",
+        "sourceTitle": "51 Paragrafen nach deutschem Vorbild: Finnland startet neuen Anlauf zur Cannabis-Legalisierung",
+        "sourceExcerpt": "In Finnland läuft ein neuer Anlauf zur Legalisierung von Cannabis, und diesmal dient Deutschland als Vorlage. Die Bürgerinitiative „Kannabislaki“ (Cannabisgesetz) der Finnischen Cannabis-Vereinigung sieht Eigenanbau und…",
+        "title": "51 articles selon le modèle allemand : la Finlande lance un nouveau projet de légalisation du cannabis",
+        "excerpt": "En Finlande, un nouveau projet de légalisation du cannabis est lancé, et cette fois-ci, l'Allemagne sert de modèle […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-12T08:45:28.371869+00:00"
+      }
+    },
+    {
+      "id": "cf773ca5dadf22ab5a35",
+      "title": "Colorado Governor And Willie Nelson Team Up To Slam New Federal Hemp Ban",
+      "url": "https://www.marijuanamoment.net/colorado-governor-and-willie-nelson-team-up-to-slam-new-federal-hemp-ban/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-12T01:28:03+00:00",
+      "collectedAt": "2026-12-12T01:33:19.178646+00:00",
+      "excerpt": "Colorado’s governor and country music icon Willie Nelson are teaming up to criticize the federal ban on hemp THC products that took effect on Friday, as state officials pledge to keep enforcing Colorado’s own hemp laws…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ec7556839c833ba2ed43.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2021/01/Screen-Shot-2021-01-26-at-9.34.39-AM-e1611682554361.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "dd4d3f08859f0fbd7f8ccfbcffdbfbd8046dedfb2177a2e47ddbef5dd22b7a66",
+        "sourceTitle": "Colorado Governor And Willie Nelson Team Up To Slam New Federal Hemp Ban",
+        "sourceExcerpt": "Colorado’s governor and country music icon Willie Nelson are teaming up to criticize the federal ban on hemp THC products that took effect on Friday, as state officials pledge to keep enforcing Colorado’s own hemp laws…",
+        "title": "Le gouverneur du Colorado et Willie Nelson s'associent pour mettre fin à l'interdiction fédérale du chanvre",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-12T01:33:24.223317+00:00"
+      }
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-13",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 8,
+    "eligible": 8,
+    "status": "ok",
+    "updatedAt": "2026-12-13T00:10:35.023285+00:00"
+  }
+}
