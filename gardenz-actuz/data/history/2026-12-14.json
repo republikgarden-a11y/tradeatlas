@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-14T03:46:32.483407+00:00",
-  "lastSuccess": "2026-12-14T03:46:32.483407+00:00",
+  "attemptedAt": "2026-12-14T07:03:02.159963+00:00",
+  "lastSuccess": "2026-12-14T07:03:02.159963+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,99 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T03:46:32.483407+00:00"
+      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-14T03:46:32.483407+00:00"
+      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-14T03:46:32.483407+00:00"
+      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T03:46:32.483407+00:00"
+      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-14T03:46:32.483407+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T03:46:32.483407+00:00"
+      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T03:46:32.483407+00:00"
+      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T03:46:32.483407+00:00"
+      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T03:46:32.483407+00:00"
+      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
     }
   ],
   "items": [
+    {
+      "id": "db9ebf4c3eceda4dc575",
+      "title": "Spider Farmer oder Mars Hydro: LED-Growlampen derselben Klasse im Datenvergleich",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/spider-farmer-oder-mars-hydro-led-growlampen-derselben-klasse-im-datenvergleich/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-14T07:00:00+00:00",
+      "collectedAt": "2026-12-14T07:03:02.159963+00:00",
+      "excerpt": "Anzeige. Dieser Beitrag ist Teil einer bezahlten Werbekooperation mit Simple Grow. Wir erhalten dafür ein Honorar. Den Text hat das Hanf Magazin geschrieben. Alle technischen Angaben, Preise und Flächenempfehlungen…",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-82788b69f74b8867c3b5.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/simple-grow-spider-farmer-mars-hydro-320-watt-ohne-leiste.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "d788cf0ed967db9c10c550d7a30bfdcf17bcb0d9cfacc4333e57949f8659b94a",
+        "sourceTitle": "Spider Farmer oder Mars Hydro: LED-Growlampen derselben Klasse im Datenvergleich",
+        "sourceExcerpt": "Anzeige. Dieser Beitrag ist Teil einer bezahlten Werbekooperation mit Simple Grow. Wir erhalten dafür ein Honorar. Den Text hat das Hanf Magazin geschrieben. Alle technischen Angaben, Preise und Flächenempfehlungen…",
+        "title": "Spider Farmer ou Mars Hydro : lampes de croissance à LED de la même classe dans un comparatif basé sur les données",
+        "excerpt": "Publicité. Cet article fait partie d'une coopération publicitaire rémunérée avec Simple Grow. Nous recevons en retour une rémunération. Le texte a été rédigé par Hanf Magazin […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-14T07:03:07.010439+00:00"
+      }
+    },
     {
       "id": "81137edc4ae0b46a70c6",
       "title": "Virginia Launches Screening Portal For Marijuana Social Equity Business Licenses",
@@ -233,9 +266,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 4,
-    "eligible": 4,
+    "available": 5,
+    "eligible": 5,
     "status": "ok",
-    "updatedAt": "2026-12-14T03:46:33.968410+00:00"
+    "updatedAt": "2026-12-14T07:03:07.010439+00:00"
   }
 }
