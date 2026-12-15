@@ -1,75 +1,717 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-14T07:03:02.159963+00:00",
-  "lastSuccess": "2026-12-14T07:03:02.159963+00:00",
+  "attemptedAt": "2026-12-15T05:13:10.097394+00:00",
+  "lastSuccess": "2026-12-15T05:13:10.097394+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
+      "count": 10,
+      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
+      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-14T07:03:02.159963+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
     }
   ],
   "items": [
+    {
+      "id": "67e40a47f20d5c98cbb7",
+      "title": "Trump Says His Position On Legalizing Drugs Is ‘Very In The Middle’",
+      "url": "https://www.marijuanamoment.net/trump-says-his-position-on-legalizing-drugs-is-very-in-the-middle/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T01:29:07+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "President Donald Trump says his position on legalizing drugs is “very in the middle,” drawing an analogy between drug policy and the debate over whether the U.S. should sell advanced computer chips to China—and seeming…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1f7682b6f12306b558a9.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2020/09/donald-trump-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "86e90c49bebcb0832f53770599f812403eba2460cd1d1193aab3bcb873360184",
+        "sourceTitle": "Trump Says His Position On Legalizing Drugs Is ‘Very In The Middle’",
+        "sourceExcerpt": "President Donald Trump says his position on legalizing drugs is “very in the middle,” drawing an analogy between drug policy and the debate over whether the U.S. should sell advanced computer chips to China—and seeming…",
+        "title": "Trump dit que sa position sur la légalisation de la drogue est «très au milieu»",
+        "excerpt": "Le président Donald Trump a déclaré que sa position sur la légalisation des drogues était «très intermédiaire», établissant une analogie entre la politique en matière de drogues et le débat sur la question de savoir si les États-Unis […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "67b3fbf94484d258d8bb",
+      "title": "Nebraska Attorney General OKs Medical Marijuana Rules Changes, Including New Business Fees",
+      "url": "https://www.marijuanamoment.net/nebraska-attorney-general-oks-medical-marijuana-rules-changes-including-new-business-fees/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T21:23:45+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Medical cannabis regulators have been reluctant to move forward with licensing product manufacturers or dispensaries until the rules are approved. By Zach Wendling, Nebraska Examiner Nebraska Attorney General Mike…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-381804486a9d4b24b772.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-money-leaf-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "949cd14cb19192bca6236b6e8de465aa2c7e47b5784725f97d2da330761c261c",
+        "sourceTitle": "Nebraska Attorney General OKs Medical Marijuana Rules Changes, Including New Business Fees",
+        "sourceExcerpt": "Medical cannabis regulators have been reluctant to move forward with licensing product manufacturers or dispensaries until the rules are approved. By Zach Wendling, Nebraska Examiner Nebraska Attorney General Mike…",
+        "title": "Le procureur général du Nebraska approuve les modifications aux règles sur la marijuana médicale, y compris les nouveaux frais commerciaux",
+        "excerpt": "Les organismes de réglementation du cannabis médical ont été réticents à aller de l’avant avec l’octroi de licences aux fabricants de produits ou aux dispensaires jusqu’à ce que les règles soient approuvées […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "70714d0d0255072fe9ac",
+      "title": "Scientific Inquiries Into Cannabis Continue at a Record Pace – NIH Database Approaching 60,000 Studies",
+      "url": "https://norml.org/blog/2026/12/14/analysis-scientific-inquiries-into-cannabis-continue-at-a-record-pace-nih-database-approaching-60000-studies/",
+      "source": "NORML",
+      "sourceFeed": "https://norml.org/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T20:55:10+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "\"It is time for politicians and others to stop assessing cannabis through the lens of 'what we don't know' and instead start engaging in evidence-based discussions about marijuana and marijuana reform policies that are…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9fa10ea08652885cb92e.jpg",
+      "credit": "NORML · image de l’article",
+      "imageSource": "https://norml.org/wp-content/uploads/2022/08/cannabis-research-science.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2f081c03db6ff66854215ade46714b030d402c0207ee2c9d588f98adc694b93e",
+        "sourceTitle": "Scientific Inquiries Into Cannabis Continue at a Record Pace – NIH Database Approaching 60,000 Studies",
+        "sourceExcerpt": "\"It is time for politicians and others to stop assessing cannabis through the lens of 'what we don't know' and instead start engaging in evidence-based discussions about marijuana and marijuana reform policies that are…",
+        "title": "Les enquêtes scientifiques sur le cannabis se poursuivent à un rythme record – La base de données des NIH approche de 60 000 études",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "394360ef18402010bf07",
+      "title": "Cannabis : 13 milliards de dollars saisis aux États-Unis en 2025, loin devant la cocaïne",
+      "url": "https://lecannabiste.com/cannabis-13-milliards-de-dollars-saisis-aux-etats-unis-en-2025-loin-devant-la-cocaine/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-14T19:09:00+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Un rapport fédéral évalue à 13 milliards de dollars le cannabis saisi aux États-Unis en 2025, soit près de 60 % de la valeur de toutes les drogues interceptées.",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f2803e0626ea4b988790.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/balance-dollars-cannabis.webp"
+    },
+    {
+      "id": "b8279052e0b59d4d4c1b",
+      "title": "New Bill In Congress Would Expunge Marijuana Records While Letting Courts Recommend Pardons",
+      "url": "https://www.marijuanamoment.net/new-bill-in-congress-would-expunge-marijuana-records-while-letting-courts-recommend-pardons/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T19:02:29+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "A newly filed bill in Congress would create a process for expunging federal misdemeanor marijuana records while allowing courts to recommend presidential pardons for eligible cases. Rep. Troy Carter (D-LA) introduced…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ab701a68557a21a3303d.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/01/Stock-13.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "8aa854da356d1fa5c4813f4e608a5972b2ab3db97653aae632663dc0defc2783",
+        "sourceTitle": "New Bill In Congress Would Expunge Marijuana Records While Letting Courts Recommend Pardons",
+        "sourceExcerpt": "A newly filed bill in Congress would create a process for expunging federal misdemeanor marijuana records while allowing courts to recommend presidential pardons for eligible cases. Rep. Troy Carter (D-LA) introduced…",
+        "title": "Un nouveau projet de loi au Congrès effacerait les enregistrements de marijuana tout en laissant les tribunaux recommander des grâces",
+        "excerpt": "Un projet de loi nouvellement déposé au Congrès créerait un processus pour la radiation des dossiers de marijuana de délit fédéral tout en permettant aux tribunaux de recommander des grâces présidentielles pour les cas éligibles […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "42a80ec84fe60358e62b",
+      "title": "Congressional Hemp Supporters Look To Next Steps After Amendments Stall, With Lawmakers Blaming ‘Big Alcohol’ For THC Ban",
+      "url": "https://www.marijuanamoment.net/congressional-hemp-supporters-look-to-next-steps-after-amendments-stall-with-lawmakers-blaming-big-alcohol-for-thc-ban/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T18:36:45+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Congressional supporters of hemp are looking ahead to other legislative vehicles to reverse the newly enacted federal ban on THC products derived from the crop after bipartisan amendments filed to must-pass funding…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e2206f49130af6f5c068.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2023/08/capitol-congress-cannabis.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ba6c718f52f4c93552811f7a15736942a1230442b2dde88f3503bf5f54258b63",
+        "sourceTitle": "Congressional Hemp Supporters Look To Next Steps After Amendments Stall, With Lawmakers Blaming ‘Big Alcohol’ For THC Ban",
+        "sourceExcerpt": "Congressional supporters of hemp are looking ahead to other legislative vehicles to reverse the newly enacted federal ban on THC products derived from the crop after bipartisan amendments filed to must-pass funding…",
+        "title": "Les partisans du chanvre du Congrès se penchent sur les prochaines étapes après le décrochage des amendements, les législateurs accusant le «grand alcool» pour l'interdiction du THC",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "9687a43b26769ae97d46",
+      "title": "Hemp Industry Lawyers See ‘Roadmap To Victory’ In Judge’s Ruling That Rejected Their Bid To Block Federal THC Ban",
+      "url": "https://www.marijuanamoment.net/hemp-industry-lawyers-see-roadmap-to-victory-in-judges-ruling-that-rejected-their-bid-to-block-federal-thc-ban/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T17:22:47+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Lawyers for hemp businesses suing to block the newly enacted federal THC product ban say a judge’s ruling that rejected their emergency request last week actually gives them “a clear roadmap to victory”—pointing to a…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a6f5e12bd8e18999a2b1.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/marijuana-legislation-bill-leaf-gavel.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e0e1775f0dec2aad4dc9433db115e831669e5d8175fbab4b0f193782229ab215",
+        "sourceTitle": "Hemp Industry Lawyers See ‘Roadmap To Victory’ In Judge’s Ruling That Rejected Their Bid To Block Federal THC Ban",
+        "sourceExcerpt": "Lawyers for hemp businesses suing to block the newly enacted federal THC product ban say a judge’s ruling that rejected their emergency request last week actually gives them “a clear roadmap to victory”—pointing to a…",
+        "title": "Les avocats de l'industrie du chanvre voient une \"feuille de route vers la victoire\" dans la décision du juge qui a rejeté leur offre de bloquer l'interdiction fédérale du THC",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "b940921a86316cbc8aa1",
+      "title": "Cannabis Stocks Today — Monday 14 December 2026: Green Thumb trades above $6",
+      "url": "https://businessofcannabis.com/cannabis-stocks-today-monday-14-december-2026-green-thumb-trades-above-6/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-14T16:25:55+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Cannabis equities trade mostly lower on Monday morning in New York, with the US session about 15 minutes old and several over-the-counter quotes likely still reflecting Friday's close. Tilray Brands…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6cd6c58497e886559024.png",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/bedf243a-8a0b-4798-b03d-db8796efdc67/mx7o6nhw-Cash-Companies-Cannabis-41.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "cf77d0637c3c1deb714f242fdf02520dc7434f165ee5e434b01bc3d24d0a41ec",
+        "sourceTitle": "Cannabis Stocks Today — Monday 14 December 2026: Green Thumb trades above $6",
+        "sourceExcerpt": "Cannabis equities trade mostly lower on Monday morning in New York, with the US session about 15 minutes old and several over-the-counter quotes likely still reflecting Friday's close. Tilray Brands…",
+        "title": "Les stocks de cannabis aujourd'hui Lundi 14 Décembre 2026: Le pouce vert se négocie au-dessus de 6 $",
+        "excerpt": "Les actions de cannabis se négocient principalement en baisse lundi matin à New York, avec la session américaine d'environ 15 minutes et plusieurs cours hors cote reflétant probablement encore la clôture de vendredi […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "f13f0ccb53b47fb38fbd",
+      "title": "Indiana’s GOP Governor And Attorney General Are Split Over Enforcing New Federal Hemp THC Ban",
+      "url": "https://www.marijuanamoment.net/indianas-gop-governor-and-attorney-general-are-split-over-enforcing-new-federal-hemp-thc-ban/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T15:53:50+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Top Indiana Republican officials are at odds over the new federal ban on hemp THC products, with the governor’s administration backing state regulators’ decision not to enforce it while the attorney general says his…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-18329185a19037c2e52a.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/02/cannabis-2773112_1280-e1550522099138.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d93f332e0f3f51dba0f0688ea46ae488ee438b625256da76a301c56fb1ecf2aa",
+        "sourceTitle": "Indiana’s GOP Governor And Attorney General Are Split Over Enforcing New Federal Hemp THC Ban",
+        "sourceExcerpt": "Top Indiana Republican officials are at odds over the new federal ban on hemp THC products, with the governor’s administration backing state regulators’ decision not to enforce it while the attorney general says his…",
+        "title": "Le gouverneur du GOP de l'Indiana et le procureur général sont divisés sur l'application d'une nouvelle interdiction fédérale du chanvre THC",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "35d8edaae49ae86207a7",
+      "title": "Some States Opting Out As Federal Hemp Crackdown Takes Effect",
+      "url": "https://ganjapreneur.com/some-states-opting-out-as-federal-hemp-crackdown-takes-effect/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T15:18:05+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Several states have announced they will not be enforcing the new federal restrictions on intoxicating hemp products that took effect last Friday, December 11. The federal hemp product crackdown prohibits hemp-derived…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3532cd682aecd42be35b.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/06/legal-issues-3.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "be32c2a9e6beff6efd0303c7d7cc545d8ae0231bbb9544591b41169d83857e08",
+        "sourceTitle": "Some States Opting Out As Federal Hemp Crackdown Takes Effect",
+        "sourceExcerpt": "Several states have announced they will not be enforcing the new federal restrictions on intoxicating hemp products that took effect last Friday, December 11. The federal hemp product crackdown prohibits hemp-derived…",
+        "title": "Certains États se retirent alors que la répression fédérale du chanvre prend effet",
+        "excerpt": "Plusieurs États ont annoncé qu’ils n’appliqueraient pas les nouvelles restrictions fédérales sur les produits de chanvre enivrants qui sont entrées en vigueur vendredi dernier, le 11 décembre […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "a7dadbf8883db7bb21b0",
+      "title": "California Busts Illegal Cannabis Grow Capable of Producing 3 Million Pounds Per Year",
+      "url": "https://ganjapreneur.com/california-busts-illegal-cannabis-grow-capable-of-producing-3-million-pounds-per-year/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T15:17:54+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "California officials announced last week that the state’s Unified Cannabis Enforcement Task Force (UCETF) — a collaboration of state, federal, and tribal law enforcement agencies targeting illegal cannabis operations —…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a9e093f097b099ca3e92.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/12/ucetf-california-bust.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "78234a944e51151868aa82760024dd9f3aad4e2afbad9f7e42f72a9e59718c47",
+        "sourceTitle": "California Busts Illegal Cannabis Grow Capable of Producing 3 Million Pounds Per Year",
+        "sourceExcerpt": "California officials announced last week that the state’s Unified Cannabis Enforcement Task Force (UCETF) — a collaboration of state, federal, and tribal law enforcement agencies targeting illegal cannabis operations —…",
+        "title": "La Californie dénonce la culture illégale de cannabis capable de produire 3 millions de livres par an",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "fcc680e328b5a5dc243b",
+      "title": "Feds Calls Out Medical Marijuana Business Suing DEA Over Out-Of-State Patient Ban For Having ‘Buyers’ Remorse’",
+      "url": "https://www.marijuanamoment.net/feds-calls-out-medical-marijuana-business-suing-dea-over-out-of-state-patient-ban-for-having-buyers-remorse/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T14:49:28+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "The Justice Department is urging a federal appeals court to reject an Arkansas medical marijuana company’s request to pause a Drug Enforcement Administration (DEA) restriction at the center of a lawsuit over the…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5d89b3f79dcf9e2bbc3f.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/flowers-2469212_1920.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "8ca2200e566d631db7b29038df8d77b07912373a6b4862f39a0791fddaf26539",
+        "sourceTitle": "Feds Calls Out Medical Marijuana Business Suing DEA Over Out-Of-State Patient Ban For Having ‘Buyers’ Remorse’",
+        "sourceExcerpt": "The Justice Department is urging a federal appeals court to reject an Arkansas medical marijuana company’s request to pause a Drug Enforcement Administration (DEA) restriction at the center of a lawsuit over the…",
+        "title": "Le gouvernement fédéral dénonce une entreprise de marijuana à des fins médicales qui poursuit la DEA pour interdiction de sortir de l'État pour avoir \"remords aux acheteurs\"",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "fc993c56d0cc7e45e823",
+      "title": "Ab Juli 2027 prüft die EU Hanfsorten neu: Blütensorten und Stecklinge bekommen eigene Kategorien",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/ab-juli-2027-prueft-die-eu-hanfsorten-neu-bluetensorten-und-stecklinge-bekommen-eigene-kategorien/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-14T14:00:00+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Wer eine neue Hanfsorte eintragen lassen will, muss sie amtlich prüfen lassen. Geprüft wird, ob sie von bekannten Sorten unterscheidbar, ausreichend einheitlich und über die Vermehrung hinweg beständig ist. Nach welchem…",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a08e803b8d278ec87443.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-gleichmaessige-junge-cannabispflanzen-in-e-featured-84922.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "853351030c8c2f8cef8153967fcea251b8654f191a187386a93247f0ef978f6e",
+        "sourceTitle": "Ab Juli 2027 prüft die EU Hanfsorten neu: Blütensorten und Stecklinge bekommen eigene Kategorien",
+        "sourceExcerpt": "Wer eine neue Hanfsorte eintragen lassen will, muss sie amtlich prüfen lassen. Geprüft wird, ob sie von bekannten Sorten unterscheidbar, ausreichend einheitlich und über die Vermehrung hinweg beständig ist. Nach welchem…",
+        "title": "À partir de juillet 2027, l'UE réexaminera les origines du chanvre : les variétés florales et les plants de greffage recevront des catégories spécifiques",
+        "excerpt": "Toute personne souhaitant inscrire une nouvelle variété de chanvre doit la soumettre à une vérification officielle. Cette vérification consiste à s'assurer qu'elle est distincte des variétés connues, suffisamment homogène et stable au cours de la reproduction […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "e2f7d168fd67ea8d7311",
+      "title": "‘Personal Intervention’ From Trump Can Help Save Full-Spectrum CBD From Hemp Ban, Charlotte’s Web CEO Says",
+      "url": "https://www.marijuanamoment.net/personal-intervention-from-trump-can-help-save-full-spectrum-cbd-from-hemp-ban-charlottes-web-ceo-says/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T13:38:46+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "The head of a CBD company is asking President Donald Trump for his “personal intervention” to protect access to full-spectrum hemp products that were swept up in a federal ban on hemp THC products that took effect last…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7bb0ba05fd16c3f6e4c7.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/02/cbd-infos-tCZVzr9TvxQ-unsplash-1-e1739542301633.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "344e8ca7b2dcb505a16e2c076f1f5c72fd605cdcc18583c9ea28205d0726c9ff",
+        "sourceTitle": "‘Personal Intervention’ From Trump Can Help Save Full-Spectrum CBD From Hemp Ban, Charlotte’s Web CEO Says",
+        "sourceExcerpt": "The head of a CBD company is asking President Donald Trump for his “personal intervention” to protect access to full-spectrum hemp products that were swept up in a federal ban on hemp THC products that took effect last…",
+        "title": "«L'intervention personnelle» de Trump peut aider à sauver le CBD à spectre complet de l'interdiction du chanvre, déclare le PDG du Web de Charlotte",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "20aab2b75e86637cb8e1",
+      "title": "States Earned $3.6 Billion In Marijuana Taxes Over The Last Year, New Federal Data Shows",
+      "url": "https://www.marijuanamoment.net/states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year-new-federal-data-shows/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T13:10:14+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "States generated more than $3.6 billion in tax revenue from legal marijuana sales over the last year, according to newly updated federal data. The figures from the U.S. Census Bureau also show that since the agency…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-66c90e04d0ea822322a9.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cananbis-leaf-hand-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "c6fb01e0fb0b8ffd3abc7f9d2d9c48221d6afbb888c95ad2013384bd248e66ba",
+        "sourceTitle": "States Earned $3.6 Billion In Marijuana Taxes Over The Last Year, New Federal Data Shows",
+        "sourceExcerpt": "States generated more than $3.6 billion in tax revenue from legal marijuana sales over the last year, according to newly updated federal data. The figures from the U.S. Census Bureau also show that since the agency…",
+        "title": "Les États ont gagné 3,6 milliards de dollars en taxes sur la marijuana au cours de la dernière année, selon de nouvelles données fédérales",
+        "excerpt": "Les États ont généré plus de 3,6 milliards de dollars de recettes fiscales grâce aux ventes légales de marijuana au cours de la dernière année, selon des données fédérales récemment mises à jour […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "0d28ff2b5e0594c8286a",
+      "title": "Espagne : la consommation de cannabis au plus bas depuis 1999, mais plus d’usagers en difficulté",
+      "url": "https://lecannabiste.com/espagne-la-consommation-de-cannabis-au-plus-bas-depuis-1999-mais-plus-dusagers-en-difficulte/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-14T12:46:00+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "En Espagne, l'usage annuel de cannabis tombe à 8,1 % en 2026, son plus bas niveau depuis 1999, mais la part d'usagers en consommation problématique atteint un record.",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-775ccf265f3704d2e92a.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/cannabis-espagne-recul.webp"
+    },
+    {
+      "id": "820c816f0970aa5d1a93",
+      "title": "Lawmakers eye hemp action following federal ban’s enactment (Newsletter: December 14, 2026)",
+      "url": "https://www.marijuanamoment.net/lawmakers-eye-hemp-action-following-federal-bans-enactment-newsletter-december-14-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T11:10:00+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Medical marijuana biz lawsuit vs. DEA; KY, CO & WI officials on state hemp action; Newsom’s cannabis pledge; Fed study: Teen use down Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9fef0599e1323cdf2178.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517251_1920-e1543923890731.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "60545470e0274ce7e3da03e25c6f89cb81a4dd7b18f04b22723fffad9a19d072",
+        "sourceTitle": "Lawmakers eye hemp action following federal ban’s enactment (Newsletter: December 14, 2026)",
+        "sourceExcerpt": "Medical marijuana biz lawsuit vs. DEA; KY, CO & WI officials on state hemp action; Newsom’s cannabis pledge; Fed study: Teen use down Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+        "title": "Les législateurs envisagent une action en faveur du chanvre après la promulgation de l’interdiction fédérale (Newsletter: 14 décembre 2026)",
+        "excerpt": "Marijuana biz procès vs […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "d3b37cb9cc555fd266ea",
+      "title": "CB1 Medical, Omura and Dalgety Partner to Launch Pre-filled Medical Cannabis Flower Sticks in UK First",
+      "url": "https://businessofcannabis.com/cb1-medical-omura-and-dalgety-partner-to-launch-pre-filled-medical-cannabis/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-14T10:28:17+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "Three-way collaboration brings together British cultivation, clinical prescribing and precision delivery technology in a new model for the UK medical cannabis market.",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Communiqué",
+      "image": "",
+      "credit": "",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "8ea8f9dce47634bc697120f459f5b935509e10736d328908ab8b7d0798dacc8e",
+        "sourceTitle": "CB1 Medical, Omura and Dalgety Partner to Launch Pre-filled Medical Cannabis Flower Sticks in UK First",
+        "sourceExcerpt": "Three-way collaboration brings together British cultivation, clinical prescribing and precision delivery technology in a new model for the UK medical cannabis market.",
+        "title": "CB1 Medical, Omura et Dalgety s’associent pour lancer des bâtonnets de fleurs de cannabis médical préremplis au Royaume-Uni",
+        "excerpt": "La collaboration tripartite réunit la culture britannique, la prescription clinique et la technologie de livraison de précision dans un nouveau modèle pour le marché britannique du cannabis médical.",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "11cd066bde36f461b5a4",
+      "title": "South Korea boosts first-year funding for Andong’s medical hemp expansion in 2027",
+      "url": "https://hemptoday.net/south-korea-boosts-first-year-funding-for-andongs-medical-hemp-expansion-in-2027/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-14T10:27:31+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "South Korean lawmakers more than tripled proposed first-year funding for a medical hemp project in Andong, giving the city’s six-year-old pilot program a larger budget to develop pharmaceutical ingredients for […]",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "",
+      "credit": "",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "72a7023aa9da85af491903ef587681b3f5bf738f8eb72a634fd30248ff625af6",
+        "sourceTitle": "South Korea boosts first-year funding for Andong’s medical hemp expansion in 2027",
+        "sourceExcerpt": "South Korean lawmakers more than tripled proposed first-year funding for a medical hemp project in Andong, giving the city’s six-year-old pilot program a larger budget to develop pharmaceutical ingredients for […]",
+        "title": "La Corée du Sud augmente le financement de la première année pour l’expansion du chanvre médical d’Andong en 2027",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T05:13:24.332812+00:00"
+      }
+    },
+    {
+      "id": "513a7e67bcdc83229eee",
+      "title": "Le « hemp ban » américain entre en vigueur : le Texas, le Kentucky et l’Indiana s’opposent aux restrictions fédérales",
+      "url": "https://www.newsweed.fr/hemp-ban-americain-entre-en-vigueur/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-14T10:06:01+00:00",
+      "collectedAt": "2026-12-15T05:13:10.097394+00:00",
+      "excerpt": "L’interdiction fédérale des produits « bien-être » à base de chanvre est officiellement entrée en vigueur aux États-Unis le 11 décembre 2026, après que le Congrès n’est pas parvenu à s’entendre sur un cadre…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7d066778a0559de4e8f9.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/hemp-ban-usa.jpg"
+    },
     {
       "id": "db9ebf4c3eceda4dc575",
       "title": "Spider Farmer oder Mars Hydro: LED-Growlampen derselben Klasse im Datenvergleich",
@@ -12632,187 +13274,6 @@
         "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
         "translatedAt": "2026-11-15T08:59:54.280437+00:00"
       }
-    },
-    {
-      "id": "852b3b1c5038cdd9b422",
-      "title": "Missouri Hemp THC Product Ban Takes Effect, With Temporary Exemption For Beverages",
-      "url": "https://www.marijuanamoment.net/missouri-hemp-thc-product-ban-takes-effect-with-temporary-exemption-for-beverages/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-14T17:26:58+00:00",
-      "collectedAt": "2026-11-14T17:44:19.977943+00:00",
-      "excerpt": "“It’s just basically been a sad day… There’s some people with…multiple families relying on the income from this.” By Rebecca Rivas, Missouri Independent Hemp retailers across Missouri slashed prices, cleared shelves…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-90e64dc5c0b873739ae6.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2022/08/pexels-kindel-media-7668053-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "704160c40c0c297da314c82cba6d8f83272bcd9a037801b9e3f7f9577853961c",
-        "sourceTitle": "Missouri Hemp THC Product Ban Takes Effect, With Temporary Exemption For Beverages",
-        "sourceExcerpt": "“It’s just basically been a sad day… There’s some people with…multiple families relying on the income from this.” By Rebecca Rivas, Missouri Independent Hemp retailers across Missouri slashed prices, cleared shelves…",
-        "title": "L'interdiction des produits THC du chanvre du Missouri prend effet, avec une exemption temporaire pour les boissons",
-        "excerpt": "« C’est juste un jour triste... Il y a des gens avec... plusieurs familles qui comptent sur les revenus de cela. » […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-14T17:44:24.470429+00:00"
-      }
-    },
-    {
-      "id": "99c36a06eac31bb62c1d",
-      "title": "1,2 million d’adultes en Grande-Bretagne consomment du cannabis presque quotidiennement",
-      "url": "https://www.newsweed.fr/1-million-adultes-grande-bretagne-consomment-cannabis/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-14T16:00:29+00:00",
-      "collectedAt": "2026-11-14T17:44:19.977943+00:00",
-      "excerpt": "Environ 1,2 million d’adultes en Grande-Bretagne consomment du cannabis quotidiennement ou presque quotidiennement, selon une nouvelle étude publiée dans la revue scientifique Addiction . Menée par des chercheurs du…",
-      "topics": [
-        "Autres actualités"
-      ],
-      "kind": "Article",
-      "image": "assets/live-1f98b5809dfc49ceffa1.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2019/09/fb-share.jpg"
-    },
-    {
-      "id": "d5d941f5e3e18edcd6da",
-      "title": "Durban Poison: Die südafrikanische Landrasse im Porträt",
-      "url": "https://www.hanf-magazin.com/growing/strains/durban-poison/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-14T15:00:00+00:00",
-      "collectedAt": "2026-11-14T17:44:19.977943+00:00",
-      "excerpt": "Durban Poison ist eine Cannabis-Landrasse aus dem Süden Afrikas, benannt nach der Hafenstadt Durban an der Ostküste Südafrikas. Sie gilt als sativadominierte Sorte und als eine der wenigen afrikanischen Linien, die es…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-159c3901a0401bd45e87.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-kwazulu-natal-kuestenlandschaft-featured-84107.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "33a3b851b79ccd9993a4d823833c9682371c22700879272f2af67a63f17e57e3",
-        "sourceTitle": "Durban Poison: Die südafrikanische Landrasse im Porträt",
-        "sourceExcerpt": "Durban Poison ist eine Cannabis-Landrasse aus dem Süden Afrikas, benannt nach der Hafenstadt Durban an der Ostküste Südafrikas. Sie gilt als sativadominierte Sorte und als eine der wenigen afrikanischen Linien, die es…",
-        "title": "Durban Poison : la landrasse sud-africaine au portrait",
-        "excerpt": "Durban Poison est une landrasse de cannabis provenant du sud de l'Afrique, nommée d'après la ville portuaire de Durban, située sur la côte est du Sud-Afrique […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-14T17:44:24.470429+00:00"
-      }
-    },
-    {
-      "id": "83f366d1196eabfd2770",
-      "title": "North Carolina Cannabis Commission Gets Advice From Oklahoma Official On Legal Market Structure And Enforcement",
-      "url": "https://www.marijuanamoment.net/north-carolina-cannabis-commission-gets-advice-from-oklahoma-official-on-legal-market-structure-and-enforcement/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-14T14:32:34+00:00",
-      "collectedAt": "2026-11-14T17:44:19.977943+00:00",
-      "excerpt": "“We have spent the majority of our time over the last six years trying to put the worms back in the can.” By Clayton Henkel, NC Newsline Lt. Col. Mitch Smith with the Oklahoma Bureau of Narcotics and Dangerous Drugs…",
-      "topics": [
-        "Lois & société",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-5d89b3f79dcf9e2bbc3f.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/flowers-2469212_1920.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "8f7bb601163985e476a6a2fb7376123066f3107e2fb03d6d2b264c7ab52447e5",
-        "sourceTitle": "North Carolina Cannabis Commission Gets Advice From Oklahoma Official On Legal Market Structure And Enforcement",
-        "sourceExcerpt": "“We have spent the majority of our time over the last six years trying to put the worms back in the can.” By Clayton Henkel, NC Newsline Lt. Col. Mitch Smith with the Oklahoma Bureau of Narcotics and Dangerous Drugs…",
-        "title": "La Commission du cannabis de Caroline du Nord reçoit des conseils d'un responsable de l'Oklahoma sur la structure juridique du marché et l'application de la loi",
-        "excerpt": "« Nous avons passé la majorité de notre temps au cours des six dernières années à essayer de remettre les vers dans la boîte. » Par Clayton Henkel, NC Newsline Lieutenant Col […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-14T17:44:24.470429+00:00"
-      }
-    },
-    {
-      "id": "0ba8036370e1a3aedd15",
-      "title": "Isolats de CBD, CBN, CBC : qu’attendre de ces produits ?",
-      "url": "https://www.newsweed.fr/isolats-cbd-cbn-cbc-produits/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-14T13:00:42+00:00",
-      "collectedAt": "2026-11-14T17:44:19.977943+00:00",
-      "excerpt": "Que se passe-t-il lorsqu’on prend un extrait de chanvre complexe et qu’on le réduit à un seul cannabinoïde ? On obtient alors un isolat : un composé hautement purifié dont la composition est clairement définie. Le CBD…",
-      "topics": [
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-3ecac5c37b7e64541e51.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/isolats-cannbinoides.jpg"
-    },
-    {
-      "id": "76e51d395e627878b66a",
-      "title": "Allemagne : fin du remboursement des fleurs de cannabis, 65 000 patients à la caisse",
-      "url": "https://lecannabiste.com/allemagne-fin-du-remboursement-des-fleurs-de-cannabis-65-000-patients-a-la-caisse/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-14T09:54:00+00:00",
-      "collectedAt": "2026-11-14T12:58:47.425163+00:00",
-      "excerpt": "L'assurance maladie allemande a cessé de rembourser les fleurs de cannabis médical : 65 000 patients basculent vers le reste à charge, et parfois le marché noir.",
-      "topics": [
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-8d2d40e66b136d118b20.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/featured-2.webp"
-    },
-    {
-      "id": "9191b0cf4ed305ea6298",
-      "title": "La SQDC a vendu pour 207,5 millions de dollars de cannabis en Q2 2026, les vape pen stimulant la croissance",
-      "url": "https://www.newsweed.fr/sqdc-resultats-q2-2026/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-14T09:00:26+00:00",
-      "collectedAt": "2026-11-14T12:58:47.425163+00:00",
-      "excerpt": "La Société québécoise du cannabis (SQDC) a annoncé une hausse de 10% de son chiffre d’affaires trimestriel sur le second trimestre 2026. L’ouverture de nouveaux points de vente, l’allongement des horaires d’ouverture et…",
-      "topics": [
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-3327100c3090cb1f6d86.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/sqdc-millions-dollars-2026.jpg"
     }
   ],
   "windowHours": 24,
@@ -12821,9 +13282,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 321,
-    "eligible": 321,
+    "available": 335,
+    "eligible": 335,
     "status": "ok",
-    "updatedAt": "2026-12-14T07:03:07.010439+00:00"
+    "updatedAt": "2026-12-15T05:13:24.332812+00:00"
   }
 }
