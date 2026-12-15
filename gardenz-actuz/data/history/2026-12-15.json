@@ -1,75 +1,210 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-15T05:13:10.097394+00:00",
-  "lastSuccess": "2026-12-15T05:13:10.097394+00:00",
-  "status": "ok",
+  "attemptedAt": "2026-12-15T10:04:38.581400+00:00",
+  "lastSuccess": "2026-12-15T10:04:38.581400+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-15T10:04:38.581400+00:00",
+      "error": "HTTP 415"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
+      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
+      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
+      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
+      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
+      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-15T05:13:10.097394+00:00"
+      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
     }
   ],
   "items": [
+    {
+      "id": "880909a8a4ad97629357",
+      "title": "„Licht ist alles“: Pot Portraits über Makroaufnahmen, Fokus-Stacking und vier High-Times-Cover",
+      "url": "https://www.hanf-magazin.com/kolumnen/interviews/licht-ist-alles-pot-portraits-ueber-makroaufnahmen-fokus-stacking-und-vier-high-times-cover/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-15T07:00:00+00:00",
+      "collectedAt": "2026-12-15T10:04:38.581400+00:00",
+      "excerpt": "Angefangen hat es mit ein paar Cannabispflanzen im eigenen Garten. Sebastian, deutscher Fotograf, fotografiert seit etwa 2008 Landschaften und Architektur. Irgendwann trug er die Pflanzen in Töpfen ins Studio und…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-eaf8741671b59a3bb225.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/pot-portraits-trichome-makro-aufmacher.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "fbdddbe522c3599094cff40ee4026c9732de951dc9a769bb4ee5a0830ad706c2",
+        "sourceTitle": "„Licht ist alles“: Pot Portraits über Makroaufnahmen, Fokus-Stacking und vier High-Times-Cover",
+        "sourceExcerpt": "Angefangen hat es mit ein paar Cannabispflanzen im eigenen Garten. Sebastian, deutscher Fotograf, fotografiert seit etwa 2008 Landschaften und Architektur. Irgendwann trug er die Pflanzen in Töpfen ins Studio und…",
+        "title": "„La lumière, c’est tout“ : Pot Portraits sur les macro, le stacking de focus et quatre couvertures High-Times",
+        "excerpt": "Cela a commencé avec quelques plantes de chanvre dans son propre jardin. Sebastian, photographe allemand, photographie depuis environ 2008 des paysages et de l'architecture […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-15T10:04:51.334496+00:00"
+      }
+    },
+    {
+      "id": "4f784f509f2eebab96c4",
+      "title": "FinCEN No Longer Requires Banks to Report Suspicious Activity Solely for Cannabis Industry Involvement",
+      "url": "https://ganjapreneur.com/fincen-no-longer-requires-banks-to-report-suspicious-activity-solely-for-cannabis-industry-involvement/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T05:26:52+00:00",
+      "collectedAt": "2026-12-15T10:04:38.581400+00:00",
+      "excerpt": "New guidance from The U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) on December 10 says financial institutions are no longer required to file a suspicious activity report (SAR) “solely…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-0987d77b4af2e5a68b92.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/12/cannabis-banking.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "27aff9f3cca9edcb2609939fba20439bbca37435e238a4afa4285875a5aca3bb",
+        "sourceTitle": "FinCEN No Longer Requires Banks to Report Suspicious Activity Solely for Cannabis Industry Involvement",
+        "sourceExcerpt": "New guidance from The U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) on December 10 says financial institutions are no longer required to file a suspicious activity report (SAR) “solely…",
+        "title": "FinCEN n’exige plus que les banques signalent des activités suspectes uniquement pour la participation de l’industrie du cannabis",
+        "excerpt": "Nouvelles directives des États-Unis […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T10:04:51.334496+00:00"
+      }
+    },
+    {
+      "id": "59b13325c97854833335",
+      "title": "New York Judge Tosses Lawsuit Challenging State Cannabis Regulations",
+      "url": "https://ganjapreneur.com/new-york-judge-tosses-lawsuit-challenging-state-cannabis-regulations/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T05:25:12+00:00",
+      "collectedAt": "2026-12-15T10:04:38.581400+00:00",
+      "excerpt": "A New York judge has tossed a lawsuit against state cannabis regulators brought by three towns that challenged the officials’ authority to impose distance rules for cannabis businesses within their borders, South Shore…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-de16020c3e4f03cc6e11.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/montan-lawsuit.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "119d2d96a180b933658adf586c0e4ece6b3b32e20acc96aff9722b0d06c12230",
+        "sourceTitle": "New York Judge Tosses Lawsuit Challenging State Cannabis Regulations",
+        "sourceExcerpt": "A New York judge has tossed a lawsuit against state cannabis regulators brought by three towns that challenged the officials’ authority to impose distance rules for cannabis businesses within their borders, South Shore…",
+        "title": "Un juge de New York lance un procès contestant la réglementation de l’État sur le cannabis",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T10:04:51.334496+00:00"
+      }
+    },
+    {
+      "id": "64e9732a32fc6e0ad4c7",
+      "title": "UNLV Lifelong Learning and Green Flower Launch Cannabis Cultivation Certificate Program",
+      "url": "https://ganjapreneur.com/unlv-lifelong-learning-and-green-flower-launch-cannabis-cultivation-certificate-program/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T05:25:01+00:00",
+      "collectedAt": "2026-12-15T10:04:38.581400+00:00",
+      "excerpt": "The University of Nevada, Las Vegas (UNLV) and cannabis education company Green Flower have launched a 16-week cannabis cultivation online certificate program for adults with foundational experience in cultivating…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-8b51ac4e44a963ecd960.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/nycc-cert.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3d6f45da851c77c5eba547afc41661daddff44432185c9a2258439481b995fe0",
+        "sourceTitle": "UNLV Lifelong Learning and Green Flower Launch Cannabis Cultivation Certificate Program",
+        "sourceExcerpt": "The University of Nevada, Las Vegas (UNLV) and cannabis education company Green Flower have launched a 16-week cannabis cultivation online certificate program for adults with foundational experience in cultivating…",
+        "title": "UNLV Lifelong Learning et Green Flower lancent un programme de certificat de culture de cannabis",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T10:04:51.334496+00:00"
+      }
+    },
     {
       "id": "67e40a47f20d5c98cbb7",
       "title": "Trump Says His Position On Legalizing Drugs Is ‘Very In The Middle’",
@@ -639,8 +774,8 @@
         "Économie"
       ],
       "kind": "Communiqué",
-      "image": "",
-      "credit": "",
+      "image": "assets/live-825c8957759d487ee310.jpg",
+      "credit": "Business of Cannabis · image de l’article",
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "en",
@@ -654,7 +789,8 @@
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-15T05:13:24.332812+00:00"
-      }
+      },
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/260ba181-d776-4182-b9f5-e0465f05536d/mxn4nmrq-Omura.jpeg"
     },
     {
       "id": "11cd066bde36f461b5a4",
@@ -674,8 +810,8 @@
         "Économie"
       ],
       "kind": "Article",
-      "image": "",
-      "credit": "",
+      "image": "assets/live-586101d8dd9ae9c69910.jpg",
+      "credit": "HempToday · image de l’article",
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "en",
@@ -689,7 +825,8 @@
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-15T05:13:24.332812+00:00"
-      }
+      },
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Hahoe-1000x635-1-150x150.jpg"
     },
     {
       "id": "513a7e67bcdc83229eee",
@@ -753,9 +890,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 18,
-    "eligible": 18,
+    "available": 22,
+    "eligible": 22,
     "status": "ok",
-    "updatedAt": "2026-12-15T05:13:24.332812+00:00"
+    "updatedAt": "2026-12-15T10:04:51.334496+00:00"
   }
 }
