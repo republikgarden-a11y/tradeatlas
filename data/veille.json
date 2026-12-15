@@ -1,13 +1,37 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-13T23:55:31Z",
-  "last_success": "2026-12-13T23:55:31Z",
+  "checked_at": "2026-12-15T05:22:33Z",
+  "last_success": "2026-12-15T05:22:33Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 0,
+  "new_items": 3,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOdmJVMjUzNC1OOGJ2UXdWRHJrMUlpSnFEVDhpRVlTTFQzX093Tlk3cF9NWE9LR2lPRUpwVjltQmRSYWdrblEzNVM3RzB2NEx4TU9SNXJzb01lM0ZtU1hVNEdSbE5LYS1CWW83cU01czRWYnR1ckU1a1g5b0lHdFVNb2dFclRUcVNsbEdxNkRkZGVCeEVzWVdXalJlZ1J6TUNyY2ZNaDVGbGFfdHJBYUxtOHNvaUVLYWxJVEpCRzAtSWFySHp1a2gtSGlsVnQ1a3M4Ui1pZXdyY0ZfajRfT2NxdmJhOENnQml5cWF0dHM1Zmw4WlZNRTRJc09lSzA2TjE2bjJSUmRBeEVOSzJac3JESFZ5cXJ5QVU?oc=5",
+      "title": "Canapa by Paxiom Showcases Horizontal Flow Wrapper, Automated Pre-Roll End-of-Line Packaging System at MJBizCon 2026 - Cannabis Equipment News",
+      "topic": "Packaging & chanvre",
+      "domain": "Cannabis Equipment News",
+      "published_at": "2026-12-14T22:21:36Z",
+      "first_seen": "2026-12-15T05:22:33Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY281djVVZlc2N0FmRFZMWTUySlQtR1FOcFBVSmJjNmNUOEpjQzBrWTNDU2xZa3hjcUZ2SVEzaVVsRVRTT0NfODhaQkxKUThIZ2hrVWdmUEI3MGdyal9pcHpCWGZEaU84YUlkN0hPdDB0Y1IwRFg3WVp0bmh0ZWczVFVsOXRxVWcxQmhsR1dzQXdRdjZoWlBIbEQwdzlIcWtjRWtvWFJ3M3hRNVRNdmJ4UnJEbFRsSmhuZWc2Y2FtclRxUjhI?oc=5",
+      "title": "Over-dried flower loses weight, terpenes and patient value on its way to the pharmacy - MMJDaily",
+      "topic": "Fabricants & marques suivis",
+      "domain": "MMJDaily",
+      "published_at": "2026-12-14T13:20:32Z",
+      "first_seen": "2026-12-15T05:22:33Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOektCZXBYaWl5aWVxR3RTby1mQlRpMHJVSTUyNjhPT3dhbXBrUmxFTmFuLWxKUlZZNEJlNEljbG1xaFdya3QxaTVrVk4zcFNHVndwQ09LMFUxTWVHZTJvSXl4el9GdTcwVzVmMkNGT01lV1RJU1NCYzMwU2FkR1FaWERWMHZhQQ?oc=5",
+      "title": "Wrapped Smoore International Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoRank",
+      "topic": "Fabricants & marques suivis",
+      "domain": "CryptoRank",
+      "published_at": "2026-12-14T02:44:50Z",
+      "first_seen": "2026-12-15T05:22:33Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0Fnb3BrOUY4eXRnUHNZdmxhNGxaUUFLcFY2M0U4QVN2aHk4RjVPcjNHQ3lfaWRNZWtWWkpERzRXOFA3bmhLUUF3TktDNTg0a2VtQldLN3h1RW9wd3NRcU5BcVZlbUxBMUF4U0tvQmpJWUtTRGVvZW11WXZDUlNUM1B5UnRXX3NwaUdqVl9mTUhkcVEzdjJfOHpILVlacmh4?oc=5",
       "title": "Calyx Containers cultivates a new approach to cannabis packaging - Design World",
@@ -943,30 +967,6 @@
       "domain": "Cigar Aficionado",
       "published_at": "2026-11-11T16:00:33Z",
       "first_seen": "2026-11-11T16:05:02Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUNhNUFWNExDcWJSNmhOQ0w0aElPTHIwTGZVbHBtVHg0aUc1NzJsRHhvdy1pYjRSeHo1eGw1ZEVHLWtWc0drRC1rcElCS2t2WXpWWWwyb0Jvd0JGU0ttR3U4d1cyelgyUGp1X1R2c3FNeVpBMkNJVTBFa05EdXpMaGpDUEZNSTNwUU45Zg?oc=5",
-      "title": "Weller by Cohiba Travel Humidor | Accessory Review - Cigar Coop",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Cigar Coop",
-      "published_at": "2026-11-11T14:30:53Z",
-      "first_seen": "2026-11-11T14:48:15Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVV3emx4ZFFSbE5Qc0F2Y0Y2T2ZZSTlrSWo3SGZrS3kybmVWdThnR1g3ZDFvOUZzNkxJOHFPUS1IZGRGM0VLMTJLU3pyRzRpZDRiQzNrTFh4WDA5US0wMkNpelRER0J0aFVkbXo4STYxbUNYbHVrUGp0N2FTb3FsZnBMS2UyaUhRYi1yeFY4cXQ2azRuSnZYNElkQ2c4RjByMDBXVENiMC1QTjlKX1gw?oc=5",
-      "title": "How Investors Are Repricing the Global Tobacco Industry as Nicotine Markets Shift - 2Firsts",
-      "topic": "Fabricants & marques suivis",
-      "domain": "2Firsts",
-      "published_at": "2026-11-11T13:07:07Z",
-      "first_seen": "2026-11-11T14:20:50Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYmFXRFJfbGRpa1VFU0NVNTJFT0FHaFJjZnd4ZEg2a2Z1YkFRRXhXalRWZTZkbnpXU3lpbUpSX2NVLUNKM01wNDNoeTU5YW9qNldpQU5lZ1J0ek41ZGdvaG0xblhEOUVqc29oS0xDSUl0Q3VpS0xQaU9WWm5XaXRDaXVjS0VCZTl4WU5VeTlVTlFOSXhBYTMxNWIyV1pFNjhMWmhEN2lZdzhJb2NqeVVRc0FuUDNCNDgyU0VUcW03dXJMRWR3SDF3ZlluOU0yTEI2dkFuOFJqSE1PeVpmUjVjbHR3YjZWSGdGZHEzZ0p2QmVKcThadU5BZWpsZlRuMm5i?oc=5",
-      "title": "Vape Manufacturer Ispire Expands Malaysia Operations, Negotiates Southeast Asia OEM Deal as Nicotine Pouch and US Age-Gating Businesses Develop - 2Firsts",
-      "topic": "Vape & accessoires",
-      "domain": "2Firsts",
-      "published_at": "2026-11-11T06:23:48Z",
-      "first_seen": "2026-11-11T09:16:45Z"
     }
   ]
 }
