@@ -1,23 +1,23 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-15T10:04:38.581400+00:00",
-  "lastSuccess": "2026-12-15T10:04:38.581400+00:00",
+  "attemptedAt": "2026-12-15T13:18:25.458013+00:00",
+  "lastSuccess": "2026-12-15T13:18:25.458013+00:00",
   "status": "partial",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": false,
       "count": 0,
-      "checkedAt": "2026-12-15T10:04:38.581400+00:00",
+      "checkedAt": "2026-12-15T13:18:25.458013+00:00",
       "error": "HTTP 415"
     },
     {
@@ -25,52 +25,208 @@
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
+      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
+      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
+      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
+      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
+      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-15T10:04:38.581400+00:00"
+      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
     }
   ],
   "items": [
+    {
+      "id": "5005629d5f666544ac56",
+      "title": "New York Governor Signs Bill Cracking Down On ‘Cannabis Inversion’ Of Illicit Products Into Legal Market",
+      "url": "https://www.marijuanamoment.net/new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-of-illicit-products-into-legal-market/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T12:59:50+00:00",
+      "collectedAt": "2026-12-15T13:18:25.458013+00:00",
+      "excerpt": "New York’s governor has signed a bill to crack down on “cannabis inversion”—the introduction of illicit marijuana into the state’s regulated supply chain—with the threat of new civil penalties and license suspensions.…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-52e5ba3af8dc42b0c452.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/05/IMG_5773-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "5894a958972468ef78aed685f73f6d34666e53418018315edbadf250ded2ecbd",
+        "sourceTitle": "New York Governor Signs Bill Cracking Down On ‘Cannabis Inversion’ Of Illicit Products Into Legal Market",
+        "sourceExcerpt": "New York’s governor has signed a bill to crack down on “cannabis inversion”—the introduction of illicit marijuana into the state’s regulated supply chain—with the threat of new civil penalties and license suspensions.…",
+        "title": "Le gouverneur de New York signe un projet de loi sur «l’inversion du cannabis» des produits illicites sur le marché légal",
+        "excerpt": "Le gouverneur de New York a signé un projet de loi visant à réprimer « l’inversion du cannabis » – l’introduction de marijuana illicite dans la chaîne d’approvisionnement réglementée de l’État – avec la menace de nouvelles sanctions civiles et de suspensions de licences […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T13:18:29.296161+00:00"
+      }
+    },
+    {
+      "id": "83ee3255837a81549663",
+      "title": "With Federal Hemp Ban In Effect, It’s Time For Cannabis Reformers To Unite Behind A One-Plant Solution (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/with-federal-hemp-ban-in-effect-its-time-for-cannabis-reformers-to-unite-behind-a-one-plant-solution-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T12:49:44+00:00",
+      "collectedAt": "2026-12-15T13:18:25.458013+00:00",
+      "excerpt": "“Hemp and marijuana are legal distinctions, not botanical ones. Federal policy should recognize cannabis as one plant.” By Mason Tvert, Strategies 64 For much of the past year, cannabis industry leaders and advocates…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-d94ba026f848afc8ed93.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/11/Grow_Max-Jackson_0109.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "739917dc6b7d0892d301075f80ffb7a11c92e50a2a01a868d68a150d54fbda20",
+        "sourceTitle": "With Federal Hemp Ban In Effect, It’s Time For Cannabis Reformers To Unite Behind A One-Plant Solution (Op-Ed)",
+        "sourceExcerpt": "“Hemp and marijuana are legal distinctions, not botanical ones. Federal policy should recognize cannabis as one plant.” By Mason Tvert, Strategies 64 For much of the past year, cannabis industry leaders and advocates…",
+        "title": "Avec l’interdiction fédérale du chanvre en vigueur, il est temps pour les réformateurs du cannabis de s’unir derrière une solution à une seule plante (Tribune)",
+        "excerpt": "« Le chanvre et la marijuana sont des distinctions légales, pas des distinctions botaniques. La politique fédérale devrait reconnaître le cannabis comme une seule plante. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T13:18:29.296161+00:00"
+      }
+    },
+    {
+      "id": "492a7ff94542f466abe4",
+      "title": "Lawmakers talk next steps for hemp & blame Big Alcohol for ban (Newsletter: December 15, 2026)",
+      "url": "https://www.marijuanamoment.net/lawmakers-talk-next-steps-for-hemp-blame-big-alcohol-for-ban-newsletter-december-15-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T11:10:00+00:00",
+      "collectedAt": "2026-12-15T13:18:25.458013+00:00",
+      "excerpt": "DOJ brief in marijuana biz lawsuit; Expungements bill in Congress; Census cannabis tax report; Hemp industry lawsuit; IN officials clash on hemp Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-92c541b998e6a88bd861.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-30-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3880c854bbd59d6f3ae61366bbd1f931df615a512a8019cc8a3d91283074dcfe",
+        "sourceTitle": "Lawmakers talk next steps for hemp & blame Big Alcohol for ban (Newsletter: December 15, 2026)",
+        "sourceExcerpt": "DOJ brief in marijuana biz lawsuit; Expungements bill in Congress; Census cannabis tax report; Hemp industry lawsuit; IN officials clash on hemp Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+        "title": "Les législateurs parlent des prochaines étapes pour le chanvre et blâment Big Alcohol pour son interdiction (Newsletter: 15 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T13:18:29.296161+00:00"
+      }
+    },
+    {
+      "id": "d64254fd1f96be245443",
+      "title": "Les pépites CBD de décembre 2026 : 10 références à découvrir chez 5 marques françaises",
+      "url": "https://www.newsweed.fr/pepites-cbd-decembre-2026/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-15T11:00:39+00:00",
+      "collectedAt": "2026-12-15T13:18:25.458013+00:00",
+      "excerpt": "Pour cette dernière sélection de l’année, Newsweed et Testeur de CBD vous emmènent une nouvelle fois à la découverte du savoir-faire des acteurs français du chanvre. Si la gourmandise semble être le fil conducteur de…",
+      "topics": [
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d4ecd15d730134ffcef0.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/pepites-cbd-decembre-2026-cover.jpg"
+    },
+    {
+      "id": "a2e1ca5921d014891ef8",
+      "title": "'Squandered the Opportunity': Peer Demands Answers Over Empty NHS Cannabis Registry",
+      "url": "https://businessofcannabis.com/peer-demands-answers-over-empty-nhs-cannabis-registry/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-15T10:14:00+00:00",
+      "collectedAt": "2026-12-15T13:18:25.458013+00:00",
+      "excerpt": "A liberal Democrat peer has demanded answers from the government about the failed medical cannabis patient registry's cost, its collapse and its future, with the Department of Health and Social Care due to answer by…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-078bd47e7d0c2a3b9245.jpg",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/5295883c-9e4f-46aa-aeb0-b6c0b420bf84/mxoj4qhy-ian-kelsall-4dIfn8oEJJI-unsplash.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "8f17be8b89e527c478f0f66ff5ab02a7d7dc3f8aec431ccd2d9532da87435d15",
+        "sourceTitle": "'Squandered the Opportunity': Peer Demands Answers Over Empty NHS Cannabis Registry",
+        "sourceExcerpt": "A liberal Democrat peer has demanded answers from the government about the failed medical cannabis patient registry's cost, its collapse and its future, with the Department of Health and Social Care due to answer by…",
+        "title": "«J'ai gaspillé l'opportunité»: les pairs exigent des réponses au sujet du registre du cannabis vide du NHS",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-15T13:18:29.296161+00:00"
+      }
+    },
     {
       "id": "880909a8a4ad97629357",
       "title": "„Licht ist alles“: Pot Portraits über Makroaufnahmen, Fokus-Stacking und vier High-Times-Cover",
@@ -890,9 +1046,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 22,
-    "eligible": 22,
+    "available": 26,
+    "eligible": 26,
     "status": "ok",
-    "updatedAt": "2026-12-15T10:04:51.334496+00:00"
+    "updatedAt": "2026-12-15T13:18:29.296161+00:00"
   }
 }
