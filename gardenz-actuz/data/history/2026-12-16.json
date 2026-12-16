@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-16T18:58:05.543511+00:00",
-  "lastSuccess": "2026-12-16T18:58:05.543511+00:00",
+  "attemptedAt": "2026-12-16T21:02:14.568674+00:00",
+  "lastSuccess": "2026-12-16T21:02:14.568674+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,101 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     }
   ],
   "items": [
+    {
+      "id": "a34bef0e6e6aa92f69ee",
+      "title": "Hemp And Marijuana Industries Should Unite To Ask Congress To Regulate THC By Dose, Not By Source (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/hemp-and-marijuana-industries-should-unite-to-ask-congress-to-regulate-thc-by-dose-not-by-source-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-16T19:39:47+00:00",
+      "collectedAt": "2026-12-16T21:02:14.568674+00:00",
+      "excerpt": "“Five milligrams on a label should mean the same thing whether the THC came from a hemp farm or a licensed marijuana facility.” By Neil M. Willner, Vicente LLP After a month that left both sides bruised by Washington…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-10457cc4ceb08206fc3b.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/elsa-olofsson-2HGA_mHtPtg-unsplash-1-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "83cf60fbc69940e9f2a59c2ba8c9a6f99fde9b6389ac11e8e44d7c006b34cc0a",
+        "sourceTitle": "Hemp And Marijuana Industries Should Unite To Ask Congress To Regulate THC By Dose, Not By Source (Op-Ed)",
+        "sourceExcerpt": "“Five milligrams on a label should mean the same thing whether the THC came from a hemp farm or a licensed marijuana facility.” By Neil M. Willner, Vicente LLP After a month that left both sides bruised by Washington…",
+        "title": "Les industries du chanvre et de la marijuana devraient s’unir pour demander au Congrès de réglementer le THC par dose, et non par source (Tribune)",
+        "excerpt": "« Cinq milligrammes sur une étiquette devraient signifier la même chose, que le THC provienne d’une ferme de chanvre ou d’une installation de marijuana autorisée. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-16T21:02:16.761504+00:00"
+      }
+    },
     {
       "id": "0339e75f7348e4bee46a",
       "title": "États-Unis : les banques ne traiteront plus le cannabis médical comme suspect",
@@ -1147,9 +1182,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 29,
-    "eligible": 29,
+    "available": 30,
+    "eligible": 30,
     "status": "ok",
-    "updatedAt": "2026-12-16T18:58:13.570209+00:00"
+    "updatedAt": "2026-12-16T21:02:16.761504+00:00"
   }
 }

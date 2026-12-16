@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-16T18:58:05.543511+00:00",
-  "lastSuccess": "2026-12-16T18:58:05.543511+00:00",
+  "attemptedAt": "2026-12-16T21:02:14.568674+00:00",
+  "lastSuccess": "2026-12-16T21:02:14.568674+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,101 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-16T18:58:05.543511+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
     }
   ],
   "items": [
+    {
+      "id": "a34bef0e6e6aa92f69ee",
+      "title": "Hemp And Marijuana Industries Should Unite To Ask Congress To Regulate THC By Dose, Not By Source (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/hemp-and-marijuana-industries-should-unite-to-ask-congress-to-regulate-thc-by-dose-not-by-source-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-16T19:39:47+00:00",
+      "collectedAt": "2026-12-16T21:02:14.568674+00:00",
+      "excerpt": "“Five milligrams on a label should mean the same thing whether the THC came from a hemp farm or a licensed marijuana facility.” By Neil M. Willner, Vicente LLP After a month that left both sides bruised by Washington…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-10457cc4ceb08206fc3b.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/elsa-olofsson-2HGA_mHtPtg-unsplash-1-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "83cf60fbc69940e9f2a59c2ba8c9a6f99fde9b6389ac11e8e44d7c006b34cc0a",
+        "sourceTitle": "Hemp And Marijuana Industries Should Unite To Ask Congress To Regulate THC By Dose, Not By Source (Op-Ed)",
+        "sourceExcerpt": "“Five milligrams on a label should mean the same thing whether the THC came from a hemp farm or a licensed marijuana facility.” By Neil M. Willner, Vicente LLP After a month that left both sides bruised by Washington…",
+        "title": "Les industries du chanvre et de la marijuana devraient s’unir pour demander au Congrès de réglementer le THC par dose, et non par source (Tribune)",
+        "excerpt": "« Cinq milligrammes sur une étiquette devraient signifier la même chose, que le THC provienne d’une ferme de chanvre ou d’une installation de marijuana autorisée. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-16T21:02:16.761504+00:00"
+      }
+    },
     {
       "id": "0339e75f7348e4bee46a",
       "title": "États-Unis : les banques ne traiteront plus le cannabis médical comme suspect",
@@ -13527,109 +13562,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-11-17T09:17:27.385127+00:00"
       }
-    },
-    {
-      "id": "990fe271701745a0e9f1",
-      "title": "Nebraska Officials Advance Medical Marijuana Rules Without Changes To Testing And Fees Provisions",
-      "url": "https://www.marijuanamoment.net/nebraska-officials-advance-medical-marijuana-rules-without-changes-to-testing-and-fees-provisions/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-16T20:40:36+00:00",
-      "collectedAt": "2026-11-17T09:17:20.714669+00:00",
-      "excerpt": "Medical cannabis cultivation businesses has requested amendments on those issues. By Zach Wendling, Nebraska Examiner Proposed amendments to Nebraska’s regulations for medical cannabis establishments will proceed as-is…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-1b675c4f6969e9fa9f4b.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-36-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "4da0ab4276169ba2fca8b44bfdb0356dfb14ddc3400b45ed3680ee611939f3b1",
-        "sourceTitle": "Nebraska Officials Advance Medical Marijuana Rules Without Changes To Testing And Fees Provisions",
-        "sourceExcerpt": "Medical cannabis cultivation businesses has requested amendments on those issues. By Zach Wendling, Nebraska Examiner Proposed amendments to Nebraska’s regulations for medical cannabis establishments will proceed as-is…",
-        "title": "Les autorités du Nebraska font progresser les règles sur la marijuana médicale sans modifier les dispositions relatives aux tests et aux frais",
-        "excerpt": "Les entreprises de culture du cannabis à des fins médicales ont demandé des modifications sur ces questions […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T09:17:27.385127+00:00"
-      }
-    },
-    {
-      "id": "895647dcbb35ce688ca1",
-      "title": "NORML Op-Ed: As More States Regulate Cannabis, Teen Use Has Never Been Lower",
-      "url": "https://norml.org/blog/2026/11/16/norml-op-ed-as-more-states-regulate-cannabis-teen-use-has-never-been-lower/",
-      "source": "NORML",
-      "sourceFeed": "https://norml.org/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-16T20:35:19+00:00",
-      "collectedAt": "2026-11-17T09:17:20.714669+00:00",
-      "excerpt": "Legalization has accomplished something that prohibition never could. It took marijuana products off the street corner and placed them behind the counter — largely out of the reach of young people.",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Opinion",
-      "image": "assets/live-aeecb1222a7fb88c8513.png",
-      "credit": "NORML · image de l’article",
-      "imageSource": "https://norml.org/wp-content/uploads/2026/02/teen-marijuana-decline.png",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "a525fed357acdb729bd3b0909a8d8384bbedc2ba4e8479af3e683676e810d248",
-        "sourceTitle": "NORML Op-Ed: As More States Regulate Cannabis, Teen Use Has Never Been Lower",
-        "sourceExcerpt": "Legalization has accomplished something that prohibition never could. It took marijuana products off the street corner and placed them behind the counter — largely out of the reach of young people.",
-        "title": "NORML Op-Ed: Alors que de plus en plus d'États réglementent le cannabis, la consommation chez les adolescents n'a jamais été inférieure",
-        "excerpt": "La légalisation a accompli quelque chose que la prohibition n’a jamais pu accomplir : elle a retiré les produits de la marijuana du coin de la rue et les a placés derrière le comptoir – en grande partie hors de la portée des jeunes.",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T09:17:27.385127+00:00"
-      }
-    },
-    {
-      "id": "4c3d8debca2038bb93c4",
-      "title": "Kentucky Governor Calls On Congress To Pass Marijuana Banking Bill To Support His State’s Medical Cannabis Program",
-      "url": "https://www.marijuanamoment.net/kentucky-governor-calls-on-congress-to-pass-marijuana-banking-bill-to-support-his-states-medical-cannabis-program/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-16T19:21:39+00:00",
-      "collectedAt": "2026-11-17T09:17:20.714669+00:00",
-      "excerpt": "The governor of Kentucky is pushing Congress to pass a marijuana banking bill to support his state’s rollout of a medical cannabis program. Gov. Andy Beshear (D) said at a press conference on Thursday that he joined…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-34fa9591d77d14de4b5e.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/03/IMG_20190312_222705-e1553718985308-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "f7048b7b50b09e64aefda88aa9c19eb242bc155e79d26af8223a21210365a128",
-        "sourceTitle": "Kentucky Governor Calls On Congress To Pass Marijuana Banking Bill To Support His State’s Medical Cannabis Program",
-        "sourceExcerpt": "The governor of Kentucky is pushing Congress to pass a marijuana banking bill to support his state’s rollout of a medical cannabis program. Gov. Andy Beshear (D) said at a press conference on Thursday that he joined…",
-        "title": "Le gouverneur du Kentucky appelle le Congrès à adopter un projet de loi sur les banques de marijuana pour soutenir le programme de cannabis médical de son État",
-        "excerpt": "Le gouverneur du Kentucky pousse le Congrès à adopter un projet de loi bancaire sur la marijuana pour soutenir le déploiement par son État d’un programme de cannabis médical […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T09:17:27.385127+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13638,9 +13570,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 348,
-    "eligible": 348,
+    "available": 346,
+    "eligible": 346,
     "status": "ok",
-    "updatedAt": "2026-12-16T18:58:13.570209+00:00"
+    "updatedAt": "2026-12-16T21:02:16.761504+00:00"
   }
 }
