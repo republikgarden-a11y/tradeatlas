@@ -1,13 +1,45 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-16T03:48:38Z",
-  "last_success": "2026-12-16T03:48:38Z",
+  "checked_at": "2026-12-16T19:00:09Z",
+  "last_success": "2026-12-16T19:00:09Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 5,
+  "new_items": 4,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnhkYjViUTlreEhfaFplVk1fYV9Md2ROaVZoMXlEZ01xeFJfYzA1bmxsUVZCM0EyVGNqNk84bTFFVnhCQ2o5YTlJbW9TM1BxSFZfNHh3VDVscGw5T0VKeVdFQU9JZURIY01nQ3lQRjBnSDF4VkhYS3BxOGxQazU1QUxhNlc3ejVxc1pZYVBqYTI5SlcwblhmWkg2QXBYVTJO?oc=5",
+      "title": "UK street artist Banksy claims latest mural in Wales - France 24",
+      "topic": "Vape & accessoires",
+      "domain": "France 24",
+      "published_at": "2026-12-16T16:57:33Z",
+      "first_seen": "2026-12-16T19:00:09Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekJrRDlvTDBMSXlySGhKSUMxaUhuNWtNeVdycEswQnhOTlJoUUJDUTQ5SmJRQnZlZ2JBMkprYk51ZjlBZjVVS0JGRGVLQXVYTGtGaU0yOThOOThwY0F2cEtKVnhaZE82OUpkQWNiVksyNTJHdDJOZ2JTOHZpNEo1LVB5N2NNTTdhSkVLLUx5cXN6aGZqZGNhdUp3NzB5Nlk?oc=5",
+      "title": "Charlotte’s Web warns US hemp restrictions will cut off access to full-spectrum CBD - Nutraceutical Business Review",
+      "topic": "Packaging & chanvre",
+      "domain": "Nutraceutical Business Review",
+      "published_at": "2026-12-16T16:14:44Z",
+      "first_seen": "2026-12-16T19:00:09Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVEV3QzdscjViNUlKMzBmdS1HXzFTR19UYzA3YWFoaGRadEZkeFNRVGdDNE1EVGpVaEp3czRiS1hFdWZZSEQyY01zSHo0TnR6ZzdzdzBRLWFYT2ZDa2h3eTMzNnNCUHJ1LTFuRGlFSG1DNjJIdDVHcFZYZENXRnBGQUdIT28zbnVOUGZlQTZCLUVZLWRiMUxkbEhRMWFvb1ZjeUl2UnVtcFRNU0txTXpvNHBaSDFrU2dvMlBDSDJMb1BUMmFUbDRweU56QWNhOHNtei1vWkZxeHJJZ2VIOHdmYXFOV2hqbk9XZ3JuekdSN0JVR3JaeTR5a0IwRWdJQW9wWGZxMUFSUQ?oc=5",
+      "title": "Ahmedabad Police Arrest Two Shopkeepers For Selling Banned Smoking Accessories; Seize Items Worth ₹5,191 - Gujarat Samachar",
+      "topic": "Vape & accessoires",
+      "domain": "Gujarat Samachar",
+      "published_at": "2026-12-16T13:49:25Z",
+      "first_seen": "2026-12-16T19:00:09Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1dfalBFOGRHa0RHMlZ4d0lrQ2FUVFYwTjhpTVZqQV9mUEZNbWpNR0JDY3doaXdMcFBWaUZUbk9qWmtkanFrelJOT1ljMHpRdWR6b0hoLUFFUXlRQjR6YWJpdnNRb1hJUUp0cXpmUllkdkpaTmFFb3dEUDZJOWFQamNGY3VGS2QyVHZwdjhZSkdQMHhWbVhza2xTVk1SQ0d5RUlIaTRnYXdGVDlQVWFuMTdB0gG0AUFVX3lxTFA3YzBUUEZmNTl3Z3duNHVoNDRSTXNVUVRzWEZJZ2MtX0dYVHdmdVREZER3WVBVWkVGMHBxcExRcHhLSU5heUpCMHJuRzVFZkxqd0hzbFl2QmFnMFVRVmdLaHJDVFUxWUpaOEQ5bl9GV21QaFpIUkxjZWhCaF9CWWs3RGJJNzlBbEZJVk0wd0tlTUl3dFhyRncxZXQwcUFWSWZXeEV1QmlQb1RQNVRRVWxlVXgwUw?oc=5",
+      "title": "Ahmedabad Police Intensify Anti-Drug Drive With 71 Cases, Online Monitoring - Rediff.com",
+      "topic": "Vape & accessoires",
+      "domain": "Rediff.com",
+      "published_at": "2026-12-16T12:38:33Z",
+      "first_seen": "2026-12-16T19:00:09Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YMzY1N0dpQ1lnV2VkMXQtTy1vbURmOWJBeUhTNXp4X3RJMlZHU2tqb1Y0X2RXNzd6VW13clhwNzd6aEU5UVdsSVJHR0Jxd0xrS2hCSWNTMFdqSDFvOFdsQkVfWk9EaFpCVzF4YQ?oc=5",
       "title": "Storz & Bickel Launched a Toothless Grinder for Its Dry Herb Vapes - VICE",
@@ -935,38 +967,6 @@
       "domain": "gamecritix.co.uk",
       "published_at": "2026-11-13T13:50:37Z",
       "first_seen": "2026-11-14T09:09:49Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcG5fVUVOTnhDYjBIVHJoMzBlNVZSTjFsSUJPcVBpY3FuQmtmaGdOMzBnZTYyQjVNOTQ5ZmJIV2tRUGlvczJmdUktcG9GSlRjblpJT1pRLXptUkViMHBwYzZlYmRWSEVnRWJ2SWlBeTVuMHliV2RjakcwMFQ5aXloMjZCWnU4bzctd3JjQVNhbVBhVThTdmxqT3B1QlRBQU96V1h3VUgycFkxUQ?oc=5",
-      "title": "Republic Technologies Announces 2026 AGSM Results - Business Wire",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Business Wire",
-      "published_at": "2026-11-13T05:04:00Z",
-      "first_seen": "2026-11-13T09:20:24Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTm53RjMxcGEzTmFQUlNZcGM3ZV9XdDBoUE8yMklJMklBYmgwUHlWQmtibGF3VllIRmR6cGNKaDUyM3FOMVBRMWJGSWFXU0VEMklVMlN3akRPMUpaQWhqcmZHWk55RTNoMk5ka21tR3Y5RVMtTEV1dEcxOWY1cUdBZGppYXVoaDItTDV3RmRJS0VuYTNIQjhralhxenprRnhDRlhiZA?oc=5",
-      "title": "Top 9 OEM Cannabis Packaging Bags Manufacturers in 2026 - EIN Presswire",
-      "topic": "Packaging & chanvre",
-      "domain": "EIN Presswire",
-      "published_at": "2026-11-12T13:57:00Z",
-      "first_seen": "2026-11-15T09:08:27Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXE1ZzlqTUJJSTNZV19mVzNTT01NSVduTllyLUI2YzV5eTQ1TFo5RUs3SHhvYWlSNVFJNGtveTZKVDBHZmVZaEZzbkhwWjJSMU1tdzZOcGdpcmxnNVp5S0FvNmZwUXhhcVNhQ0xSOW95WnFYN3hEZWh0SzM4Z1VGcmZwN2E1d3FISlNpakZHWlRuTnMtaVlnMGhwSFZkZw?oc=5",
-      "title": "Top 9 OEM Cannabis Packaging Bags Manufacturers in 2026 - EIN News",
-      "topic": "Packaging & chanvre",
-      "domain": "EIN News",
-      "published_at": "2026-11-12T13:57:00Z",
-      "first_seen": "2026-11-13T09:20:24Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVY1NXhiUHYwMDVQTUtRaE9ESEh6Uk1FSkt5TFdKamhuLXQ5ZmtfVUplbmloOVNLVEVKTnFyaWhaelNhc09xUGJQelYyeTd4T3lMRHgyLV9ta1dPS1h1SkZHRjNBd1RfSGU0SWIzak9qdXBzU1UwTE12bDV0eVhqbzhFdVJYTG9HSzFxTjhzZnYwdFlickt3YS1PbWNxdm5DNVJvS2lSZm1lMFk?oc=5",
-      "title": "The cannabis packaging mistakes putting operators and retailers at risk - MJBizDaily",
-      "topic": "Packaging & chanvre",
-      "domain": "MJBizDaily",
-      "published_at": "2026-11-12T11:33:06Z",
-      "first_seen": "2026-11-13T09:20:24Z"
     }
   ]
 }
