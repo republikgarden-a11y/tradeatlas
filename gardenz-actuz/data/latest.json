@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-16T21:02:14.568674+00:00",
-  "lastSuccess": "2026-12-16T21:02:14.568674+00:00",
+  "attemptedAt": "2026-12-16T23:26:27.845890+00:00",
+  "lastSuccess": "2026-12-16T23:26:27.845890+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,63 +10,63 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
+      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
+      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
+      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
+      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
+      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
+      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
+      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
+      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-16T21:02:14.568674+00:00"
+      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
     }
   ],
   "items": [
@@ -13528,40 +13528,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-11-17T09:17:27.385127+00:00"
       }
-    },
-    {
-      "id": "c3596347e06b9a47a551",
-      "title": "Maximizing Opportunities in the Shifting Global Cannabis Industry: ICBC is the Nexus for International Expansion",
-      "url": "https://ganjapreneur.com/maximizing-opportunities-in-the-shifting-global-cannabis-industry-icbc-is-the-nexus-for-international-expansion/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-16T22:28:10+00:00",
-      "collectedAt": "2026-11-17T09:17:20.714669+00:00",
-      "excerpt": "The global cannabis industry has started a significant new era of growth, driven by cannabis policy and regulatory modernization, scientific research, evolving consumer and patient demand, and international trade. Some…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-b907fbd6a586e2f5f24f.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/11/icbc-article-head.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "a51db7b2348beabad6a5e384d1672cd02ef99242c42fa1556989ddab9f10e6ef",
-        "sourceTitle": "Maximizing Opportunities in the Shifting Global Cannabis Industry: ICBC is the Nexus for International Expansion",
-        "sourceExcerpt": "The global cannabis industry has started a significant new era of growth, driven by cannabis policy and regulatory modernization, scientific research, evolving consumer and patient demand, and international trade. Some…",
-        "title": "Maximiser les opportunités dans l'industrie mondiale du cannabis en mutation: ICBC est le Nexus de l'expansion internationale",
-        "excerpt": "L’industrie mondiale du cannabis a entamé une nouvelle ère de croissance importante, tirée par la modernisation des politiques et de la réglementation du cannabis, la recherche scientifique, l’évolution de la demande des consommateurs et des patients et le commerce international […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T09:17:27.385127+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13570,9 +13536,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 346,
-    "eligible": 346,
+    "available": 345,
+    "eligible": 345,
     "status": "ok",
-    "updatedAt": "2026-12-16T21:02:16.761504+00:00"
+    "updatedAt": "2026-12-16T23:26:29.499493+00:00"
   }
 }
