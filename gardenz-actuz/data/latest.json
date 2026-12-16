@@ -1,76 +1,281 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-15T13:18:25.458013+00:00",
-  "lastSuccess": "2026-12-15T13:18:25.458013+00:00",
-  "status": "partial",
+  "attemptedAt": "2026-12-16T03:46:13.935904+00:00",
+  "lastSuccess": "2026-12-16T03:46:13.935904+00:00",
+  "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
+      "checkedAt": "2026-12-16T03:46:13.935904+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-15T13:18:25.458013+00:00",
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 3,
+      "checkedAt": "2026-12-16T03:46:13.935904+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
+      "checkedAt": "2026-12-16T03:46:13.935904+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
+      "checkedAt": "2026-12-16T03:46:13.935904+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
+      "checkedAt": "2026-12-16T03:46:13.935904+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
+      "checkedAt": "2026-12-16T03:46:13.935904+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
+      "checkedAt": "2026-12-16T03:46:13.935904+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
+      "checkedAt": "2026-12-16T03:46:13.935904+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-15T13:18:25.458013+00:00"
+      "checkedAt": "2026-12-16T03:46:13.935904+00:00"
     }
   ],
   "items": [
+    {
+      "id": "71f577e79cdeb0d87710",
+      "title": "Missouri Ban On Hemp THC Drinks Takes Effect, But New Bill Would Legalize And Regulate Them Like Alcohol",
+      "url": "https://www.marijuanamoment.net/missouri-ban-on-hemp-thc-drinks-takes-effect-but-new-bill-would-legalize-and-regulate-them-like-alcohol/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T21:52:59+00:00",
+      "collectedAt": "2026-12-16T03:46:13.935904+00:00",
+      "excerpt": "“This is a major setback for consumers, but it’s not the end of the conversation.” By Rebecca Rivas, Missouri Independent Missouri consumers made one last push to buy intoxicating hemp beverages late last week before…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5508c2dc929386fbeead.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/06/hemp-4438794-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "7485920b02ffb02c9f1ea1201d75a51c2cfbe16daa25d99c59617556e289a4fc",
+        "sourceTitle": "Missouri Ban On Hemp THC Drinks Takes Effect, But New Bill Would Legalize And Regulate Them Like Alcohol",
+        "sourceExcerpt": "“This is a major setback for consumers, but it’s not the end of the conversation.” By Rebecca Rivas, Missouri Independent Missouri consumers made one last push to buy intoxicating hemp beverages late last week before…",
+        "title": "Le Missouri interdit les boissons au THC au chanvre, mais un nouveau projet de loi les légaliserait et les réglementerait comme l'alcool",
+        "excerpt": "\"C'est un revers majeur pour les consommateurs, mais ce n'est pas la fin de la conversation.\" […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-16T03:46:20.105351+00:00"
+      }
+    },
+    {
+      "id": "f71c3a0601d4c1eb10a4",
+      "title": "North Carolina Governor’s Cannabis Council Approves Final Legalization Recommendations, Including State-Run Stores",
+      "url": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-approves-final-legalization-recommendations-including-state-run-stores/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T18:59:42+00:00",
+      "collectedAt": "2026-12-16T03:46:13.935904+00:00",
+      "excerpt": "A North Carolina governor-appointed council has approved final recommendations for legalizing marijuana that include putting retail sales in state-controlled stores—a model Gov. Josh Stein (D) has championed as a way to…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9503bde2a7408edc2a80.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/get-budding-72798-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "50cde5de70b10b2b3f262eca257c6edd0db368518907c87cf1779d22db674868",
+        "sourceTitle": "North Carolina Governor’s Cannabis Council Approves Final Legalization Recommendations, Including State-Run Stores",
+        "sourceExcerpt": "A North Carolina governor-appointed council has approved final recommendations for legalizing marijuana that include putting retail sales in state-controlled stores—a model Gov. Josh Stein (D) has championed as a way to…",
+        "title": "Le Conseil du cannabis du gouverneur de Caroline du Nord approuve les recommandations finales de légalisation, y compris les magasins gérés par l’État",
+        "excerpt": "Un conseil nommé par le gouverneur de Caroline du Nord a approuvé les recommandations finales pour la légalisation de la marijuana, notamment la mise en vente au détail dans des magasins contrôlés par l’État – un modèle du gouvernement […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-16T03:46:20.105351+00:00"
+      }
+    },
+    {
+      "id": "932547a633a1cb47aa04",
+      "title": "Feds Urge Court To Reject Medical Marijuana Companies’ Request To Fast-Track Lawsuit On DEA Supply Chain Rules",
+      "url": "https://www.marijuanamoment.net/feds-urge-court-to-reject-medical-marijuana-companies-request-to-fast-track-lawsuit-on-dea-supply-chain-rules/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T15:49:14+00:00",
+      "collectedAt": "2026-12-16T03:46:13.935904+00:00",
+      "excerpt": "The Justice Department is urging a federal appeals court to reject a request from medical marijuana companies to fast-track their lawsuit challenging Drug Enforcement Administration (DEA) supply chain restrictions under…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9677e072b4ea68ccfff5.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-sky-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "68f58b9692b55cff85c8cbbc0836c0c600f4a6d73cdfeaebc60213c88115963c",
+        "sourceTitle": "Feds Urge Court To Reject Medical Marijuana Companies’ Request To Fast-Track Lawsuit On DEA Supply Chain Rules",
+        "sourceExcerpt": "The Justice Department is urging a federal appeals court to reject a request from medical marijuana companies to fast-track their lawsuit challenging Drug Enforcement Administration (DEA) supply chain restrictions under…",
+        "title": "Les Feds exhortent le tribunal à rejeter la demande des entreprises de marijuana médicale d'accélérer le procès sur les règles de la chaîne d'approvisionnement de la DEA",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-16T03:46:20.105351+00:00"
+      }
+    },
+    {
+      "id": "a37d706d63930af99a85",
+      "title": "DEA Says Federal Hemp THC Ban Creates No ‘Separate Inspection Or Enforcement Framework’ As Questions Linger Over Crackdown",
+      "url": "https://www.marijuanamoment.net/dea-says-federal-hemp-thc-ban-creates-no-separate-inspection-or-enforcement-framework-as-questions-linger-over-crackdown/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T15:30:17+00:00",
+      "collectedAt": "2026-12-16T03:46:13.935904+00:00",
+      "excerpt": "The Drug Enforcement Administration (DEA) says the newly enacted ban on hemp THC products does not create a “separate inspection or enforcement framework” and that it will handle the products the same way it treats…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-8f9fb886fc6218dd1210.png",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/09/drug-enforcement-administration-dea-logo.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2f702407cd96175ae629d73c562082cc50d78a7312c2df03e49b715055c847e8",
+        "sourceTitle": "DEA Says Federal Hemp THC Ban Creates No ‘Separate Inspection Or Enforcement Framework’ As Questions Linger Over Crackdown",
+        "sourceExcerpt": "The Drug Enforcement Administration (DEA) says the newly enacted ban on hemp THC products does not create a “separate inspection or enforcement framework” and that it will handle the products the same way it treats…",
+        "title": "La DEA dit que l'interdiction fédérale du chanvre THC ne crée aucun «cadre d'inspection ou d'application séparé» alors que des questions persistent sur la répression",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-16T03:46:20.105351+00:00"
+      }
+    },
+    {
+      "id": "99f5403f10be185df164",
+      "title": "Glossy Genetics: zwei Gründerinnen und eine Szene, die ihnen zu männlich war",
+      "url": "https://www.hanf-magazin.com/szeneleben/glossy-genetics-gruenderinnen-zubehoer/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-15T14:00:00+00:00",
+      "collectedAt": "2026-12-16T03:46:13.935904+00:00",
+      "excerpt": "Zwei Gründerinnen, elf Sorten und ein Messestand, der sich als Zufluchtsort anbietet: Wie aus einem Ärgernis auf einer Messe in Bilbao die Marke Glossy Genetics wurde. Der Beitrag Glossy Genetics: zwei Gründerinnen und…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-374c7931d3fe9a0ff507.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/glossy-genetics-gruenderinnen.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "8299106d0abe0418134c9cdc4720830dd58a01637899f3b69beb826373e22f3c",
+        "sourceTitle": "Glossy Genetics: zwei Gründerinnen und eine Szene, die ihnen zu männlich war",
+        "sourceExcerpt": "Zwei Gründerinnen, elf Sorten und ein Messestand, der sich als Zufluchtsort anbietet: Wie aus einem Ärgernis auf einer Messe in Bilbao die Marke Glossy Genetics wurde. Der Beitrag Glossy Genetics: zwei Gründerinnen und…",
+        "title": "Glossy Genetics : deux fondatrices et une scène qui leur semblait trop masculine",
+        "excerpt": "Deux fondatrices, onze variétés et un stand de foire qui s'est révélé être un refuge : comment une situation embarrassante lors d'une foire à Bilbao a donné naissance à la marque Glossy Genetics […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-16T03:46:20.105351+00:00"
+      }
+    },
+    {
+      "id": "02790cd068a9fd2612df",
+      "title": "South Carolina Lawmakers File Bills To Decriminalize Marijuana, Legalize Medical Cannabis And Regulate Hemp For 2027 Session",
+      "url": "https://www.marijuanamoment.net/south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-legalize-medical-cannabis-and-regulate-hemp-for-2027-session/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-15T13:58:29+00:00",
+      "collectedAt": "2026-12-16T03:46:13.935904+00:00",
+      "excerpt": "South Carolina lawmakers have prefiled a series of bills to decriminalize marijuana, legalize medical cannabis, protect military veterans who use the drug therapeutically and regulate hemp products ahead of a 2027…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-96c03ff90d4097e4f183.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/roberto-valdivia-HrRm_V-V0sM-unsplash-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "54b763992d32d5d55d6141cddd71cb8941066e39f1238fd9dc1a2b2572fefd9e",
+        "sourceTitle": "South Carolina Lawmakers File Bills To Decriminalize Marijuana, Legalize Medical Cannabis And Regulate Hemp For 2027 Session",
+        "sourceExcerpt": "South Carolina lawmakers have prefiled a series of bills to decriminalize marijuana, legalize medical cannabis, protect military veterans who use the drug therapeutically and regulate hemp products ahead of a 2027…",
+        "title": "Les législateurs de Caroline du Sud déposent des projets de loi pour décriminaliser la marijuana, légaliser le cannabis médical et réglementer le chanvre pour 2027 Session",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-16T03:46:20.105351+00:00"
+      }
+    },
     {
       "id": "5005629d5f666544ac56",
       "title": "New York Governor Signs Bill Cracking Down On ‘Cannabis Inversion’ Of Illicit Products Into Legal Market",
@@ -226,6 +431,25 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-15T13:18:29.296161+00:00"
       }
+    },
+    {
+      "id": "8648a79f6742524c6986",
+      "title": "Cannabis médical : l’Italie produit 200 kilos, en distribue 1 695",
+      "url": "https://lecannabiste.com/cannabis-medical-litalie-produit-200-kilos-en-distribue-1-695/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-15T07:49:00+00:00",
+      "collectedAt": "2026-12-16T03:46:13.935904+00:00",
+      "excerpt": "Après la faillite de son principal fournisseur néerlandais, l'Italie, qui ne produit qu'une poignée de kilos, redoute une pénurie de cannabis médical pour 2027.",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-01cb4a8b9a5647ac98b0.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/cannabis-medical-penurie.webp"
     },
     {
       "id": "880909a8a4ad97629357",
@@ -13384,114 +13608,6 @@
         "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
         "translatedAt": "2026-11-16T10:19:11.921859+00:00"
       }
-    },
-    {
-      "id": "09a99d0fd2041a4edcb8",
-      "title": "Cannabis : la chute des prix transforme des fermes US en data centers pour l’IA",
-      "url": "https://lecannabiste.com/cannabis-la-chute-des-prix-transforme-des-fermes-us-en-data-centers-pour-lia/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-15T18:28:00+00:00",
-      "collectedAt": "2026-11-16T10:19:07.213581+00:00",
-      "excerpt": "Faute de rentabilité, des fermes de cannabis américaines et canadiennes se vendent comme data centers pour l'IA : elles ont déjà l'électricité, l'eau et le refroidissement.",
-      "topics": [
-        "Économie",
-        "Culture"
-      ],
-      "kind": "Article",
-      "image": "assets/live-1dce5fa1edb515143069.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/featured-3.webp"
-    },
-    {
-      "id": "f1b699e835731ca2fa0f",
-      "title": "De « Cannabro » à « AI Bro » : certains cultivateurs de cannabis américains envisagent un nouvel avenir dans les datacenters",
-      "url": "https://www.newsweed.fr/cannabro-aibro-cultivateurs-datacenters/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-15T16:00:23+00:00",
-      "collectedAt": "2026-11-15T17:45:05.777621+00:00",
-      "excerpt": "Il n’est pas toujours évident de construire une entreprise profitable dans le cannabis légal. Entre chute des prix et offre excédentaire qui mettent les entreprises de culture sous pression, certains entrepreneurs…",
-      "topics": [
-        "Lois & société",
-        "Économie",
-        "Culture"
-      ],
-      "kind": "Article",
-      "image": "assets/live-1f98b5809dfc49ceffa1.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2019/09/fb-share.jpg"
-    },
-    {
-      "id": "1390bd3fbd77a6bb7561",
-      "title": "Acapulco Gold: Die mexikanische Landrasse im Porträt",
-      "url": "https://www.hanf-magazin.com/growing/strains/acapulco-gold/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-15T15:00:00+00:00",
-      "collectedAt": "2026-11-15T17:45:05.777621+00:00",
-      "excerpt": "Acapulco Gold ist eine Cannabis-Landrasse aus Mexiko, benannt nach der Hafenstadt Acapulco im Bundesstaat Guerrero. Sie wurde in den 1960er Jahren in den USA bekannt und gehört zu den Namen, die aus der Gegenkultur…",
-      "topics": [
-        "Autres actualités"
-      ],
-      "kind": "Article",
-      "image": "assets/live-ba80d6a7109033803be1.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-guerrero-bergland-mexiko-featured-84108.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "9d8308b5e2ddfde2fc2584dc504ae766e5f3ac192b532704f2f739b0b44abdda",
-        "sourceTitle": "Acapulco Gold: Die mexikanische Landrasse im Porträt",
-        "sourceExcerpt": "Acapulco Gold ist eine Cannabis-Landrasse aus Mexiko, benannt nach der Hafenstadt Acapulco im Bundesstaat Guerrero. Sie wurde in den 1960er Jahren in den USA bekannt und gehört zu den Namen, die aus der Gegenkultur…",
-        "title": "Acapulco Gold : la landrasse mexicaine au portrait",
-        "excerpt": "Acapulco Gold est une landrasse de cannabis originaire du Mexique, nommée d'après la ville portuaire d'Acapulco dans l'État de Guerrero […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-15T17:45:10.797220+00:00"
-      }
-    },
-    {
-      "id": "753f41fd021b63c06bb4",
-      "title": "Hemp Gummies Help Me Sleep After Decades Of Insomnia, So Why Is Congress Trying To Ban Them? (Op-Ed)",
-      "url": "https://www.marijuanamoment.net/hemp-gummies-help-me-sleep-after-decades-of-insomnia-so-why-is-congress-trying-to-ban-them-op-ed/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-15T14:40:47+00:00",
-      "collectedAt": "2026-11-15T17:45:05.777621+00:00",
-      "excerpt": "“The possibility of losing access to a product that has helped me scares me. I do not want to go backward.” By Marjorie Schalles via MinnPost I am 76 years old, and after decades of struggling with insomnia, I can…",
-      "topics": [
-        "Lois & société",
-        "Chanvre"
-      ],
-      "kind": "Opinion",
-      "image": "assets/live-90e64dc5c0b873739ae6.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2022/08/pexels-kindel-media-7668053-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "64777ef6cef31057ebeeb6769b0c93d92cd9fe31c8795ee9516f2811eb4afa74",
-        "sourceTitle": "Hemp Gummies Help Me Sleep After Decades Of Insomnia, So Why Is Congress Trying To Ban Them? (Op-Ed)",
-        "sourceExcerpt": "“The possibility of losing access to a product that has helped me scares me. I do not want to go backward.” By Marjorie Schalles via MinnPost I am 76 years old, and after decades of struggling with insomnia, I can…",
-        "title": "Gummies de chanvre m'aident à dormir après des décennies d'insomnie, alors pourquoi le Congrès essaie-t-il de les interdire?",
-        "excerpt": "« La possibilité de perdre l’accès à un produit qui m’a aidé me fait peur. Je ne veux pas revenir en arrière. » […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-15T17:45:10.797220+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13500,9 +13616,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 342,
-    "eligible": 342,
+    "available": 346,
+    "eligible": 346,
     "status": "ok",
-    "updatedAt": "2026-12-15T13:18:29.296161+00:00"
+    "updatedAt": "2026-12-16T03:46:20.105351+00:00"
   }
 }
