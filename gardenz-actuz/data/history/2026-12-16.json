@@ -1,75 +1,111 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-16T05:56:09.952436+00:00",
-  "lastSuccess": "2026-12-16T05:56:09.952436+00:00",
-  "status": "ok",
+  "attemptedAt": "2026-12-16T08:02:04.207542+00:00",
+  "lastSuccess": "2026-12-16T08:02:04.207542+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-16T05:56:09.952436+00:00"
+      "checkedAt": "2026-12-16T08:02:04.207542+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-16T05:56:09.952436+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-16T08:02:04.207542+00:00",
+      "error": "HTTP 415"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-16T05:56:09.952436+00:00"
+      "checkedAt": "2026-12-16T08:02:04.207542+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-16T05:56:09.952436+00:00"
+      "checkedAt": "2026-12-16T08:02:04.207542+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-16T05:56:09.952436+00:00"
+      "checkedAt": "2026-12-16T08:02:04.207542+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-16T05:56:09.952436+00:00"
+      "checkedAt": "2026-12-16T08:02:04.207542+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T05:56:09.952436+00:00"
+      "checkedAt": "2026-12-16T08:02:04.207542+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-16T05:56:09.952436+00:00"
+      "checkedAt": "2026-12-16T08:02:04.207542+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T05:56:09.952436+00:00"
+      "checkedAt": "2026-12-16T08:02:04.207542+00:00"
     }
   ],
   "items": [
+    {
+      "id": "469ab736afc4c9a7a43f",
+      "title": "573 Cannabis-Vereine seit 2022: Was das Vereinsregister über die Legalisierung verrät",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/573-cannabisvereine-vereinsregister-ziviz-auswertung/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-16T07:00:00+00:00",
+      "collectedAt": "2026-12-16T08:02:04.207542+00:00",
+      "excerpt": "ZiviZ im Stifterverband hat das Vereinsregister ausgelesen und dabei die Cannabis-Gründungswelle gezählt. Was die Zahl zeigt und was sie gerade nicht zeigt. Der Beitrag 573 Cannabis-Vereine seit 2022: Was das…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-842a3e36d5684d2c9880.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/573-cannabisvereine-vereinsregister.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "50262d307bd2cc8a3b9d5b8fedd375d07490d9465fab5de889b76b13ab8228be",
+        "sourceTitle": "573 Cannabis-Vereine seit 2022: Was das Vereinsregister über die Legalisierung verrät",
+        "sourceExcerpt": "ZiviZ im Stifterverband hat das Vereinsregister ausgelesen und dabei die Cannabis-Gründungswelle gezählt. Was die Zahl zeigt und was sie gerade nicht zeigt. Der Beitrag 573 Cannabis-Vereine seit 2022: Was das…",
+        "title": "573 associations de cannabis depuis 2022 : ce que le registre des associations révèle sur la légalisation",
+        "excerpt": "ZiviZ dans le Stifterverband a consulté le registre des associations et a compté la vague de fondations de cannabis. Ce que les chiffres révèlent et ce que les chiffres ne révèlent pas […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-16T08:02:10.952741+00:00"
+      }
+    },
     {
       "id": "71f577e79cdeb0d87710",
       "title": "Missouri Ban On Hemp THC Drinks Takes Effect, But New Bill Would Legalize And Regulate Them Like Alcohol",
@@ -593,9 +629,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 14,
-    "eligible": 14,
+    "available": 15,
+    "eligible": 15,
     "status": "ok",
-    "updatedAt": "2026-12-16T05:56:11.689567+00:00"
+    "updatedAt": "2026-12-16T08:02:10.952741+00:00"
   }
 }
