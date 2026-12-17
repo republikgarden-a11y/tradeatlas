@@ -1,75 +1,112 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-17T17:55:27.690539+00:00",
-  "lastSuccess": "2026-12-17T17:55:27.690539+00:00",
-  "status": "ok",
+  "attemptedAt": "2026-12-17T21:11:36.237653+00:00",
+  "lastSuccess": "2026-12-17T21:11:36.237653+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-17T21:11:36.237653+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
+      "checkedAt": "2026-12-17T21:11:36.237653+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
+      "checkedAt": "2026-12-17T21:11:36.237653+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
-      "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-17T21:11:36.237653+00:00",
+      "error": "TimeoutError"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
+      "checkedAt": "2026-12-17T21:11:36.237653+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
+      "checkedAt": "2026-12-17T21:11:36.237653+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
+      "checkedAt": "2026-12-17T21:11:36.237653+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
+      "checkedAt": "2026-12-17T21:11:36.237653+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
+      "checkedAt": "2026-12-17T21:11:36.237653+00:00"
     }
   ],
   "items": [
+    {
+      "id": "efc4476157355f45816a",
+      "title": "One Plant, One Bill: How Hemp And Marijuana Reform Can Get To 60 Votes In The Senate (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/one-plant-one-bill-how-hemp-and-marijuana-reform-can-get-to-60-votes-in-the-senate-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T18:55:37+00:00",
+      "collectedAt": "2026-12-17T21:11:36.237653+00:00",
+      "excerpt": "“A unified bill regulating THC from the cannabis plant is ripe because both factions are equally screwed.” By Thomas E. Howard, Collateral Base At our dispensary in Pekin, Illinois, we hold a medical marijuana license…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-402c91116619d8ee6365.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-leaf-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0b9b2417a49d9d2de5dacce5292d921ccfd021ec2e0cf66a3a5255fecd038d23",
+        "sourceTitle": "One Plant, One Bill: How Hemp And Marijuana Reform Can Get To 60 Votes In The Senate (Op-Ed)",
+        "sourceExcerpt": "“A unified bill regulating THC from the cannabis plant is ripe because both factions are equally screwed.” By Thomas E. Howard, Collateral Base At our dispensary in Pekin, Illinois, we hold a medical marijuana license…",
+        "title": "Une plante, un projet de loi: Comment la réforme du chanvre et de la marijuana peut atteindre 60 votes au Sénat",
+        "excerpt": "« Un projet de loi unifié réglementant le THC à partir de la plante de cannabis est mûr parce que les deux factions sont également foutues. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T21:11:58.825664+00:00"
+      }
+    },
     {
       "id": "3c68001a4312d862d4e5",
       "title": "Florida Hemp Businesses Sue State Agriculture Officials Over Plan To Enforce Federal THC Product Ban",
@@ -191,8 +228,8 @@
         "Lois & société"
       ],
       "kind": "Article",
-      "image": "",
-      "credit": "",
+      "image": "assets/live-c148b11cb6db0cdfdc17.webp",
+      "credit": "Marijuana Moment · image de l’article",
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "en",
@@ -206,7 +243,8 @@
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-17T17:55:41.664900+00:00"
-      }
+      },
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/hemp-plant-3661210_1920.webp"
     },
     {
       "id": "4c25cb352453add20edd",
@@ -13393,40 +13431,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-11-18T09:18:09.898199+00:00"
       }
-    },
-    {
-      "id": "4e99e9bb36eaa4b56be1",
-      "title": "North Carolina Governor’s Cannabis Council Weighs Recommendations For Legally Regulating THC, Including State-Controlled Dispensaries",
-      "url": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-weighs-recommendations-for-legally-regulating-thc-including-state-controlled-dispensaries/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-17T20:29:19+00:00",
-      "collectedAt": "2026-11-18T09:18:06.346221+00:00",
-      "excerpt": "A North Carolina governor-appointed cannabis commission is reviewing draft recommendations as it prepares to issue its final report next month on how the state should legally regulate THC—including state control of…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules"
-      ],
-      "kind": "Article",
-      "image": "assets/live-cf8fcffb34f18e7448fa.jpg",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-hand-leaf-scaled.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "de37cfdd4fac238ceea885547fd203b3ed1603bc89e12fc423163b6a2437c300",
-        "sourceTitle": "North Carolina Governor’s Cannabis Council Weighs Recommendations For Legally Regulating THC, Including State-Controlled Dispensaries",
-        "sourceExcerpt": "A North Carolina governor-appointed cannabis commission is reviewing draft recommendations as it prepares to issue its final report next month on how the state should legally regulate THC—including state control of…",
-        "title": "Le Conseil du cannabis du gouverneur de Caroline du Nord évalue les recommandations pour la réglementation légale du THC, y compris les dispensaires contrôlés par l’État",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-18T09:18:09.898199+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13438,6 +13442,6 @@
     "available": 343,
     "eligible": 343,
     "status": "ok",
-    "updatedAt": "2026-12-17T17:55:41.664900+00:00"
+    "updatedAt": "2026-12-17T21:11:58.825664+00:00"
   }
 }
