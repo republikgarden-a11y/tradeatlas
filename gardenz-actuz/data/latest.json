@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-16T23:26:27.845890+00:00",
-  "lastSuccess": "2026-12-16T23:26:27.845890+00:00",
+  "attemptedAt": "2026-12-17T15:07:16.532327+00:00",
+  "lastSuccess": "2026-12-17T15:07:16.532327+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,478 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
+      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
+      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
+      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
+      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
+      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-16T23:26:27.845890+00:00"
+      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
     }
   ],
   "items": [
+    {
+      "id": "dc3381d2de1a08858a17",
+      "title": "Legalizing Marijuana Doesn’t Increase Asthma Diagnoses But Is Tied To Fewer Prescriptions For Drugs To It, Federally Funded Study Shows",
+      "url": "https://www.marijuanamoment.net/legalizing-marijuana-doesnt-increase-asthma-diagnoses-but-is-tied-to-fewer-prescriptions-for-drugs-to-it-federally-funded-study-shows/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T15:07:16+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Legalizing marijuana doesn’t lead to more asthma diagnoses, but it is followed by a decline in the number of people filling prescriptions for asthma medications—possibly because some patients are substituting cannabis…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9677e072b4ea68ccfff5.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-sky-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "10fe2a5feec5c9cd79d6b92db927c1cf0d7c5c368b22d5485df95a49c74c81df",
+        "sourceTitle": "Legalizing Marijuana Doesn’t Increase Asthma Diagnoses But Is Tied To Fewer Prescriptions For Drugs To It, Federally Funded Study Shows",
+        "sourceExcerpt": "Legalizing marijuana doesn’t lead to more asthma diagnoses, but it is followed by a decline in the number of people filling prescriptions for asthma medications—possibly because some patients are substituting cannabis…",
+        "title": "La légalisation de la marijuana n’augmente pas le diagnostic d’asthme, mais est liée à moins de prescriptions de médicaments, selon une étude financée par le gouvernement fédéral",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "8e69edca6f7f62a6238e",
+      "title": "Watt sagt wenig über eine Growlampe: Was ein 160-Tage-Versuch über Lichtspektren zeigt",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/lichtspektrum-growlampe-bilberry-versuch-treez-tools/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T14:00:00+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Ein Versuch ueber 160 Tage mit 20 Lichtspektren zeigt, warum die Zusammensetzung des Lichts mehr ueber eine Growlampe sagt als die Wattzahl. Der Beitrag Watt sagt wenig über eine Growlampe: Was ein 160-Tage-Versuch über…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-da7fb354aa476a40080e.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/treez-forschungsgewaechshaus-bilberry.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "62935ef6077e2b295d79d152b122547a4f47c66fe4af731c8a235848dbfa8572",
+        "sourceTitle": "Watt sagt wenig über eine Growlampe: Was ein 160-Tage-Versuch über Lichtspektren zeigt",
+        "sourceExcerpt": "Ein Versuch ueber 160 Tage mit 20 Lichtspektren zeigt, warum die Zusammensetzung des Lichts mehr ueber eine Growlampe sagt als die Wattzahl. Der Beitrag Watt sagt wenig über eine Growlampe: Was ein 160-Tage-Versuch über…",
+        "title": "Quel enseignement apporte une étude de 160 jours sur les spectres lumineux : une lampe de culture, ce que dit un essai de 160 jours sur 20 spectres lumineux",
+        "excerpt": "Un essai de 160 jours sur 20 spectres lumineux montre pourquoi la composition de la lumière dit plus sur une lampe de culture que la puissance en watts […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "0401eba4d1287f930cf4",
+      "title": "Indiana Attorney General Says He Won’t Let Governor ‘Sell Out Our Kids’ Over Hemp Products, Leaving Door Open To Primary Challenge",
+      "url": "https://www.marijuanamoment.net/indiana-attorney-general-says-he-wont-let-governor-sell-out-our-kids-over-hemp-products-leaving-door-open-to-primary-challenge/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T13:35:28+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Indiana’s Republican attorney general is escalating his criticism of the state’s GOP governor over the administration’s refusal to enforce the new federal ban on hemp THC products—accusing the governor of siding with…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7b521a993a739d796ba5.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/06/Hemp-Fields-UK-American-Hemp.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "53bf775aaee1bddb358dc460326d858d8cc669a7e03cbd11fc786e5c4e9de5ea",
+        "sourceTitle": "Indiana Attorney General Says He Won’t Let Governor ‘Sell Out Our Kids’ Over Hemp Products, Leaving Door Open To Primary Challenge",
+        "sourceExcerpt": "Indiana’s Republican attorney general is escalating his criticism of the state’s GOP governor over the administration’s refusal to enforce the new federal ban on hemp THC products—accusing the governor of siding with…",
+        "title": "Le procureur général de l’Indiana dit qu’il ne laissera pas le gouverneur «vendre nos enfants» sur les produits de chanvre, laissant la porte ouverte au défi principal",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "0d6e33b34b6e98aa6f99",
+      "title": "Congress Pushes VA To Study Medical Marijuana As Opioid Alternative For Veterans And Prioritize Psychedelic Research",
+      "url": "https://www.marijuanamoment.net/congress-pushes-va-to-study-medical-marijuana-as-opioid-alternative-for-veterans-and-prioritize-psychedelic-research/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T12:45:45+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Congress is encouraging the Department of Veterans Affairs (VA) to study whether state medical marijuana programs are tied to reduced opioid use among military veterans and to consider prioritizing research on…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a7825e91d82c5ae69c85.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/03/army-soldier-military-marijuana-cannabis.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2ac6b0fb958652a4f5eee9e9a640aac19c7f87355f0aa472ee922811c6df5889",
+        "sourceTitle": "Congress Pushes VA To Study Medical Marijuana As Opioid Alternative For Veterans And Prioritize Psychedelic Research",
+        "sourceExcerpt": "Congress is encouraging the Department of Veterans Affairs (VA) to study whether state medical marijuana programs are tied to reduced opioid use among military veterans and to consider prioritizing research on…",
+        "title": "Le Congrès pousse VA à étudier la marijuana médicale comme alternative aux opioïdes pour les anciens combattants et à donner la priorité à la recherche psychédélique",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "9c0f971aadac54f8b563",
+      "title": "Caroline du Nord : vers un monopole d’État sur la vente de cannabis",
+      "url": "https://lecannabiste.com/caroline-du-nord-vers-un-monopole-detat-sur-la-vente-de-cannabis/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-17T12:26:00+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "En Caroline du Nord, un conseil officiel recommande de légaliser le cannabis récréatif sous monopole d'État, avec vente publique, âge minimum à 21 ans et culture maison interdite.",
+      "topics": [
+        "Lois & société",
+        "Économie",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-42d694c8b59057fd6033.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/featured-1.webp"
+    },
+    {
+      "id": "f06f7f6af254507d4f35",
+      "title": "Anti-cannabis congressman talks benefits of legal regulation (Newsletter: December 17, 2026)",
+      "url": "https://www.marijuanamoment.net/anti-cannabis-congressman-talks-benefits-of-legal-regulation-newsletter-december-17-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T11:10:00+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "DEA medical marijuana lawsuit brief; Medicare hemp litigation filing; NC gov talks legalization; IA GOP leaders on gov-elect’s cannabis push Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-66c90e04d0ea822322a9.jpg",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cananbis-leaf-hand-scaled.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "c8b2cc50f5673192de26e5f2d01b4c930f04314ed8803ace48f4944268ec236e",
+        "sourceTitle": "Anti-cannabis congressman talks benefits of legal regulation (Newsletter: December 17, 2026)",
+        "sourceExcerpt": "DEA medical marijuana lawsuit brief; Medicare hemp litigation filing; NC gov talks legalization; IA GOP leaders on gov-elect’s cannabis push Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+        "title": "Un membre du Congrès anti-cannabis parle des avantages de la réglementation légale (Newsletter: 17 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "33fb8e3a61fcbf71b4cb",
+      "title": "Beyond the Headlines: Key Takeaways from the ACMD’s Medical Cannabis Review",
+      "url": "https://cannabishealthnews.co.uk/2026/12/17/beyond-the-headlines-key-takeaways-from-the-acmds-medical-cannabis-review/",
+      "source": "Cannabis Health",
+      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T11:03:15+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Eight years after medical cannabis was legalised in the UK, the Advisory Council on the Misuse of Drugs (ACMD) has published its long-awaited review into the impact of the 2018 legislative changes.",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-75ff5bac9f1b7d221d49.jpg",
+      "credit": "Cannabis Health · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/162a371f-1f81-4099-81af-6ce19cce77a3/mxrg1lbs-Screenshot_2026-12-17_at_10.55.52.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "996fc76db074ab0cae43e7ff7705f95831ef51a13dc8ef3292eccf699bed962f",
+        "sourceTitle": "Beyond the Headlines: Key Takeaways from the ACMD’s Medical Cannabis Review",
+        "sourceExcerpt": "Eight years after medical cannabis was legalised in the UK, the Advisory Council on the Misuse of Drugs (ACMD) has published its long-awaited review into the impact of the 2018 legislative changes.",
+        "title": "Au-delà des manchettes: Principaux enseignements de la Revue du cannabis médical de l’ACMD",
+        "excerpt": "Huit ans après la légalisation du cannabis médical au Royaume-Uni, le Conseil consultatif sur l’abus de drogues (ACMD) a publié son examen tant attendu de l’impact des modifications législatives de 2018.",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "f239b18b472067a4e409",
+      "title": "Cannabis médical : la France compte désormais plus de pharmacies habilitées que de patients traités",
+      "url": "https://www.newsweed.fr/cannabis-medical-plus-pharmacies-patients-traites/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-17T10:41:14+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Heureusement, le ridicule ne tue pas. Alors que le nombre de patients autorisés à bénéficier de médicaments à base de cannabis continue de diminuer, celui des pharmacies habilitées à les dispenser augmente. Le pays…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1ce61360e053d31b5e56.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/pharmacie-cannabis-medical-france.jpg"
+    },
+    {
+      "id": "d6ffefedeaca0c7132c3",
+      "title": "Vom Samen bis in die Küche: Cannabis zum Selbermachen",
+      "url": "https://www.hanf-magazin.com/growing/indoor-growing/cannabis-selbermachen-vom-anbau-bis-in-die-kueche/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T10:00:00+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Vom ersten Anbau bis zu selbst gemachter Cannabisbutter und Cannabisöl, dazu DIY-Geschenkideen für Anbau und Küche. Anzeige in Kooperation mit RQS. Der Beitrag Vom Samen bis in die Küche: Cannabis zum Selbermachen…",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f4502a9d912335be60fc.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/rqs-cannabisbutter-zubereitung.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "84d3c6de7662ce768a638425f10c38813f92577db3bccad5897d3be44c6fb40c",
+        "sourceTitle": "Vom Samen bis in die Küche: Cannabis zum Selbermachen",
+        "sourceExcerpt": "Vom ersten Anbau bis zu selbst gemachter Cannabisbutter und Cannabisöl, dazu DIY-Geschenkideen für Anbau und Küche. Anzeige in Kooperation mit RQS. Der Beitrag Vom Samen bis in die Küche: Cannabis zum Selbermachen…",
+        "title": "Du grain jusqu'à la cuisine : du cannabis à faire soi-même",
+        "excerpt": "Du premier plantation à la beurre de cannabis et à l'huile de cannabis, ainsi que des idées de cadeaux DIY pour le jardinage et la cuisine. Publicité en collaboration avec RQS […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "2c052478254962e7ea06",
+      "title": "Infused Cooking statt Edibles: Sebastian Kober über Terpene, Milligramm und ein Gesetz, das nichts gebracht hat",
+      "url": "https://www.hanf-magazin.com/kolumnen/interviews/infused-cooking-sebastian-kober-interview/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T07:00:00+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Sebastian Kober kocht seit Jahren mit Cannabis und ärgert sich seit Jahren darüber, wie darüber geredet wird. Für ihn ist Infused Cooking kein Synonym für Edibles, sondern ein eigenes Handwerk mit eigenen Regeln…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-aaf5b99122931d7181bd.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/coby-aufmacher-gericht.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "eaff5ed88f9f22aa74561f12c5ec2281ab05dfb24feb902ae4d9a8490f7661cf",
+        "sourceTitle": "Infused Cooking statt Edibles: Sebastian Kober über Terpene, Milligramm und ein Gesetz, das nichts gebracht hat",
+        "sourceExcerpt": "Sebastian Kober kocht seit Jahren mit Cannabis und ärgert sich seit Jahren darüber, wie darüber geredet wird. Für ihn ist Infused Cooking kein Synonym für Edibles, sondern ein eigenes Handwerk mit eigenen Regeln…",
+        "title": "Cuisson infusée au lieu d'edibles : Sebastian Kober sur les terpènes, les milligrammes et une loi qui n'a rien produit",
+        "excerpt": "Sebastian Kober cuisine depuis des années avec du cannabis et est frustré depuis des années par la manière dont on parle de cela […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "e50017532f1424e97bbb",
+      "title": "Missouri Awards New Seed-to-Sale Contract to GrowerIQ",
+      "url": "https://ganjapreneur.com/missouri-awards-new-seed-to-sale-contract-to-groweriq/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T05:55:04+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Missouri has awarded Wilcompute Systems Group USA Inc., which operates as GrowerIQ, its cannabis seed-to-sale and licensing solution contract, replacing METRC, following a competitive bid process. Department of Health…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-66506e96c9be145afaf9.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/contractsign.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "50c49015e624c93e2cada0741d386b0340e53e4ce61487c1ae7bfb5a6b870545",
+        "sourceTitle": "Missouri Awards New Seed-to-Sale Contract to GrowerIQ",
+        "sourceExcerpt": "Missouri has awarded Wilcompute Systems Group USA Inc., which operates as GrowerIQ, its cannabis seed-to-sale and licensing solution contract, replacing METRC, following a competitive bid process. Department of Health…",
+        "title": "Le Missouri attribue un nouveau contrat de semences à GrowerIQ",
+        "excerpt": "Le Missouri a attribué à Wilcompute Systems Group USA Inc., qui opère sous le nom de GrowerIQ, son contrat de solution de vente et de licence de graines de cannabis, en remplacement de METRC, à la suite d'un processus d'appel d'offres concurrentiel […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "425b6f1a273c3ad3b2b5",
+      "title": "Nebraska AG Approves Cannabis Regulatory Changes",
+      "url": "https://ganjapreneur.com/nebraska-ag-approves-cannabis-regulatory-changes/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T05:54:05+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "Nebraska Attorney General Mike Hilgers on Monday signed off on amended regulations from the state Medical Cannabis Commission, the Nebraska Examiner reports. Hilger is required to sign off on the rules to ensure they…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6ce6ac36983b6e803663.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/11/lawsuit-3.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "82e4e6abb7732d786feced793d79c60b5faa52e636ce1041e56bddb7a81b6b7f",
+        "sourceTitle": "Nebraska AG Approves Cannabis Regulatory Changes",
+        "sourceExcerpt": "Nebraska Attorney General Mike Hilgers on Monday signed off on amended regulations from the state Medical Cannabis Commission, the Nebraska Examiner reports. Hilger is required to sign off on the rules to ensure they…",
+        "title": "Nebraska AG approuve les modifications réglementaires relatives au cannabis",
+        "excerpt": "Le procureur général du Nebraska, Mike Hilgers, a approuvé lundi les règlements modifiés de la Commission du cannabis médical de l'État, rapporte le Nebraska Examiner […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
+    {
+      "id": "bdf03e71c9f1c18d4d88",
+      "title": "Former NCAA Basketball Player Released from Indonesian Custody after 2025 Arrest for Cannabis Gummies",
+      "url": "https://ganjapreneur.com/former-ncaa-basketball-player-released-from-indonesian-custody-after-2025-arrest-for-cannabis-gummies/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T05:50:47+00:00",
+      "collectedAt": "2026-12-17T15:07:16.532327+00:00",
+      "excerpt": "A former NCAA basketball player, who played professionally overseas, was released on Tuesday after 19 months in Indonesian custody, and returned home to Dallas, Texas. Jarred Shaw was arrested in Indonesia in May 2025…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e4c227a417cec419e5b6.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/12/prison-release.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a63ac91cb2a08b7291a4fee5309021379b796fdc08f1eb6756139b7f27b50d3f",
+        "sourceTitle": "Former NCAA Basketball Player Released from Indonesian Custody after 2025 Arrest for Cannabis Gummies",
+        "sourceExcerpt": "A former NCAA basketball player, who played professionally overseas, was released on Tuesday after 19 months in Indonesian custody, and returned home to Dallas, Texas. Jarred Shaw was arrested in Indonesia in May 2025…",
+        "title": "L'ancien joueur de basket-ball de la NCAA libéré de la garde indonésienne après 2025 arrêté pour des bonbons au cannabis",
+        "excerpt": "Un ancien joueur de basket-ball de la NCAA, qui a joué professionnellement à l'étranger, a été libéré mardi après 19 mois de détention indonésienne, et est rentré chez lui à Dallas, au Texas […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T15:07:24.998212+00:00"
+      }
+    },
     {
       "id": "a34bef0e6e6aa92f69ee",
       "title": "Hemp And Marijuana Industries Should Unite To Ask Congress To Regulate THC By Dose, Not By Source (Op-Ed)",
@@ -13031,503 +13443,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-11-17T18:06:59.168234+00:00"
       }
-    },
-    {
-      "id": "919c47cca79c66b85075",
-      "title": "Cannabis thérapeutique : le Sénat réclame à l’État un calendrier",
-      "url": "https://lecannabiste.com/cannabis-therapeutique-le-senat-reclame-a-letat-un-calendrier/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-17T15:02:00+00:00",
-      "collectedAt": "2026-11-17T18:06:51.788264+00:00",
-      "excerpt": "Le Sénat a adopté un amendement obligeant le gouvernement à présenter sous six mois un calendrier pour généraliser l'accès au cannabis thérapeutique, à l'arrêt faute de décrets.",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-4c52c846c697e4e9d70d.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/featured-6.webp"
-    },
-    {
-      "id": "ee3b38877688089c4930",
-      "title": "Du rauchst noch? Zeit für ein Upgrade deines Rituals",
-      "url": "https://www.hanf-magazin.com/produktvorstellungen/vaporizer-statt-rauchen-veazy-storz-bickel/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-17T15:00:00+00:00",
-      "collectedAt": "2026-11-17T18:06:51.788264+00:00",
-      "excerpt": "Was beim Verdampfen technisch anders passiert, was der VEAZY von STORZ & BICKEL kann, und drei Dinge, die das Gerät ausdrücklich nicht ist. Der Beitrag Du rauchst noch? Zeit für ein Upgrade deines Rituals erschien…",
-      "topics": [
-        "Autres actualités"
-      ],
-      "kind": "Article",
-      "image": "assets/live-4c5c308f1032e0f36473.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/sb-veazy-vaporizer-orange.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "df18fc22efd45700a4367d8caf96d5b3fda3c337f89c016169b992157276a5c8",
-        "sourceTitle": "Du rauchst noch? Zeit für ein Upgrade deines Rituals",
-        "sourceExcerpt": "Was beim Verdampfen technisch anders passiert, was der VEAZY von STORZ & BICKEL kann, und drei Dinge, die das Gerät ausdrücklich nicht ist. Der Beitrag Du rauchst noch? Zeit für ein Upgrade deines Rituals erschien…",
-        "title": "Tu fumes encore ? Il est temps de mettre à jour ton rituel",
-        "excerpt": "Ce qui change techniquement lors de la vaporisation, ce que peut offrir le VEAZY de STORZ & BICKEL, et trois points qui sont explicitement mentionnés comme ne pas étant du matériel. L'article Tu fumes encore ? […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-17T18:06:59.168234+00:00"
-      }
-    },
-    {
-      "id": "b1f741f8e877d434b75b",
-      "title": "Curaleaf Laboratories and PURPLEFARM Announce Manufacturing and Distribution Agreement for the UK Market",
-      "url": "https://businessofcannabis.com/curaleaf-laboratories-and-purplefarm-announce-manufacturing-and-distribution-agreement-for-the-uk-market/",
-      "source": "Business of Cannabis",
-      "sourceFeed": "https://businessofcannabis.com/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-11-17T14:15:40+00:00",
-      "collectedAt": "2026-11-17T18:06:51.788264+00:00",
-      "excerpt": "Curaleaf Laboratories, a UK manufacturer of cannabis-based medicinal products, today announced a partnership with PURPLEFARM to manufacture, package and distribute PURPLEFARM products across the United Kingdom. The…",
-      "topics": [
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Communiqué",
-      "image": "assets/live-1afba5e29ea35b4cfc61.webp",
-      "credit": "Business of Cannabis · image de l’article",
-      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/11/BofC-Main-Images-52.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "77e23fd4632cd5e181a967f7c3fb587906f5a4c116549addac7666726c7edde3",
-        "sourceTitle": "Curaleaf Laboratories and PURPLEFARM Announce Manufacturing and Distribution Agreement for the UK Market",
-        "sourceExcerpt": "Curaleaf Laboratories, a UK manufacturer of cannabis-based medicinal products, today announced a partnership with PURPLEFARM to manufacture, package and distribute PURPLEFARM products across the United Kingdom. The…",
-        "title": "Curaleaf Laboratories et PURPLEFARM annoncent un accord de fabrication et de distribution pour le marché britannique",
-        "excerpt": "Curaleaf Laboratories, un fabricant britannique de médicaments à base de cannabis, a annoncé aujourd'hui un partenariat avec PURPLEFARM pour fabriquer, emballer et distribuer des produits PURPLEFARM à travers le Royaume-Uni […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T18:06:59.168234+00:00"
-      }
-    },
-    {
-      "id": "b6dbc009d8af26642e07",
-      "title": "La plus grande chaîne de pharmacies du Royaume-Uni lance un service de cannabis médical",
-      "url": "https://www.newsweed.fr/boots-royaume-uni-cannabis-medical/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-17T14:11:02+00:00",
-      "collectedAt": "2026-11-17T18:06:51.788264+00:00",
-      "excerpt": "La plus grande chaîne de pharmacies britannique, Boots, fait son entrée sur le marché du cannabis médical avec SureLeaf, un service privé d’ordonnances en ligne. Boots intègre le cannabis médical Le 16 novembre 2026…",
-      "topics": [
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-9d9a3e0735199a25a5fa.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/boots-cannabis-medical.jpg"
-    },
-    {
-      "id": "d7070e607ce079e808e3",
-      "title": "Georgia Companies Launch Medical Marijuana Delivery Via USPS Certified Mail As Federal Agency Refuses To Clarify Stance",
-      "url": "https://www.marijuanamoment.net/georgia-companies-launch-medical-marijuana-delivery-via-usps-certified-mail-as-federal-agency-refuses-to-clarify-stance/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-17T14:00:14+00:00",
-      "collectedAt": "2026-11-17T18:06:51.788264+00:00",
-      "excerpt": "Two Georgia-based companies are teaming up on a new effort to deliver medical marijuana directly to patients under newly enacted state rules—and they plan to use U.S. Postal Service (USPS) certified mail for the…",
-      "topics": [
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-f4d97985b0ad651a64e1.png",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/usps-postal-service-marijuana-cannabis-1024x614.png",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "ea7d28440c256aeb97b801a21dfb125d54e65cbd9a8a8afdfc0b8a4bdfa80abc",
-        "sourceTitle": "Georgia Companies Launch Medical Marijuana Delivery Via USPS Certified Mail As Federal Agency Refuses To Clarify Stance",
-        "sourceExcerpt": "Two Georgia-based companies are teaming up on a new effort to deliver medical marijuana directly to patients under newly enacted state rules—and they plan to use U.S. Postal Service (USPS) certified mail for the…",
-        "title": "Georgia Companies lance la livraison de marijuana médicale par courrier certifié USPS alors que l'agence fédérale refuse de clarifier la position",
-        "excerpt": "Deux entreprises basées en Géorgie s'associent sur un nouvel effort pour livrer de la marijuana médicale directement aux patients en vertu des règles de l'État nouvellement promulguées - et ils prévoient d'utiliser les États-Unis […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T18:06:59.168234+00:00"
-      }
-    },
-    {
-      "id": "de868ed14090fa89996a",
-      "title": "Veterans Groups Push Congress To Regulate Hemp THC Products Instead Of Banning Them",
-      "url": "https://www.marijuanamoment.net/veterans-groups-push-congress-to-regulate-hemp-thc-products-instead-of-banning-them/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-17T12:59:23+00:00",
-      "collectedAt": "2026-11-17T13:18:44.286755+00:00",
-      "excerpt": "A coalition of organizations representing military veterans is pushing Congress to call off a currently scheduled federal ban on hemp THC products that’s set to take effect next month and replace it with a policy that…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-3deab65b940210eed367.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517248_1920-e1541068407515.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "801dd513ebdd4a5064b288895c5fe5d316f0dbfeb11e31f21918ce78d70ca3ac",
-        "sourceTitle": "Veterans Groups Push Congress To Regulate Hemp THC Products Instead Of Banning Them",
-        "sourceExcerpt": "A coalition of organizations representing military veterans is pushing Congress to call off a currently scheduled federal ban on hemp THC products that’s set to take effect next month and replace it with a policy that…",
-        "title": "Des groupes d'anciens combattants poussent le Congrès à réglementer les produits à base de chanvre THC au lieu de les interdire",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T13:18:48.992837+00:00"
-      }
-    },
-    {
-      "id": "0b3824925659b9319222",
-      "title": "The Best Chance To Keep Hemp THC Products Legal Is By Attaching Provisions To A Larger Bill, GOP Congressman Says",
-      "url": "https://www.marijuanamoment.net/the-best-chance-to-keep-hemp-thc-products-legal-is-by-attaching-provisions-to-a-larger-bill-gop-congressman-says/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-17T12:41:11+00:00",
-      "collectedAt": "2026-11-17T13:18:44.286755+00:00",
-      "excerpt": "A key Republican lawmaker is floating the idea of keeping hemp THC products federally legal by attaching language to a must-pass spending bill. “The best opportunity, in my opinion, is to get this on a bill that is…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-d0a353c0dd44be64c442.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/03/Grow_Max-Jackson_0112.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "8fcec5bcbd3263ed81348c7c8e59ba3a0b9603627de10d267feca1f4e69d6191",
-        "sourceTitle": "The Best Chance To Keep Hemp THC Products Legal Is By Attaching Provisions To A Larger Bill, GOP Congressman Says",
-        "sourceExcerpt": "A key Republican lawmaker is floating the idea of keeping hemp THC products federally legal by attaching language to a must-pass spending bill. “The best opportunity, in my opinion, is to get this on a bill that is…",
-        "title": "La meilleure chance de garder les produits à base de chanvre THC légaux est d’attacher des dispositions à un projet de loi plus important, selon un membre du Congrès du GOP",
-        "excerpt": "Un législateur républicain clé fait flotter l’idée de garder les produits de chanvre THC légaux au niveau fédéral en attachant un libellé à un projet de loi de dépenses incontournable […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T13:18:48.992837+00:00"
-      }
-    },
-    {
-      "id": "e92af463fb6685c04d2a",
-      "title": "Schumer vs. Van Hollen on cannabis (Newsletter: November 17, 2026)",
-      "url": "https://www.marijuanamoment.net/schumer-vs-van-hollen-on-cannabis-newsletter-november-17-2026/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-17T11:12:19+00:00",
-      "collectedAt": "2026-11-17T13:18:44.286755+00:00",
-      "excerpt": "WI will “definitely” legalize; Top PA senator: Marijuana not a priority; VA cannabis law tweaks; State officials org on DEA rescheduling confusion Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-fe0c81f79fbe10176871.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/Wild-Creek-Visit_Max-Jackson_ILCE-7RM3_0014.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "ec8a4f90bbd8f690047f81295f1f117ac4a6bc142a2365384a357949cfb87562",
-        "sourceTitle": "Schumer vs. Van Hollen on cannabis (Newsletter: November 17, 2026)",
-        "sourceExcerpt": "WI will “definitely” legalize; Top PA senator: Marijuana not a priority; VA cannabis law tweaks; State officials org on DEA rescheduling confusion Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
-        "title": "Schumer vs. Van Hollen sur le cannabis (Newsletter: 17 novembre 2026)",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T13:18:48.992837+00:00"
-      }
-    },
-    {
-      "id": "9da82dba57fcb04ccfb3",
-      "title": "54 von 67 Stimmen: Warum die Midterms die US-Legalisierung nicht bringen",
-      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/us-midterms-2026-cannabis-legalisierung-veto-schedule-iii/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-17T11:00:00+00:00",
-      "collectedAt": "2026-11-17T13:18:44.286755+00:00",
-      "excerpt": "Die Demokraten haben bei den US-Zwischenwahlen beide Kammern des Kongresses gewonnen, und in der Branche wird das als Rückenwind für die Legalisierung gelesen. Die Rechnung geht so nicht auf. Der Hebel, der in den USA…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-5617ac98139dc32d787e.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-ai-83986-featured-us-kapitol-kuppel-im-gegenlicht.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "3b864462e5434a0b0f4bd14bc6536a7a1366fe369c823ba386d94d4a40768425",
-        "sourceTitle": "54 von 67 Stimmen: Warum die Midterms die US-Legalisierung nicht bringen",
-        "sourceExcerpt": "Die Demokraten haben bei den US-Zwischenwahlen beide Kammern des Kongresses gewonnen, und in der Branche wird das als Rückenwind für die Legalisierung gelesen. Die Rechnung geht so nicht auf. Der Hebel, der in den USA…",
-        "title": "54 sur 67 voix : Pourquoi les élections intermédiaires n'ont pas abouti à la légalisation des États-Unis",
-        "excerpt": "Les démocrates ont remporté les deux chambres du Congrès lors des élections intermédiaires aux États-Unis, et dans l'industrie, cela est interprété comme un soutien à la légalisation. La comptabilité ne tient pas […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-17T13:18:48.992837+00:00"
-      }
-    },
-    {
-      "id": "84692eb3f9b0ff473923",
-      "title": "Cannabis Stocks Today — Monday 16 November 2026: Aurora sits at $4.94",
-      "url": "https://businessofcannabis.com/cannabis-stocks-today-monday-16-november-2026-aurora-sits-at-4-94/",
-      "source": "Business of Cannabis",
-      "sourceFeed": "https://businessofcannabis.com/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-11-17T10:02:18+00:00",
-      "collectedAt": "2026-11-17T13:18:44.286755+00:00",
-      "excerpt": "Cannabis shares start the week on the back foot, with losses reaching Canadian producers and US operators alike. With the US session still in pre-market, 24 of the 35 cannabis-linked tickers tracked by Business of…",
-      "topics": [
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-6cd6c58497e886559024.webp",
-      "credit": "Business of Cannabis · image de l’article",
-      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/02/Cash-Companies-Cannabis-41.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "3c38d68df8fbc4cfee71aa889e9fbc0fc96cc3a32fab77ff2f1dffa7ec601a40",
-        "sourceTitle": "Cannabis Stocks Today — Monday 16 November 2026: Aurora sits at $4.94",
-        "sourceExcerpt": "Cannabis shares start the week on the back foot, with losses reaching Canadian producers and US operators alike. With the US session still in pre-market, 24 of the 35 cannabis-linked tickers tracked by Business of…",
-        "title": "Les stocks de cannabis aujourd'hui lundi 16 novembre 2026: Aurora se trouve à 4,94 $",
-        "excerpt": "Les actions de cannabis commencent la semaine sur le dos, avec des pertes atteignant les producteurs canadiens et les opérateurs américains […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T13:18:48.992837+00:00"
-      }
-    },
-    {
-      "id": "e4eddd9c773f8d6fe75f",
-      "title": "Cannabis médical : toujours pas de décrets, mais bientôt un nouveau rapport",
-      "url": "https://www.newsweed.fr/cannabis-medical-toujours-pas-de-decrets-mais-bientot-un-nouveau-rapport/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-17T09:48:35+00:00",
-      "collectedAt": "2026-11-17T18:06:51.788264+00:00",
-      "excerpt": "Le gouvernement gagne du temps et les patients en perdent. Le Sénat a adopté un amendement au projet de loi de financement de la Sécurité sociale (PLFSS) demandant au gouvernement un rapport sur le déploiement du…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-4829c9c62f866a1c8db7.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/retards-cannabis-medical-france.jpg"
-    },
-    {
-      "id": "2fc08641586ce8b2b35c",
-      "title": "Cannabis Events UK: Dates for Clinicians and Industry in 2026–2027",
-      "url": "https://cannabishealthnews.co.uk/2026/11/17/cannabis-events-uk-dates-for-clinicians-and-industry-in-2026-2027/",
-      "source": "Cannabis Health",
-      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-11-17T09:11:51+00:00",
-      "collectedAt": "2026-11-17T13:18:44.286755+00:00",
-      "excerpt": "Looking for medical cannabis conferences and industry events? Here are the upcoming UK dates, who they’re for and where to book.",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-87b80b27072e6e8aa3db.jpg",
-      "credit": "Cannabis Health · image de l’article",
-      "imageSource": "https://cannabishealthnews.co.uk/wp-content/uploads/2026/11/sincerely-media-dGxOgeXAXm8-unsplash-scaled.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "ab560a129e0688bc6deca419aa40fd48d6879238bd8db3be4798851cb80100a3",
-        "sourceTitle": "Cannabis Events UK: Dates for Clinicians and Industry in 2026–2027",
-        "sourceExcerpt": "Looking for medical cannabis conferences and industry events? Here are the upcoming UK dates, who they’re for and where to book.",
-        "title": "Cannabis Événements Royaume-Uni: Dates pour les cliniciens et l'industrie en 2026-2027",
-        "excerpt": "Vous cherchez des conférences sur le cannabis médical et des événements de l’industrie? Voici les dates à venir au Royaume-Uni, pour qui ils sont et où réserver.",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T13:18:48.992837+00:00"
-      }
-    },
-    {
-      "id": "ad5220982d444e251c30",
-      "title": "Nur 4 Indikationen, keine Blüten: Spanien startet Medizinalcannabis in den Kliniken",
-      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/spanien-medizinalcannabis-startet-in-den-krankenhausapotheken/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-17T07:00:00+00:00",
-      "collectedAt": "2026-11-17T09:17:20.714669+00:00",
-      "excerpt": "Ein Jahr nach dem Beschluss seines Regelwerks kommt Spaniens Medizinalcannabis bei den ersten Patientinnen und Patienten an. Seit Ende Oktober 2026 können Krankenhäuser standardisierte Cannabispräparate bestellen. Die…",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-ad10fa535fe1cfcdfce7.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/10/hm-cannabis-pflanze-in-bluete-unter-kontroll-featured-83427.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "7ea917ec4387fe8a7b93a5ae66f1884f8432b554fd7941340d0a8d460b9485d3",
-        "sourceTitle": "Nur 4 Indikationen, keine Blüten: Spanien startet Medizinalcannabis in den Kliniken",
-        "sourceExcerpt": "Ein Jahr nach dem Beschluss seines Regelwerks kommt Spaniens Medizinalcannabis bei den ersten Patientinnen und Patienten an. Seit Ende Oktober 2026 können Krankenhäuser standardisierte Cannabispräparate bestellen. Die…",
-        "title": "Seulement 4 indications, pas de fleurs : l'Espagne lance le cannabis médical dans les hôpitaux",
-        "excerpt": "Un an après l'adoption de son cadre réglementaire, le cannabis médical en Espagne arrive auprès des premiers patients. À partir de fin octobre 2026, les hôpitaux pourront commander des préparations standardisées de cannabis […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-17T09:17:27.385127+00:00"
-      }
-    },
-    {
-      "id": "7acee5e742f18c1875b0",
-      "title": "Analysis of Virginia Cannabis Market Estimates $1.05B Annual Sales",
-      "url": "https://ganjapreneur.com/analysis-of-virginia-cannabis-market-estimates-1-05b-annual-sales/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-17T06:18:00+00:00",
-      "collectedAt": "2026-11-17T09:17:20.714669+00:00",
-      "excerpt": "Virginia has published its first analysis of its adult-use cannabis market and licensing ahead of the July 1, 2027 market launch. The report, conducted by Cannabis Public Policy Consulting, suggests the commonwealth’s…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-a20854befabcda516f96.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/michigan-price-drop.jpeg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "acbeaccabc3a827461567d6554d6225f104b30d9241d7b69476dfb4db22d5a8e",
-        "sourceTitle": "Analysis of Virginia Cannabis Market Estimates $1.05B Annual Sales",
-        "sourceExcerpt": "Virginia has published its first analysis of its adult-use cannabis market and licensing ahead of the July 1, 2027 market launch. The report, conducted by Cannabis Public Policy Consulting, suggests the commonwealth’s…",
-        "title": "Analyse du marché du cannabis de Virginie estime à 1,05 milliard de dollars les ventes annuelles",
-        "excerpt": "Virginia a publié sa première analyse de son marché du cannabis pour adultes et de ses licences avant le lancement du marché le 1er juillet 2027 […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T09:17:27.385127+00:00"
-      }
-    },
-    {
-      "id": "0f1d466c16958778d59d",
-      "title": "Massachusetts Regulators Advance New Draft Cannabis Testing Regulations",
-      "url": "https://ganjapreneur.com/massachusetts-regulators-advance-new-draft-cannabis-testing-regulations/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-17T06:17:29+00:00",
-      "collectedAt": "2026-11-17T09:17:20.714669+00:00",
-      "excerpt": "The Massachusetts Cannabis Control Commission (CCC) has advanced new draft cannabis testing regulations which the agency said are designed to modernize testing requirements, reduce variability, and strengthen public…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-62a618861d0e4f716f5c.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/testing-lab-lawsuit.jpeg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "7f37416feb92f32186539edf6d298c856f3957b54cd92c2cfc7be733d7a7e96b",
-        "sourceTitle": "Massachusetts Regulators Advance New Draft Cannabis Testing Regulations",
-        "sourceExcerpt": "The Massachusetts Cannabis Control Commission (CCC) has advanced new draft cannabis testing regulations which the agency said are designed to modernize testing requirements, reduce variability, and strengthen public…",
-        "title": "Les régulateurs du Massachusetts avancent un nouveau projet de règlement sur les tests de cannabis",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T09:17:27.385127+00:00"
-      }
-    },
-    {
-      "id": "6701bd866b1a7c052745",
-      "title": "Employees at Sweet Flower Cannabis Dispensary in Los Angeles Authorize Unfair Labor Practices Strike",
-      "url": "https://ganjapreneur.com/employees-at-sweet-flower-cannabis-dispensary-in-los-angeles-authorize-unfair-labor-practices-strike/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-17T06:17:19+00:00",
-      "collectedAt": "2026-11-17T09:17:20.714669+00:00",
-      "excerpt": "Employees at Sweet Flower Cannabis Dispensary in Los Angeles, California, last week authorized an unfair labor practice strike after what they describe as unfair labor practices by the company during contract…",
-      "topics": [
-        "Lois & société",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-6beae63ee070caf013f1.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/11/arkansas-prices.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "725b55605075fd04624d42c0df63ed9747aab8268f45fd3db6dabb88ea5308bb",
-        "sourceTitle": "Employees at Sweet Flower Cannabis Dispensary in Los Angeles Authorize Unfair Labor Practices Strike",
-        "sourceExcerpt": "Employees at Sweet Flower Cannabis Dispensary in Los Angeles, California, last week authorized an unfair labor practice strike after what they describe as unfair labor practices by the company during contract…",
-        "title": "Les employés du dispensaire de cannabis Sweet Flower à Los Angeles autorisent une grève des pratiques déloyales de travail",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-17T09:17:27.385127+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13536,9 +13451,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 345,
-    "eligible": 345,
+    "available": 343,
+    "eligible": 343,
     "status": "ok",
-    "updatedAt": "2026-12-16T23:26:29.499493+00:00"
+    "updatedAt": "2026-12-17T15:07:24.998212+00:00"
   }
 }
