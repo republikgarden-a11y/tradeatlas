@@ -1,27 +1,51 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-16T19:00:09Z",
-  "last_success": "2026-12-16T19:00:09Z",
+  "checked_at": "2026-12-17T15:13:07Z",
+  "last_success": "2026-12-17T15:13:07Z",
   "topics_checked": 4,
   "successful_topics": 4,
   "new_items": 4,
   "errors": [],
   "articles": [
     {
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnhkYjViUTlreEhfaFplVk1fYV9Md2ROaVZoMXlEZ01xeFJfYzA1bmxsUVZCM0EyVGNqNk84bTFFVnhCQ2o5YTlJbW9TM1BxSFZfNHh3VDVscGw5T0VKeVdFQU9JZURIY01nQ3lQRjBnSDF4VkhYS3BxOGxQazU1QUxhNlc3ejVxc1pZYVBqYTI5SlcwblhmWkg2QXBYVTJO?oc=5",
-      "title": "UK street artist Banksy claims latest mural in Wales - France 24",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wSU1SOWFYMU9SRW8xUjRKN3BIWUR2eDNDeC1sMlFtbVNxZHVhdC1neFVZaDg5WjJCRTF4OEVlbGM1dER6SDdEcTVxdUVobk1VS3FjWVNEeWI2YmlKUjVXTkkxUS14WWZ2XzBBZktZODVYdHF4ZGZN?oc=5",
+      "title": "Boveda Increasing Some Prices for 2027 - halfwheel",
+      "topic": "Fabricants & marques suivis",
+      "domain": "halfwheel",
+      "published_at": "2026-12-17T13:14:46Z",
+      "first_seen": "2026-12-17T15:13:07Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdFBOMlBoWURHdS1URnQyZlcyS0t6ak1KaWFVcjY4OUpfRF8wVkFSOVBnWmcxbGJIVnZhUXpMb0pZOGczT3ZjWF8xMkFKOHFXRzF2SDJHelN3djlMUnN4MHRoSnpLTXJKX1VHa3V1MjNYNU9YNWFYTlpTZGxMcmFTTE8za0JJU2wyWlZWTzNfUkJZWmRLT0lLbU0wZHRCeUFodjFWQS16T1Q1aVZkSHIwM2NvcmhPQjdhUUFDMUZmUXlZXzZnMnBHRjhCNUw5X2tfZUdqYUJfRQ?oc=5",
+      "title": "The image, depicting a yellow hot air balloon with a smiley face on it crashing into two electricity pylons, appeared on the side of a mobile phone and smoking accessories store called Power Up. | via ANC 24/7 Link to the full story in the comments section. - ",
       "topic": "Vape & accessoires",
-      "domain": "France 24",
-      "published_at": "2026-12-16T16:57:33Z",
-      "first_seen": "2026-12-16T19:00:09Z"
+      "domain": "Facebook",
+      "published_at": "2026-12-17T07:33:03Z",
+      "first_seen": "2026-12-17T15:13:07Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVJaeGFwdkRUVC1CREk4MTdVdGhmak1teWxWektVRlF6Z2hMT09VTFZNcnUzY1EyMTluYkZNcF9mdzNJSGdVTzdRZHNNWjJWLXZJWE5iMGZmUVBvSDJhNkczc3FKOWJqZDk1bnIzc0FGQ3Z6b1hiVUlqOUNjdU9Qcjh4ZnlwOXRyeEZzR3duQVVid2U2T0Jsa0toNHRZbm9iYjdPUtIBpAFBVV95cUxNUVJaeGFwdkRUVC1CREk4MTdVdGhmak1teWxWektVRlF6Z2hMT09VTFZNcnUzY1EyMTluYkZNcF9mdzNJSGdVTzdRZHNNWjJWLXZJWE5iMGZmUVBvSDJhNkczc3FKOWJqZDk1bnIzc0FGQ3Z6b1hiVUlqOUNjdU9Qcjh4ZnlwOXRyeEZzR3duQVVid2U2T0Jsa0toNHRZbm9iYjdPUg?oc=5",
+      "title": "UK: Banksy confirms new mural on the side of a shop in Wales - Africanews",
+      "topic": "Vape & accessoires",
+      "domain": "Africanews",
+      "published_at": "2026-12-16T21:47:01Z",
+      "first_seen": "2026-12-17T15:13:07Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekJrRDlvTDBMSXlySGhKSUMxaUhuNWtNeVdycEswQnhOTlJoUUJDUTQ5SmJRQnZlZ2JBMkprYk51ZjlBZjVVS0JGRGVLQXVYTGtGaU0yOThOOThwY0F2cEtKVnhaZE82OUpkQWNiVksyNTJHdDJOZ2JTOHZpNEo1LVB5N2NNTTdhSkVLLUx5cXN6aGZqZGNhdUp3NzB5Nlk?oc=5",
       "title": "Charlotte’s Web warns US hemp restrictions will cut off access to full-spectrum CBD - Nutraceutical Business Review",
       "topic": "Packaging & chanvre",
       "domain": "Nutraceutical Business Review",
-      "published_at": "2026-12-16T16:14:44Z",
+      "published_at": "2026-12-16T20:38:06Z",
+      "first_seen": "2026-12-16T19:00:09Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnhkYjViUTlreEhfaFplVk1fYV9Md2ROaVZoMXlEZ01xeFJfYzA1bmxsUVZCM0EyVGNqNk84bTFFVnhCQ2o5YTlJbW9TM1BxSFZfNHh3VDVscGw5T0VKeVdFQU9JZURIY01nQ3lQRjBnSDF4VkhYS3BxOGxQazU1QUxhNlc3ejVxc1pZYVBqYTI5SlcwblhmWkg2QXBYVTJO?oc=5",
+      "title": "UK street artist Banksy claims latest mural in Wales - France 24",
+      "topic": "Vape & accessoires",
+      "domain": "France 24",
+      "published_at": "2026-12-16T16:57:33Z",
       "first_seen": "2026-12-16T19:00:09Z"
     },
     {
@@ -39,6 +63,14 @@
       "domain": "Rediff.com",
       "published_at": "2026-12-16T12:38:33Z",
       "first_seen": "2026-12-16T19:00:09Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXNBcVMzWURlbmtRZmRveXRkanZpbjFZVXMxMnphQ2taLVBRMW1CU3dlTTE0bzZyQkV3RkVkV25SRUcwMFBqZS1ycGJTZTRCWFFidkVUSEFRMjdMeXJ1bzdJYzF3UkQ5OG1qY25wZzQxUkZ4RXJlamlQVVpSd1RyQ2J5VkIta3FUTTlQNXQzV05qUENWM19oaQ?oc=5",
+      "title": "Canapa by Paxiom gives cannabis packaging a lift - Canadian Packaging",
+      "topic": "Packaging & chanvre",
+      "domain": "Canadian Packaging",
+      "published_at": "2026-12-15T20:11:20Z",
+      "first_seen": "2026-12-17T15:13:07Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YMzY1N0dpQ1lnV2VkMXQtTy1vbURmOWJBeUhTNXp4X3RJMlZHU2tqb1Y0X2RXNzd6VW13clhwNzd6aEU5UVdsSVJHR0Jxd0xrS2hCSWNTMFdqSDFvOFdsQkVfWk9EaFpCVzF4YQ?oc=5",
@@ -934,38 +966,6 @@
       "topic": "Fabricants & marques suivis",
       "domain": "Cigar Coop",
       "published_at": "2026-11-13T16:17:32Z",
-      "first_seen": "2026-11-14T09:09:49Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80MkxDTGN6X0VYak5MS21IbVFCQUZaLUxpTkU2R1phN3BNblM5OVpyV0tfM29RZXFfUExKaTdoVUFmZUFyVnZLYVBWVnlEcHA0TW1xVlA1RGRVcFV5dDdsWWFBX0FxWWtXZzVFVklKYjZpbF8yNjNMTA?oc=5",
-      "title": "Boveda Introduces New 100 Count Humidor - Cigar Journal",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Cigar Journal",
-      "published_at": "2026-11-13T15:28:12Z",
-      "first_seen": "2026-11-14T09:09:49Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ibGRZVjZRSG9DX3NtSlluTDFUZXpxeTVKOGZMZVRkZUViTDhCeVFKZEFaYXlsTUFZWXlNZlRYWlJmcURKUFhiMV9lZkZ5b2FpTkNCRnpkZ3ZtcEc4UTZ1YjNuTVYzZlozSjI0?oc=5",
-      "title": "Boveda Adds 100-Count Humidor - halfwheel",
-      "topic": "Fabricants & marques suivis",
-      "domain": "halfwheel",
-      "published_at": "2026-11-13T15:22:43Z",
-      "first_seen": "2026-11-14T09:09:49Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd09nWC1jQnZXWnRJcXBEMzZFVGVTX09EZzE0UWRUMkpwZTVjZ2M1dDNzbF9KVmlJMVJtYUZyQkJ6R01STWtxcEVaVzVrWFRiYVpSa1hvYlNib0JmZER1Z1A5Y0ZadWN6QjVUMHJEU1VzRnpWdVZLLXBkX3pfYWN1U1pmTkZHRy16OXpPbnZYaVJfZGNzeE40bkl4dGo4Szg?oc=5",
-      "title": "Republic Technologies Announces 2026 AGSM Results - Crypto Reporter",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Crypto Reporter",
-      "published_at": "2026-11-13T15:18:05Z",
-      "first_seen": "2026-11-20T09:24:19Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94X1VVVWdYR1gzM0xsMDZNT2xNaWozdTVoZnNYOEFjczJpM191Z0tBRXpacE9XbV9ZVDJWLVRmMnRFUlQxQlBHVmxwdDVJcUdlWFgwRFhMcm9ueEV4eGpQU19DNDl2bWlHWVlJ?oc=5",
-      "title": "Weed Supermarket Simulator Review - gamecritix.co.uk",
-      "topic": "Vape & accessoires",
-      "domain": "gamecritix.co.uk",
-      "published_at": "2026-11-13T13:50:37Z",
       "first_seen": "2026-11-14T09:09:49Z"
     }
   ]
