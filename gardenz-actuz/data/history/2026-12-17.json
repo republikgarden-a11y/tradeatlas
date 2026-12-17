@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-17T15:07:16.532327+00:00",
-  "lastSuccess": "2026-12-17T15:07:16.532327+00:00",
+  "attemptedAt": "2026-12-17T17:55:27.690539+00:00",
+  "lastSuccess": "2026-12-17T17:55:27.690539+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,237 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
+      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
+      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
+      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
+      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
+      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
+      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
+      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-17T15:07:16.532327+00:00"
+      "checkedAt": "2026-12-17T17:55:27.690539+00:00"
     }
   ],
   "items": [
+    {
+      "id": "3c68001a4312d862d4e5",
+      "title": "Florida Hemp Businesses Sue State Agriculture Officials Over Plan To Enforce Federal THC Product Ban",
+      "url": "https://www.marijuanamoment.net/florida-hemp-businesses-sue-state-agriculture-officials-over-plan-to-enforce-federal-thc-product-ban/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T16:38:03+00:00",
+      "collectedAt": "2026-12-17T17:55:27.690539+00:00",
+      "excerpt": "Hemp businesses are suing the Florida agriculture department over its plan to enforce a newly enacted federal ban on hemp THC products, arguing that regulators have no authority to apply a standard that state lawmakers…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-41c0e2964a814ada9de9.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/05/kimzy-nanney-1562047-unsplash-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "c665506439f72b72c1f34caf763b0cafbc4529712bfd519bbd2137a9f1ba0cb6",
+        "sourceTitle": "Florida Hemp Businesses Sue State Agriculture Officials Over Plan To Enforce Federal THC Product Ban",
+        "sourceExcerpt": "Hemp businesses are suing the Florida agriculture department over its plan to enforce a newly enacted federal ban on hemp THC products, arguing that regulators have no authority to apply a standard that state lawmakers…",
+        "title": "Les entreprises de chanvre de Floride poursuivent les responsables de l'agriculture de l'État pour un plan visant à faire respecter l'interdiction fédérale des produits à base de THC",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T17:55:41.664900+00:00"
+      }
+    },
+    {
+      "id": "a6de5c39b56ad0302265",
+      "title": "US Intoxicating Hemp Ban Hits $30bn Industry, but Enforcement Remains on Hold",
+      "url": "https://businessofcannabis.com/us-intoxicating-hemp-ban/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T16:29:55+00:00",
+      "collectedAt": "2026-12-17T17:55:27.690539+00:00",
+      "excerpt": "The newly enforced ban could wipe out more than 225,000 jobs, alongside 70% of businesses operating in the sector.",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1b4e7d7be2c0b795c3ce.jpg",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/334e925c-5fe5-4ff2-88e0-9364ed6fb3ff/mxrrs03h-elsa-olofsson-20_vWnLXEII-unsplash.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d4e3ec9653e18d3191af3aeba253cd5d50dbb89115f9c4ce3aaf203584a1d697",
+        "sourceTitle": "US Intoxicating Hemp Ban Hits $30bn Industry, but Enforcement Remains on Hold",
+        "sourceExcerpt": "The newly enforced ban could wipe out more than 225,000 jobs, alongside 70% of businesses operating in the sector.",
+        "title": "L'interdiction du chanvre aux États-Unis atteint 30 milliards de dollars, mais l'application de la loi reste en suspens",
+        "excerpt": "La nouvelle interdiction pourrait supprimer plus de 225 000 emplois, aux côtés de 70% des entreprises opérant dans le secteur.",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T17:55:41.664900+00:00"
+      }
+    },
+    {
+      "id": "168781f0518dac7f778c",
+      "title": "Cannabis Stocks Today — Thursday 17 December 2026: IM Cannabis trades above $0.50",
+      "url": "https://businessofcannabis.com/cannabis-stocks-today-thursday-17-december-2026-im-cannabis-trades-above-0-50/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T16:08:47+00:00",
+      "collectedAt": "2026-12-17T17:55:27.690539+00:00",
+      "excerpt": "Business of Cannabis finds cannabis stocks modestly higher early in Thursday's US session, about 15 minutes after the opening bell in New York. Over-the-counter quotes often lag by a trading day, so…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6cd6c58497e886559024.png",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/bedf243a-8a0b-4798-b03d-db8796efdc67/mx7o6nhw-Cash-Companies-Cannabis-41.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a955efbdc343863d347cd1ee685b43eff99b5efeb912111c12e0b7404d6a8848",
+        "sourceTitle": "Cannabis Stocks Today — Thursday 17 December 2026: IM Cannabis trades above $0.50",
+        "sourceExcerpt": "Business of Cannabis finds cannabis stocks modestly higher early in Thursday's US session, about 15 minutes after the opening bell in New York. Over-the-counter quotes often lag by a trading day, so…",
+        "title": "Les stocks de cannabis aujourd'hui Jeudi 17 Décembre 2026: IM Cannabis se négocie au-dessus de 0,50 $",
+        "excerpt": "Business of Cannabis estime que les stocks de cannabis sont légèrement plus élevés au début de la session américaine de jeudi, environ 15 minutes après la cloche d'ouverture à New York […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T17:55:41.664900+00:00"
+      }
+    },
+    {
+      "id": "894d577bab45e1c8b22c",
+      "title": "New North Carolina House Speaker Wants Marijuana Industry Open To All Farmers, Saying Legalization Bill Could Come Next Summer",
+      "url": "https://www.marijuanamoment.net/new-north-carolina-house-speaker-wants-marijuana-industry-open-to-all-farmers-saying-legalization-bill-could-come-next-summer/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T16:08:41+00:00",
+      "collectedAt": "2026-12-17T17:55:27.690539+00:00",
+      "excerpt": "“We want good actors in that space. We want our folks to have an opportunity to take advantage of something that’s a great natural resource for North Carolina.” By Clayton Henkel, NC Newsline Loren Kent is looking for a…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "",
+      "credit": "",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f1ebeeb54042d5a2acb8eb764cd424c59514e2835253c65dde7708cdffe28ec1",
+        "sourceTitle": "New North Carolina House Speaker Wants Marijuana Industry Open To All Farmers, Saying Legalization Bill Could Come Next Summer",
+        "sourceExcerpt": "“We want good actors in that space. We want our folks to have an opportunity to take advantage of something that’s a great natural resource for North Carolina.” By Clayton Henkel, NC Newsline Loren Kent is looking for a…",
+        "title": "Le nouveau président de la Chambre des représentants de la Caroline du Nord veut que l'industrie de la marijuana soit ouverte à tous les agriculteurs, affirmant que le projet de loi sur la légalisation pourrait venir l'été prochain",
+        "excerpt": "« Nous voulons de bons acteurs dans cet espace. Nous voulons que nos gens aient l’occasion de profiter de quelque chose qui est une excellente ressource naturelle pour la Caroline du Nord. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T17:55:41.664900+00:00"
+      }
+    },
+    {
+      "id": "4c25cb352453add20edd",
+      "title": "Michigan Lawmakers Pass Bill To Create Marijuana Testing Reference Lab",
+      "url": "https://www.marijuanamoment.net/michigan-lawmakers-pass-bill-to-create-marijuana-testing-reference-lab/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-17T15:21:56+00:00",
+      "collectedAt": "2026-12-17T17:55:27.690539+00:00",
+      "excerpt": "The state facility “will allow us to go in and audit the test results of the private labs.” By Ben Solis, Michigan Advance The Michigan Legislature passed a bill, Senate Bill 704, which will allow the Michigan Cannabis…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-838fcd03676081096b32.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2021/01/marijuana-scale-lab-test-e1610659399215.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "315ebbfa5d271ba89c1d17db54bf3c5ba6597d099d9c1c5e08cbc4b2759e93b0",
+        "sourceTitle": "Michigan Lawmakers Pass Bill To Create Marijuana Testing Reference Lab",
+        "sourceExcerpt": "The state facility “will allow us to go in and audit the test results of the private labs.” By Ben Solis, Michigan Advance The Michigan Legislature passed a bill, Senate Bill 704, which will allow the Michigan Cannabis…",
+        "title": "Les législateurs du Michigan adoptent un projet de loi pour créer un laboratoire de référence pour les tests de marijuana",
+        "excerpt": "L’installation de l’État « nous permettra d’aller vérifier les résultats des tests des laboratoires privés » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-17T17:55:41.664900+00:00"
+      }
+    },
     {
       "id": "dc3381d2de1a08858a17",
       "title": "Legalizing Marijuana Doesn’t Increase Asthma Diagnoses But Is Tied To Fewer Prescriptions For Drugs To It, Federally Funded Study Shows",
@@ -1079,9 +1250,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 27,
-    "eligible": 27,
+    "available": 32,
+    "eligible": 32,
     "status": "ok",
-    "updatedAt": "2026-12-17T15:07:24.998212+00:00"
+    "updatedAt": "2026-12-17T17:55:41.664900+00:00"
   }
 }
