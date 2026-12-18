@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-18T15:02:36.914864+00:00",
-  "lastSuccess": "2026-12-18T15:02:36.914864+00:00",
+  "attemptedAt": "2026-12-18T17:43:18.806579+00:00",
+  "lastSuccess": "2026-12-18T17:43:18.806579+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,222 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-18T15:02:36.914864+00:00"
+      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-18T15:02:36.914864+00:00"
+      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-18T15:02:36.914864+00:00"
+      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-18T15:02:36.914864+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-18T15:02:36.914864+00:00"
+      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-18T15:02:36.914864+00:00"
+      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-18T15:02:36.914864+00:00"
+      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-18T15:02:36.914864+00:00"
+      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-18T15:02:36.914864+00:00"
+      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
     }
   ],
   "items": [
+    {
+      "id": "f5c115226cb41d287e08",
+      "title": "South Carolina Health Officials Dispute Senator’s Claim That State Law Requires Medical Marijuana Action Following Federal Rescheduling",
+      "url": "https://www.marijuanamoment.net/south-carolina-health-officials-dispute-senators-claim-that-state-law-requires-medical-marijuana-action-following-federal-rescheduling/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T17:17:11+00:00",
+      "collectedAt": "2026-12-18T17:43:18.806579+00:00",
+      "excerpt": "South Carolina health officials are telling a GOP senator that they have “a different interpretation” of their legal responsibilities when it comes to whether state law requires them to provide medical marijuana access…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-260059c95603a75ac833.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/16043513285_47926157fa_k.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "5afc61b258e087bada8f3af4de18a223c702b9d9c2cfa3a2cfc148c964f7bcea",
+        "sourceTitle": "South Carolina Health Officials Dispute Senator’s Claim That State Law Requires Medical Marijuana Action Following Federal Rescheduling",
+        "sourceExcerpt": "South Carolina health officials are telling a GOP senator that they have “a different interpretation” of their legal responsibilities when it comes to whether state law requires them to provide medical marijuana access…",
+        "title": "Les responsables de la santé de la Caroline du Sud contestent l'affirmation du sénateur selon laquelle la loi de l'État exige une action médicale contre la marijuana à la suite d'un rééchelonnement fédéral",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-18T17:43:32.388161+00:00"
+      }
+    },
+    {
+      "id": "f320677ea094a9f68466",
+      "title": "Survey: 94% of Patients Using Medical Cannabis for Chronic Pain Experience Relief",
+      "url": "https://ganjapreneur.com/survey-94-of-patients-using-medical-cannabis-for-chronic-pain-experience-relief/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T16:26:22+00:00",
+      "collectedAt": "2026-12-18T17:43:18.806579+00:00",
+      "excerpt": "A recent study in the journal Cannabis, which is supported by the Research Society on Marijuana (RSMJ), found that medical cannabis patients who primarily use cannabis to treat chronic pain feel overwhelmingly that the…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a51113549bfa06924353.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/chronicpain.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9ab3a49e3b002c56584e5b0e691fcf4050ba98d7225223c1154068466a250e0c",
+        "sourceTitle": "Survey: 94% of Patients Using Medical Cannabis for Chronic Pain Experience Relief",
+        "sourceExcerpt": "A recent study in the journal Cannabis, which is supported by the Research Society on Marijuana (RSMJ), found that medical cannabis patients who primarily use cannabis to treat chronic pain feel overwhelmingly that the…",
+        "title": "Enquête: 94% des patients utilisant du cannabis médical pour soulager la douleur chronique",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-18T17:43:32.388161+00:00"
+      }
+    },
+    {
+      "id": "ce63334f09e25ce0cb87",
+      "title": "Massachusetts Cannabis Commission Approves Medical and Adult-Use Regulatory Overhaul",
+      "url": "https://ganjapreneur.com/massachusetts-cannabis-commission-approves-medical-and-adult-use-regulatory-overhaul/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T16:26:11+00:00",
+      "collectedAt": "2026-12-18T17:43:18.806579+00:00",
+      "excerpt": "The Massachusetts Cannabis Commission voted 3-0 this week to approve draft cannabis regulations, including new product testing requirements, medical cannabis licensing rules, and commercial marketplace oversight, WWLP…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-195365d04d949225c84e.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/mass-june-sales.jpeg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "638de5d74b40d6466f68a04d179b810ff1ca6aa24119ff3636c1adaebb382e5d",
+        "sourceTitle": "Massachusetts Cannabis Commission Approves Medical and Adult-Use Regulatory Overhaul",
+        "sourceExcerpt": "The Massachusetts Cannabis Commission voted 3-0 this week to approve draft cannabis regulations, including new product testing requirements, medical cannabis licensing rules, and commercial marketplace oversight, WWLP…",
+        "title": "La Commission du cannabis du Massachusetts approuve les révisions réglementaires pour usage médical et adulte",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-18T17:43:32.388161+00:00"
+      }
+    },
+    {
+      "id": "33215a4403adedbf4d62",
+      "title": "CBD et Alzheimer : une étude observe un effet sur trois marqueurs du cerveau",
+      "url": "https://lecannabiste.com/cbd-et-alzheimer-une-etude-observe-un-effet-sur-trois-marqueurs-du-cerveau/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-18T16:17:00+00:00",
+      "collectedAt": "2026-12-18T17:43:18.806579+00:00",
+      "excerpt": "Chez des rats modèles de la maladie d'Alzheimer, le CBD fait baisser une enzyme clé de la mémoire et remonter deux protéines des synapses, selon une étude publiée le 16 décembre.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4bd348d6de984f5f5c6b.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/featured-2.webp"
+    },
+    {
+      "id": "b16008328c5522158a6c",
+      "title": "Senate Sends Farm Bill Changing Hemp Crop Rules To Trump’s Desk—But It Has A Drafting Error Undermining Grower Protections",
+      "url": "https://www.marijuanamoment.net/senate-sends-farm-bill-changing-hemp-crop-rules-to-trumps-desk-but-it-has-a-drafting-error-undermining-grower-protections/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T15:52:56+00:00",
+      "collectedAt": "2026-12-18T17:43:18.806579+00:00",
+      "excerpt": "The U.S. Senate has passed large-scale agricultural legislation that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp, a development that comes days after the enactment of a…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d94ba026f848afc8ed93.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/11/Grow_Max-Jackson_0109.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "483f224187c874686e55cd04f6d6a0868a289d035fca2ce0a487ea2010eabe68",
+        "sourceTitle": "Senate Sends Farm Bill Changing Hemp Crop Rules To Trump’s Desk—But It Has A Drafting Error Undermining Grower Protections",
+        "sourceExcerpt": "The U.S. Senate has passed large-scale agricultural legislation that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp, a development that comes days after the enactment of a…",
+        "title": "Le Sénat envoie un projet de loi agricole modifiant les règles de culture du chanvre au bureau de Trump, mais il a une erreur de rédaction qui mine les protections des producteurs",
+        "excerpt": "Les États-Unis […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-18T17:43:32.388161+00:00"
+      }
+    },
     {
       "id": "67b40127b84e10f09fa8",
       "title": "Cannabis auf Kassenrezept: G-BA passt die Arzneimittel-Richtlinie an, Stellungnahmen bis 4. Januar",
@@ -13254,125 +13410,6 @@
       "image": "assets/live-9f90c0ef324364749d26.webp",
       "credit": "Le Cannabiste · image de l’article",
       "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/featured-7.webp"
-    },
-    {
-      "id": "275433c1eb21b8544cd1",
-      "title": "Houston City Council Officially Makes Marijuana A Low Priority For Police After Voters Approve Ballot Measure",
-      "url": "https://www.marijuanamoment.net/houston-city-council-officially-makes-marijuana-a-low-priority-for-police-after-voters-approve-ballot-measure/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-18T17:27:46+00:00",
-      "collectedAt": "2026-11-18T18:00:23.485855+00:00",
-      "excerpt": "Local officials in Houston, Texas have officially amended the city charter to make misdemeanor marijuana possession the “lowest possible enforcement priority” for local police after voters approved the reform on the…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-ab701a68557a21a3303d.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/01/Stock-13.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "bbc43e4f37d3b24c5cc7612212a71760b85eebae78f1de7a5a7c1e16a90b0feb",
-        "sourceTitle": "Houston City Council Officially Makes Marijuana A Low Priority For Police After Voters Approve Ballot Measure",
-        "sourceExcerpt": "Local officials in Houston, Texas have officially amended the city charter to make misdemeanor marijuana possession the “lowest possible enforcement priority” for local police after voters approved the reform on the…",
-        "title": "Le conseil municipal de Houston fait officiellement de la marijuana une faible priorité pour la police après que les électeurs aient approuvé la mesure des bulletins de vote",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-18T18:00:30.091427+00:00"
-      }
-    },
-    {
-      "id": "2b274387bbdd5833be08",
-      "title": "La Suède va mettre fin au remboursement du cannabis médical",
-      "url": "https://www.newsweed.fr/suede-fin-remboursement-cannabis-medical/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-18T16:30:28+00:00",
-      "collectedAt": "2026-11-18T18:00:23.485855+00:00",
-      "excerpt": "Des milliers de patients en Suède pourraient devoir faire face à des factures mensuelles pouvant atteindre 10 000 SEK (900 €) pour des traitements à base de cannabis médical à compter du 1er décembre 2026, suite à une…",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-9670e889599ab5a84e6b.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/suede-remboursement-cannabis-medical.jpg"
-    },
-    {
-      "id": "a30ff2e28600dc3d6a43",
-      "title": "Top Oklahoma GOP Senator Files Bill To Protect Medical Marijuana Patients’ Gun Rights",
-      "url": "https://www.marijuanamoment.net/top-oklahoma-gop-senator-files-bill-to-protect-medical-marijuana-patients-gun-rights/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-18T16:26:41+00:00",
-      "collectedAt": "2026-11-18T18:00:23.485855+00:00",
-      "excerpt": "A top Oklahoma Republican senator has filed a bill for the 2027 session aimed at protecting the gun rights of medical cannabis patients under state law. The new legislation from Senate Majority Floor Leader Julie…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-fa576b940c0c933ddc58.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2021/04/gun-marijuana.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "92d0e44703eb7d80f928e9446a74a7b7b460fcd94d1091df6101b4275ad798c5",
-        "sourceTitle": "Top Oklahoma GOP Senator Files Bill To Protect Medical Marijuana Patients’ Gun Rights",
-        "sourceExcerpt": "A top Oklahoma Republican senator has filed a bill for the 2027 session aimed at protecting the gun rights of medical cannabis patients under state law. The new legislation from Senate Majority Floor Leader Julie…",
-        "title": "Le sénateur républicain de l'Oklahoma dépose un projet de loi pour protéger les droits des patients à la marijuana médicale",
-        "excerpt": "Un sénateur républicain de l’Oklahoma a déposé un projet de loi pour la session de 2027 visant à protéger les droits des patients atteints de cannabis médical en vertu de la loi de l’État […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-18T18:00:30.091427+00:00"
-      }
-    },
-    {
-      "id": "0341148d4633c6b85570",
-      "title": "‘It Is Time’ For Wisconsin To Legalize Marijuana, But It Needs To Be Done ‘The Right Way,’ New Governor Says",
-      "url": "https://www.marijuanamoment.net/it-is-time-for-wisconsin-to-legalize-marijuana-but-it-needs-to-be-done-the-right-way-new-governor-says/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-18T15:21:26+00:00",
-      "collectedAt": "2026-11-18T18:00:23.485855+00:00",
-      "excerpt": "Wisconsin’s incoming governor says he understands that people in his state are “high on passing marijuana legally”—which he supports—but he wants to make sure that lawmakers carefully craft a plan that gets the details…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-96c03ff90d4097e4f183.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/roberto-valdivia-HrRm_V-V0sM-unsplash-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "369da32fc1467d845f5ea124e4c32b850ded7f68bc64b12287389a7ea8a28b0f",
-        "sourceTitle": "‘It Is Time’ For Wisconsin To Legalize Marijuana, But It Needs To Be Done ‘The Right Way,’ New Governor Says",
-        "sourceExcerpt": "Wisconsin’s incoming governor says he understands that people in his state are “high on passing marijuana legally”—which he supports—but he wants to make sure that lawmakers carefully craft a plan that gets the details…",
-        "title": "«Il est temps» pour le Wisconsin de légaliser la marijuana, mais cela doit être fait «de la bonne façon», déclare le nouveau gouverneur",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-18T18:00:30.091427+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13381,9 +13418,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 342,
-    "eligible": 342,
+    "available": 343,
+    "eligible": 343,
     "status": "ok",
-    "updatedAt": "2026-12-18T15:02:47.677680+00:00"
+    "updatedAt": "2026-12-18T17:43:32.388161+00:00"
   }
 }
