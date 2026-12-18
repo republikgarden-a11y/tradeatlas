@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-18T17:43:18.806579+00:00",
-  "lastSuccess": "2026-12-18T17:43:18.806579+00:00",
+  "attemptedAt": "2026-12-18T21:08:19.802572+00:00",
+  "lastSuccess": "2026-12-18T21:08:19.802572+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,201 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
+      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
+      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
+      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
+      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
+      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
+      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
+      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-18T17:43:18.806579+00:00"
+      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
     }
   ],
   "items": [
+    {
+      "id": "bab2fb2bc65986fc1ea2",
+      "title": "Trump Administration Expands Medicare Hemp Program To Include State-Licensed Medical Marijuana Products",
+      "url": "https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T20:12:26+00:00",
+      "collectedAt": "2026-12-18T21:08:19.802572+00:00",
+      "excerpt": "Federal health officials are expanding a Trump administration program that covers certain hemp products under Medicare to also include state-licensed medical marijuana next year—while requiring that hemp products meet a…",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e80de9426acfc556c975.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-17.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "faf7d8169649e6d7a8ff715ef1478547c2fb29924ede7fe82752d24724af8903",
+        "sourceTitle": "Trump Administration Expands Medicare Hemp Program To Include State-Licensed Medical Marijuana Products",
+        "sourceExcerpt": "Federal health officials are expanding a Trump administration program that covers certain hemp products under Medicare to also include state-licensed medical marijuana next year—while requiring that hemp products meet a…",
+        "title": "L'administration Trump étend le programme de chanvre Medicare pour inclure des produits de marijuana médicale sous licence d'État",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-18T21:08:22.374723+00:00"
+      }
+    },
+    {
+      "id": "228ce69b91bb17bc979d",
+      "title": "IRS Issues Marijuana Tax Guidance Under Rescheduling, Giving Medical Businesses Relief For All Of 2026 But Not Past Years",
+      "url": "https://www.marijuanamoment.net/irs-issues-marijuana-tax-guidance-under-rescheduling-giving-medical-businesses-relief-for-all-of-2026-but-not-past-years/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T19:44:25+00:00",
+      "collectedAt": "2026-12-18T21:08:19.802572+00:00",
+      "excerpt": "Federal tax officials have issued long-awaited guidance letting medical marijuana businesses take ordinary deductions for their full 2026 tax year under the Trump administration’s partial rescheduling of cannabis—but…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-2cc28792e5ed959284fe.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Money-3.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "b4c00254f1c62726d6e3f21aa0a2bcf1012b49bd590551a12aea73827e3d55f6",
+        "sourceTitle": "IRS Issues Marijuana Tax Guidance Under Rescheduling, Giving Medical Businesses Relief For All Of 2026 But Not Past Years",
+        "sourceExcerpt": "Federal tax officials have issued long-awaited guidance letting medical marijuana businesses take ordinary deductions for their full 2026 tax year under the Trump administration’s partial rescheduling of cannabis—but…",
+        "title": "L'IRS publie des directives fiscales sur la marijuana en cours de rééchelonnement, donnant aux entreprises médicales un allègement pour 2026, mais pas les années précédentes",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-18T21:08:22.374723+00:00"
+      }
+    },
+    {
+      "id": "5c8927360545473539fe",
+      "title": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I",
+      "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T18:28:04+00:00",
+      "collectedAt": "2026-12-18T21:08:19.802572+00:00",
+      "excerpt": "A Drug Enforcement Administration (DEA) judge is recommending that non-medical marijuana remain a Schedule I substance under federal law—rejecting the Trump administration’s proposal to move it to Schedule III, which…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3deab65b940210eed367.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517248_1920-e1541068407515.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "84c384ddf3c18d1ba2c46a9e9805497c55e7822e8cda6ace7da76d30368f99e7",
+        "sourceTitle": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I",
+        "sourceExcerpt": "A Drug Enforcement Administration (DEA) judge is recommending that non-medical marijuana remain a Schedule I substance under federal law—rejecting the Trump administration’s proposal to move it to Schedule III, which…",
+        "title": "Un juge de la DEA rejette la proposition de l'administration Trump de reporter la marijuana non médicale, affirmant qu'elle devrait rester dans l'annexe I",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-18T21:08:22.374723+00:00"
+      }
+    },
+    {
+      "id": "be5ad676906a399f07a2",
+      "title": "Texas Bill Would Expand Medical Marijuana Program By Legalizing Smokable Flower And Letting Patients Get It For Any Condition",
+      "url": "https://www.marijuanamoment.net/texas-bill-would-expand-medical-marijuana-program-by-legalizing-smokable-flower-and-letting-patients-get-it-for-any-condition/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T17:48:35+00:00",
+      "collectedAt": "2026-12-18T21:08:19.802572+00:00",
+      "excerpt": "A Texas Democratic lawmaker has filed a bill to dramatically expand the state’s limited medical marijuana program—letting doctors recommend cannabis for any condition, legalizing smokable flower and protecting patients’…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-466d7cff9129f6bd2958.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/05/texas-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4418a21924d637d9ad752e83c0a922d4b359e4fa18b38648ffc59b702da5a4e1",
+        "sourceTitle": "Texas Bill Would Expand Medical Marijuana Program By Legalizing Smokable Flower And Letting Patients Get It For Any Condition",
+        "sourceExcerpt": "A Texas Democratic lawmaker has filed a bill to dramatically expand the state’s limited medical marijuana program—letting doctors recommend cannabis for any condition, legalizing smokable flower and protecting patients’…",
+        "title": "Le projet de loi du Texas étendrait le programme de marijuana médicale en légalisant la fleur fumable et en permettant aux patients de l'obtenir pour n'importe quelle condition",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-18T21:08:22.374723+00:00"
+      }
+    },
     {
       "id": "f5c115226cb41d287e08",
       "title": "South Carolina Health Officials Dispute Senator’s Claim That State Law Requires Medical Marijuana Action Following Federal Rescheduling",
@@ -13358,58 +13493,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-11-19T09:21:24.384726+00:00"
       }
-    },
-    {
-      "id": "9d0c7bc5a71807dd71af",
-      "title": "Texas Has A ‘Clear Path’ To Legalizing Marijuana In 2027, Advocates Say, Even As Obstacles Remain",
-      "url": "https://www.marijuanamoment.net/texas-has-a-clear-path-to-legalizing-marijuana-in-2027-advocates-say-even-as-obstacles-remain/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-18T18:56:50+00:00",
-      "collectedAt": "2026-11-19T09:21:17.699580+00:00",
-      "excerpt": "“There are Republican senators who believe in cannabis law reform, and it remains to be seen what the environment in the Senate is going to be.” By Stephen Simpson, The Texas Tribune Sarah Todd, director of the Texas…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-fe0c81f79fbe10176871.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/Wild-Creek-Visit_Max-Jackson_ILCE-7RM3_0014.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "142d259588398792cf583187a1bd6e29e021b54171cb3a57619b215672f8dbe4",
-        "sourceTitle": "Texas Has A ‘Clear Path’ To Legalizing Marijuana In 2027, Advocates Say, Even As Obstacles Remain",
-        "sourceExcerpt": "“There are Republican senators who believe in cannabis law reform, and it remains to be seen what the environment in the Senate is going to be.” By Stephen Simpson, The Texas Tribune Sarah Todd, director of the Texas…",
-        "title": "Le Texas a un «chemin clair» pour légaliser la marijuana en 2027, selon les avocats, même si des obstacles subsistent",
-        "excerpt": "« Il y a des sénateurs républicains qui croient en la réforme de la loi sur le cannabis, et il reste à voir ce que sera l’environnement au Sénat. » […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T09:21:24.384726+00:00"
-      }
-    },
-    {
-      "id": "7c4e2c1dde83f16eb60f",
-      "title": "Royaume-Uni : Boots devient la première grande pharmacie de rue à prescrire du cannabis médical",
-      "url": "https://lecannabiste.com/royaume-uni-boots-devient-la-premiere-grande-pharmacie-de-rue-a-prescrire-du-cannabis-medical/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-18T18:47:00+00:00",
-      "collectedAt": "2026-11-19T09:21:17.699580+00:00",
-      "excerpt": "Une grande enseigne de pharmacie britannique ouvre SureLeaf, un service de cannabis médical sur prescription en ligne pour la douleur chronique, l'anxiété et l'insomnie.",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-9f90c0ef324364749d26.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/featured-7.webp"
     }
   ],
   "windowHours": 24,
@@ -13418,9 +13501,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 343,
-    "eligible": 343,
+    "available": 346,
+    "eligible": 346,
     "status": "ok",
-    "updatedAt": "2026-12-18T17:43:32.388161+00:00"
+    "updatedAt": "2026-12-18T21:08:22.374723+00:00"
   }
 }
