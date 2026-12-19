@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-19T17:01:16.589015+00:00",
-  "lastSuccess": "2026-12-19T17:01:16.589015+00:00",
+  "attemptedAt": "2026-12-19T20:14:59.102169+00:00",
+  "lastSuccess": "2026-12-19T20:14:59.102169+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,99 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     }
   ],
   "items": [
+    {
+      "id": "1cbc0e53372efef64404",
+      "title": "Indiana GOP Senator’s Bill Would Move Marijuana To Schedule III Under State Law",
+      "url": "https://www.marijuanamoment.net/indiana-gop-senators-bill-would-move-marijuana-to-schedule-iii-under-state-law/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-19T19:44:53+00:00",
+      "collectedAt": "2026-12-19T20:14:59.102169+00:00",
+      "excerpt": "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-31c2a7d01e94c233916a.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/car-keys-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "7c7f4ca6c9f48b99551553f178267c7190f69936946c0a302e2524af1410c552",
+        "sourceTitle": "Indiana GOP Senator’s Bill Would Move Marijuana To Schedule III Under State Law",
+        "sourceExcerpt": "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because…",
+        "title": "Le projet de loi du sénateur républicain de l'Indiana déplacerait la marijuana à l'annexe III en vertu de la loi de l'État",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-19T20:15:00.871681+00:00"
+      }
+    },
     {
       "id": "f356a3714a5db9311119",
       "title": "Congressman Tells DEA Head To Reschedule Marijuana And Reject Judge’s Recommendation, As Advocates And Industry Also Weigh In",
@@ -657,9 +690,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 16,
-    "eligible": 16,
+    "available": 17,
+    "eligible": 17,
     "status": "ok",
-    "updatedAt": "2026-12-19T17:01:21.619293+00:00"
+    "updatedAt": "2026-12-19T20:15:00.871681+00:00"
   }
 }

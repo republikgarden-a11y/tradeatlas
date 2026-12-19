@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-19T17:01:16.589015+00:00",
-  "lastSuccess": "2026-12-19T17:01:16.589015+00:00",
+  "attemptedAt": "2026-12-19T20:14:59.102169+00:00",
+  "lastSuccess": "2026-12-19T20:14:59.102169+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,99 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
+      "checkedAt": "2026-12-19T20:14:59.102169+00:00"
     }
   ],
   "items": [
+    {
+      "id": "1cbc0e53372efef64404",
+      "title": "Indiana GOP Senator’s Bill Would Move Marijuana To Schedule III Under State Law",
+      "url": "https://www.marijuanamoment.net/indiana-gop-senators-bill-would-move-marijuana-to-schedule-iii-under-state-law/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-19T19:44:53+00:00",
+      "collectedAt": "2026-12-19T20:14:59.102169+00:00",
+      "excerpt": "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-31c2a7d01e94c233916a.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/car-keys-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "7c7f4ca6c9f48b99551553f178267c7190f69936946c0a302e2524af1410c552",
+        "sourceTitle": "Indiana GOP Senator’s Bill Would Move Marijuana To Schedule III Under State Law",
+        "sourceExcerpt": "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because…",
+        "title": "Le projet de loi du sénateur républicain de l'Indiana déplacerait la marijuana à l'annexe III en vertu de la loi de l'État",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-19T20:15:00.871681+00:00"
+      }
+    },
     {
       "id": "f356a3714a5db9311119",
       "title": "Congressman Tells DEA Head To Reschedule Marijuana And Reject Judge’s Recommendation, As Advocates And Industry Also Weigh In",
@@ -13110,74 +13143,6 @@
         "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
         "translatedAt": "2026-11-20T09:16:57.423208+00:00"
       }
-    },
-    {
-      "id": "c4c5233cf5db5a19845e",
-      "title": "Pennsylvania Should Legalize Marijuana Under New Democratic Control, Philadelphia City Council Resolution Says",
-      "url": "https://www.marijuanamoment.net/pennsylvania-should-legalize-marijuana-under-new-democratic-control-philadelphia-city-council-resolution-says/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-19T18:15:55+00:00",
-      "collectedAt": "2026-11-20T09:16:52.992370+00:00",
-      "excerpt": "Local officials in Pennsylvania’s most populous city are calling on state lawmakers to pass a bill to legalize marijuana now that Democrats have full control of the legislature. “Over the past decade, repeated efforts…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-9677e072b4ea68ccfff5.jpg",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-sky-scaled.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "12feb545b0c02b0344018f6e1221044fa129debbed727e8233ae362bbf02b00e",
-        "sourceTitle": "Pennsylvania Should Legalize Marijuana Under New Democratic Control, Philadelphia City Council Resolution Says",
-        "sourceExcerpt": "Local officials in Pennsylvania’s most populous city are calling on state lawmakers to pass a bill to legalize marijuana now that Democrats have full control of the legislature. “Over the past decade, repeated efforts…",
-        "title": "La Pennsylvanie devrait légaliser la marijuana sous un nouveau contrôle démocratique, selon une résolution du conseil municipal de Philadelphie",
-        "excerpt": "Les responsables locaux de la ville la plus peuplée de Pennsylvanie appellent les législateurs de l’État à adopter un projet de loi visant à légaliser la marijuana maintenant que les démocrates ont le contrôle total de la législature […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-20T09:16:57.423208+00:00"
-      }
-    },
-    {
-      "id": "76c0e00e6f591f56e879",
-      "title": "Texas Lawmakers Should Not Miss The Chance To Modernize The State’s Cannabis Laws In 2027 (Op-Ed)",
-      "url": "https://www.marijuanamoment.net/texas-lawmakers-should-not-miss-the-chance-to-modernize-the-states-cannabis-laws-in-2027-op-ed/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-19T17:23:59+00:00",
-      "collectedAt": "2026-11-19T18:00:15.008014+00:00",
-      "excerpt": "“Texas has a unique opportunity to show the rest of the nation how to unite medical cannabis, adult-use legalization and consumable hemp under one safe and smart regulatory roof.” By Adam Smith, Marijuana Policy Project…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "Chanvre"
-      ],
-      "kind": "Opinion",
-      "image": "assets/live-466d7cff9129f6bd2958.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/05/texas-marijuana.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "df99034721bc22abef2c68a9b216dbd2d16852dd40f36404ca5bd6421a2e6314",
-        "sourceTitle": "Texas Lawmakers Should Not Miss The Chance To Modernize The State’s Cannabis Laws In 2027 (Op-Ed)",
-        "sourceExcerpt": "“Texas has a unique opportunity to show the rest of the nation how to unite medical cannabis, adult-use legalization and consumable hemp under one safe and smart regulatory roof.” By Adam Smith, Marijuana Policy Project…",
-        "title": "Les législateurs du Texas ne devraient pas manquer l’occasion de moderniser les lois sur le cannabis de l’État en 2027",
-        "excerpt": "« Le Texas a une occasion unique de montrer au reste du pays comment unir le cannabis médical, la légalisation à usage adulte et le chanvre consommable sous un même toit réglementaire sûr et intelligent. » […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T18:00:22.256007+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13186,9 +13151,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 338,
-    "eligible": 338,
+    "available": 337,
+    "eligible": 337,
     "status": "ok",
-    "updatedAt": "2026-12-19T17:01:21.619293+00:00"
+    "updatedAt": "2026-12-19T20:15:00.871681+00:00"
   }
 }
