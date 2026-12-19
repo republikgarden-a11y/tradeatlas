@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-18T21:08:19.802572+00:00",
-  "lastSuccess": "2026-12-18T21:08:19.802572+00:00",
+  "attemptedAt": "2026-12-19T14:14:07.609441+00:00",
+  "lastSuccess": "2026-12-19T14:14:07.609441+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,287 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
+      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
+      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
+      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
+      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
+      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
+      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-18T21:08:19.802572+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
     }
   ],
   "items": [
+    {
+      "id": "183c0cf42decc9786cf0",
+      "title": "Zwei Bundesländer, vier Bescheide: der Alltag einer Anbauvereinigung zwischen Brandenburg und Berlin",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/anbauvereinigung-brandenburg-berlin-alltag-interview/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-19T14:00:00+00:00",
+      "collectedAt": "2026-12-19T14:14:07.609441+00:00",
+      "excerpt": "Anbau in Brandenburg, Weitergabe in Berlin: Der Vorstand des 420Dream e.V. beschreibt Erlaubnisverfahren, Transportanzeigen, einen Weitergabetag und die Vorgaben, die im Alltag am meisten Zeit kosten. Der Beitrag Zwei…",
+      "topics": [
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5289efd153e7c6d135b1.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/420dream-weitergabestelle-hauptbahnhof-aufmacher.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "e75b6f2c91bdb952212d6e1ff2c78e25f1e1e2c0d3d0a1387d6bc873d2e2b58f",
+        "sourceTitle": "Zwei Bundesländer, vier Bescheide: der Alltag einer Anbauvereinigung zwischen Brandenburg und Berlin",
+        "sourceExcerpt": "Anbau in Brandenburg, Weitergabe in Berlin: Der Vorstand des 420Dream e.V. beschreibt Erlaubnisverfahren, Transportanzeigen, einen Weitergabetag und die Vorgaben, die im Alltag am meisten Zeit kosten. Der Beitrag Zwei…",
+        "title": "Deux Länder, quatre sanctions : la vie quotidienne d'une association de culture entre Brandebourg et Berlin",
+        "excerpt": "Culture en Brandebourg, distribution à Berlin : le conseil d'administration du 420Dream e.V. décrit les procédures d'autorisation, les annonces de transport, une journée de distribution et les exigences qui occupent le plus de temps dans la vie quotidienne […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-19T14:14:14.071458+00:00"
+      }
+    },
+    {
+      "id": "d16ff12c4b7a51825996",
+      "title": "Cannabis aux États-Unis : un juge maintient le récréatif en annexe I, la Bourse plonge",
+      "url": "https://lecannabiste.com/cannabis-aux-etats-unis-un-juge-maintient-le-recreatif-en-annexe-i-la-bourse-plonge/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-19T11:41:00+00:00",
+      "collectedAt": "2026-12-19T14:14:07.609441+00:00",
+      "excerpt": "Le juge en chef de la DEA recommande de laisser le cannabis récréatif en annexe I et rejette la reclassification en annexe III. Les actions du secteur dévissent, mais la Maison-Blanche veut passer outre.",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7879d89a51c0fd9bee05.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/featured-4.webp"
+    },
+    {
+      "id": "6a86a5a94245e84428ee",
+      "title": "Sechs-Monats-Frist gestrichen: Der Fertigarzneimittel-Vorrang gilt nur noch bei zugelassener Indikation",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/sechs-monats-frist-gestrichen-der-fertigarzneimittel-vorrang-gilt-nur-noch-bei-zugelassener-indikation/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-19T10:00:00+00:00",
+      "collectedAt": "2026-12-19T14:14:07.609441+00:00",
+      "excerpt": "Seit dem 18. Dezember 2026 gilt eine neue Fassung von Paragraf 31 Absatz 6 SGB V. Der Satz, der den Vorrang der Fertigarzneimittel regelt, ist ausgetauscht worden, und darin stecken zwei Änderungen. Die starre Frist von…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-afa5ae516be115013cc1.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2021/07/fallback_image.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "6cf45ea8b3f63670b40ea6973780a5a8867cce677ba61fdd51c1374d5d96f60f",
+        "sourceTitle": "Sechs-Monats-Frist gestrichen: Der Fertigarzneimittel-Vorrang gilt nur noch bei zugelassener Indikation",
+        "sourceExcerpt": "Seit dem 18. Dezember 2026 gilt eine neue Fassung von Paragraf 31 Absatz 6 SGB V. Der Satz, der den Vorrang der Fertigarzneimittel regelt, ist ausgetauscht worden, und darin stecken zwei Änderungen. Die starre Frist von…",
+        "title": "Période de six mois annulée : le privilège des médicaments fabriqués en série ne s'applique désormais qu'en cas d'indication autorisée",
+        "excerpt": "À partir du 18 décembre 2026, une nouvelle version du paragraphe 31, alinéa 6, du SGB V entre en vigueur. L'alinéa qui réglemente le privilège des médicaments fabriqués en série a été modifié, et contient désormais deux modifications […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-19T14:14:14.071458+00:00"
+      }
+    },
+    {
+      "id": "18d582abab9aca332920",
+      "title": "Pink Guava F1 Fast Version von Sweet Seeds: ausgewogener Wuchs und tropisches Aroma",
+      "url": "https://www.hanf-magazin.com/growing/strains/sweet-seeds-pink-guava-f1-fast-version-sortenprofil/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-19T07:00:00+00:00",
+      "collectedAt": "2026-12-19T14:14:07.609441+00:00",
+      "excerpt": "Ausgeglichene Genetik, luftiger Wuchs und ein tropisches Aroma ohne Skunk-Note: die Anbaudaten der Pink Guava F1 Fast Version. Der Beitrag Pink Guava F1 Fast Version von Sweet Seeds: ausgewogener Wuchs und tropisches…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-aa4232693a544aa8767d.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/sweet-seeds-pink-guava-sortenportraet.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "401c9dbb897447feb91c437229a613bb1b62e6d6cf7483f9f18f78ea29a15ced",
+        "sourceTitle": "Pink Guava F1 Fast Version von Sweet Seeds: ausgewogener Wuchs und tropisches Aroma",
+        "sourceExcerpt": "Ausgeglichene Genetik, luftiger Wuchs und ein tropisches Aroma ohne Skunk-Note: die Anbaudaten der Pink Guava F1 Fast Version. Der Beitrag Pink Guava F1 Fast Version von Sweet Seeds: ausgewogener Wuchs und tropisches…",
+        "title": "Pink Guava F1 Fast Version de Sweet Seeds : croissance équilibrée et arôme tropical",
+        "excerpt": "Génétique équilibrée, croissance légère et arôme tropical sans note de skunk : les données de culture de la Pink Guava F1 Fast Version […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-19T14:14:14.071458+00:00"
+      }
+    },
+    {
+      "id": "334a57cd417a7890de73",
+      "title": "Trump’s Position On Cannabis Is ‘Abundantly Clear,’ White House Says As DEA Judge Recommends Keeping Non-Medical Marijuana In Schedule I",
+      "url": "https://www.marijuanamoment.net/trumps-position-on-cannabis-is-abundantly-clear-white-house-says-as-dea-judge-recommends-keeping-non-medical-marijuana-in-schedule-i/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-19T02:53:24+00:00",
+      "collectedAt": "2026-12-19T14:14:07.609441+00:00",
+      "excerpt": "The White House says President Donald Trump has made his position on hemp and marijuana “abundantly clear”—but it isn’t directly addressing a Drug Enforcement Administration (DEA) judge’s recommendation that non-medical…",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d890e1cdbe056bcdba92.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2024/03/white-house-marijuana-1.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9bfbc42ebc5b72a6fca39d40ba72894cdbbd56712dad1ab3647e38c162ff8ec9",
+        "sourceTitle": "Trump’s Position On Cannabis Is ‘Abundantly Clear,’ White House Says As DEA Judge Recommends Keeping Non-Medical Marijuana In Schedule I",
+        "sourceExcerpt": "The White House says President Donald Trump has made his position on hemp and marijuana “abundantly clear”—but it isn’t directly addressing a Drug Enforcement Administration (DEA) judge’s recommendation that non-medical…",
+        "title": "La position de Trump sur le cannabis est «abondamment claire», déclare la Maison Blanche alors que le juge de la DEA recommande de maintenir la marijuana non médicale dans l’annexe I",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-19T14:14:14.071458+00:00"
+      }
+    },
+    {
+      "id": "777dcc870ac09104118b",
+      "title": "Federal Appeals Court Agrees To Fast-Track Medical Marijuana Companies’ Lawsuit Over DEA Supply Chain Restrictions",
+      "url": "https://www.marijuanamoment.net/federal-appeals-court-agrees-to-fast-track-medical-marijuana-companies-lawsuit-over-dea-supply-chain-restrictions/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T22:22:43+00:00",
+      "collectedAt": "2026-12-19T14:14:07.609441+00:00",
+      "excerpt": "A federal appeals court has agreed to fast-track medical marijuana companies’ lawsuit challenging Drug Enforcement Administration (DEA) supply chain restrictions under the Trump administration’s cannabis rescheduling…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a6f5e12bd8e18999a2b1.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/marijuana-legislation-bill-leaf-gavel.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "aa90d3c8f6f327ab8f6745fe8f4d7610579f5ae31e61aa1d4e3d89c33544722d",
+        "sourceTitle": "Federal Appeals Court Agrees To Fast-Track Medical Marijuana Companies’ Lawsuit Over DEA Supply Chain Restrictions",
+        "sourceExcerpt": "A federal appeals court has agreed to fast-track medical marijuana companies’ lawsuit challenging Drug Enforcement Administration (DEA) supply chain restrictions under the Trump administration’s cannabis rescheduling…",
+        "title": "La Cour d'appel fédérale accepte d'accélérer le procès des compagnies de marijuana médicale contre les restrictions de la chaîne d'approvisionnement de la DEA",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-19T14:14:14.071458+00:00"
+      }
+    },
+    {
+      "id": "30305e3921e98f07107b",
+      "title": "DEA Judge Rejects HHS Recommendation To Reclassify Botanical Cannabis to Schedule III",
+      "url": "https://norml.org/blog/2026/12/18/dea-judge-rejects-hhs-recommendation-to-reclassify-botanical-cannabis-to-schedule-iii/",
+      "source": "NORML",
+      "sourceFeed": "https://norml.org/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-18T21:26:20+00:00",
+      "collectedAt": "2026-12-19T14:14:07.609441+00:00",
+      "excerpt": "\"Judge Julius' opinion was reached on a record from which the consumers of marijuana were excluded. A proceeding that hears only one side of a question will rarely answer it in any other way.\"",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-8db6151c5b88c21d154e.png",
+      "credit": "NORML · image de l’article",
+      "imageSource": "https://norml.org/wp-content/uploads/2024/08/marijuana-rescheduling.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f407f43a34a0592886010a8d84f3a1223f5468c80a1be1753b3d5a37588a69e9",
+        "sourceTitle": "DEA Judge Rejects HHS Recommendation To Reclassify Botanical Cannabis to Schedule III",
+        "sourceExcerpt": "\"Judge Julius' opinion was reached on a record from which the consumers of marijuana were excluded. A proceeding that hears only one side of a question will rarely answer it in any other way.\"",
+        "title": "Le juge de la DEA rejette la recommandation du HHS de reclasser le cannabis botanique à l’annexe III",
+        "excerpt": "\"L'avis du juge Julius a été obtenu sur un dossier dont les consommateurs de marijuana ont été exclus. Une procédure qui n'entend qu'un côté d'une question y répondra rarement d'une autre manière.\"",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-19T14:14:14.071458+00:00"
+      }
+    },
     {
       "id": "bab2fb2bc65986fc1ea2",
       "title": "Trump Administration Expands Medicare Hemp Program To Include State-Licensed Medical Marijuana Products",
@@ -80,7 +301,7 @@
       "region": "Monde",
       "publishedAt": "2026-12-18T20:12:26+00:00",
       "collectedAt": "2026-12-18T21:08:19.802572+00:00",
-      "excerpt": "Federal health officials are expanding a Trump administration program that covers certain hemp products under Medicare to also include state-licensed medical marijuana next year—while requiring that hemp products meet a…",
+      "excerpt": "UPDATE: Since this story was published, CMS removed language from its webpage saying that the program would be expanded on to include state licensed medical marijuana products. It now describes the initiative as…",
       "topics": [
         "Santé & recherche",
         "Chanvre"
@@ -92,16 +313,16 @@
       "translation": {
         "targetLanguage": "fr",
         "sourceLanguage": "en",
-        "sourceHash": "faf7d8169649e6d7a8ff715ef1478547c2fb29924ede7fe82752d24724af8903",
+        "sourceHash": "2221db5b6b683ac649da7387979b9e68d57260fbffc20392e8ccd6bce572d310",
         "sourceTitle": "Trump Administration Expands Medicare Hemp Program To Include State-Licensed Medical Marijuana Products",
-        "sourceExcerpt": "Federal health officials are expanding a Trump administration program that covers certain hemp products under Medicare to also include state-licensed medical marijuana next year—while requiring that hemp products meet a…",
+        "sourceExcerpt": "UPDATE: Since this story was published, CMS removed language from its webpage saying that the program would be expanded on to include state licensed medical marijuana products. It now describes the initiative as…",
         "title": "L'administration Trump étend le programme de chanvre Medicare pour inclure des produits de marijuana médicale sous licence d'État",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerpt": "MISE À JOUR: Depuis que cette histoire a été publiée, CMS a supprimé le libellé de sa page Web disant que le programme serait élargi pour inclure les produits de marijuana médicale sous licence de l'État […]",
         "excerptPolicy": "complete-sentences-v1",
         "engine": "OPUS-MT · Helsinki-NLP",
         "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-18T21:08:22.374723+00:00"
+        "translatedAt": "2026-12-19T14:14:14.071458+00:00"
       }
     },
     {
@@ -13146,353 +13367,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-11-19T18:00:22.256007+00:00"
       }
-    },
-    {
-      "id": "fe5659409224097320fb",
-      "title": "La Finlande veut légaliser le cannabis sur le modèle allemand",
-      "url": "https://www.newsweed.fr/finlande-legaliser-cannabis-modele-allemand/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-19T13:00:17+00:00",
-      "collectedAt": "2026-11-19T18:00:15.008014+00:00",
-      "excerpt": "Après le rejet par le Parlement finlandais, en février 2026, d’une initiative citoyenne visant à légaliser le cannabis, les partisans de la réforme reviennent à la charge avec une stratégie différente. Plutôt que de…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-be4e9adfc4c013d0adbd.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/projet-legalisation-cannabis-finlande.jpg"
-    },
-    {
-      "id": "2849688eb2c313607d9d",
-      "title": "Senate Panel Wants To Keep Blocking DC From Legal Marijuana Sales, While Pushing Feds To Continue Cannabis Drug Testing Under Rescheduling",
-      "url": "https://www.marijuanamoment.net/senate-panel-wants-to-keep-blocking-dc-from-legal-marijuana-sales-while-pushing-feds-to-continue-cannabis-drug-testing-under-rescheduling/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-19T12:37:30+00:00",
-      "collectedAt": "2026-11-19T13:27:37.313156+00:00",
-      "excerpt": "A key U.S. Senate committee has released spending bills and attached reports that would keep blocking local officials in Washington, D.C. from legalizing recreational marijuana sales and direct federal officials to…",
-      "topics": [
-        "Lois & société",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-402c91116619d8ee6365.jpg",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-leaf-scaled.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "66957493779baf59614fa6d3636b83e3ced59346d011065b2d8cffe473121e45",
-        "sourceTitle": "Senate Panel Wants To Keep Blocking DC From Legal Marijuana Sales, While Pushing Feds To Continue Cannabis Drug Testing Under Rescheduling",
-        "sourceExcerpt": "A key U.S. Senate committee has released spending bills and attached reports that would keep blocking local officials in Washington, D.C. from legalizing recreational marijuana sales and direct federal officials to…",
-        "title": "Le comité sénatorial veut empêcher DC de vendre légalement de la marijuana, tout en poussant les autorités fédérales à poursuivre les tests de dépistage de drogues du cannabis sous reprogrammation",
-        "excerpt": "Un comité clé du Sénat américain a publié des projets de loi de dépenses et des rapports ci-joints qui continueraient à bloquer les responsables locaux à Washington, DC […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T13:27:40.901799+00:00"
-      }
-    },
-    {
-      "id": "3e7ed21d4125ee916b93",
-      "title": "Cannabis Health Symposium London: Complete Session Guide — Who’s Speaking and Why it Matters",
-      "url": "https://cannabishealthnews.co.uk/2026/11/19/cannabis-health-symposium-london-complete-session-guide/",
-      "source": "Cannabis Health",
-      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-11-19T12:21:31+00:00",
-      "collectedAt": "2026-11-19T13:27:37.313156+00:00",
-      "excerpt": "Everything you need to know about the Cannabis Health Symposium in London next week.",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-9c0623b362296e076180.webp",
-      "credit": "Cannabis Health · image de l’article",
-      "imageSource": "https://cannabishealthnews.co.uk/wp-content/uploads/2026/11/london-hero-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "8ef934e8a7944ef69ca46d78bb969e031975f921ecefd0acc76a2cdc21c78d86",
-        "sourceTitle": "Cannabis Health Symposium London: Complete Session Guide — Who’s Speaking and Why it Matters",
-        "sourceExcerpt": "Everything you need to know about the Cannabis Health Symposium in London next week.",
-        "title": "Symposium sur la santé du cannabis à Londres : Guide complet de la séance Qui parle et pourquoi c’est important",
-        "excerpt": "Tout ce que vous devez savoir sur le symposium sur la santé du cannabis à Londres la semaine prochaine.",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T13:27:40.901799+00:00"
-      }
-    },
-    {
-      "id": "8f930eea681604221038",
-      "title": "Pakistan moves toward commercial hemp as regulators tackle delays in licensing",
-      "url": "https://hemptoday.net/pakistan-moves-toward-commercial-hemp-as-regulators-tackle-delays-in-licensing/",
-      "source": "HempToday",
-      "sourceFeed": "https://hemptoday.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-19T11:22:56+00:00",
-      "collectedAt": "2026-11-19T13:27:37.313156+00:00",
-      "excerpt": "Pakistan has taken another step toward commercial industrial hemp production by streamlining licensing procedures, but the move comes six years after the government first opened the door to the crop, […]",
-      "topics": [
-        "Lois & société",
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-111137a057fe38a3fea0.jpg",
-      "credit": "HempToday · image de l’article",
-      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/11/Saleem-Mandviwalla-tight-1000x635-1.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "b402e29f2a3d79cffc53bedfa44245f0c872b0f9176ef291a056a4f71276cafa",
-        "sourceTitle": "Pakistan moves toward commercial hemp as regulators tackle delays in licensing",
-        "sourceExcerpt": "Pakistan has taken another step toward commercial industrial hemp production by streamlining licensing procedures, but the move comes six years after the government first opened the door to the crop, […]",
-        "title": "Le Pakistan se tourne vers le chanvre commercial alors que les régulateurs s'attaquent aux retards dans l'octroi de licences",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T13:27:40.901799+00:00"
-      }
-    },
-    {
-      "id": "2c4043a3796621325c6e",
-      "title": "Hemp debate could upend federal funding legislation (Newsletter: November 19, 2026)",
-      "url": "https://www.marijuanamoment.net/hemp-debate-could-upend-federal-funding-legislation-newsletter-november-19-2026/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-19T11:12:01+00:00",
-      "collectedAt": "2026-11-19T13:27:37.313156+00:00",
-      "excerpt": "USPS: Medical marijuana “nonmailable”; New WI gov talks marijuana plans; OK medical cannabis & gun rights bill; Houston marijuana policy Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-a813c13c95cd77a615a2.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/11/Grow_Max-Jackson_0119.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "a828dce501a96d851758b1e4e8ba4b3ed69541c1e0aa9d364d9204ea53f0b8ca",
-        "sourceTitle": "Hemp debate could upend federal funding legislation (Newsletter: November 19, 2026)",
-        "sourceExcerpt": "USPS: Medical marijuana “nonmailable”; New WI gov talks marijuana plans; OK medical cannabis & gun rights bill; Houston marijuana policy Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
-        "title": "Le débat sur le chanvre pourrait bouleverser la législation fédérale sur le financement (Newsletter: 19 novembre 2026)",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T13:27:40.901799+00:00"
-      }
-    },
-    {
-      "id": "45bdb885e6d8076a5a45",
-      "title": "THC issu du chanvre : les sénateurs américains se déchirent sur l’interdiction",
-      "url": "https://www.newsweed.fr/thc-issu-chanvre-senateurs-americains-interdiction/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-19T10:12:46+00:00",
-      "collectedAt": "2026-11-19T13:27:37.313156+00:00",
-      "excerpt": "Une nouvelle proposition bipartisane cherche à assurer un avenir aux produits à base de THC issu du chanvre aux États-Unis , à quelques semaines seulement de l’entrée en vigueur des restrictions fédérales. Alors que…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-6ceefd4f5344333a4f99.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/thc-chanvre-etats-unis.jpg"
-    },
-    {
-      "id": "fdaf62f4a102752ef1fa",
-      "title": "6,00, 5,95 oder 4,50 Euro: Drei Preise für dasselbe Gramm Medizinalcannabis",
-      "url": "https://www.hanf-magazin.com/wirtschaft/drei-preise-fuer-dasselbe-gramm-medizinalcannabis-marktzahlen-2026/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-19T07:00:00+00:00",
-      "collectedAt": "2026-11-19T09:21:17.699580+00:00",
-      "excerpt": "Sechs Euro, 5,95 Euro oder 4,50 Euro: Für den Preis eines Gramms Medizinalcannabis kursieren derzeit drei Zahlen, und keine davon ist falsch. Sie messen nur drei verschiedene Dinge. Neue Marktdaten erklären, warum die…",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-4660b8310854d194a4eb.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-getrocknete-cannabisblueten-auf-holzflaech-featured-83983.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "ef5653ff2e61812d3cc6f00b835f29b92d95120a6c5f8bcea47f49c0da914cf7",
-        "sourceTitle": "6,00, 5,95 oder 4,50 Euro: Drei Preise für dasselbe Gramm Medizinalcannabis",
-        "sourceExcerpt": "Sechs Euro, 5,95 Euro oder 4,50 Euro: Für den Preis eines Gramms Medizinalcannabis kursieren derzeit drei Zahlen, und keine davon ist falsch. Sie messen nur drei verschiedene Dinge. Neue Marktdaten erklären, warum die…",
-        "title": "6,00 €, 5,95 € ou 4,50 € : Trois prix pour le même gramme de cannabis médical",
-        "excerpt": "Six euros, 5,95 euros ou 4,50 euros : Pour le prix d'un gramme de cannabis médical, trois chiffres circulent actuellement, et aucun d'entre eux n'est faux. Ils mesurent simplement trois choses différentes […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-19T09:21:24.384726+00:00"
-      }
-    },
-    {
-      "id": "a242844a0d6f538c3fea",
-      "title": "Federal Bill Aims to Establish Hemp Regulations as Ban Looms",
-      "url": "https://ganjapreneur.com/federal-bill-aims-to-establish-hemp-regulations-as-ban-looms/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-19T06:51:28+00:00",
-      "collectedAt": "2026-11-19T09:21:17.699580+00:00",
-      "excerpt": "Senators Tim Sheehy (R-MT) and Amy Klobuchar (D-MN) on Tuesday introduced the Hemp Guardrails Act, which would establish federal regulations for hemp-derived consumer products. The bipartisan proposal would prohibit the…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-4f77e8fd22278961e48f.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/dea-lawsuit.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "7e8e857d02e49c0518e5b7b4eb8da3e19e761895f461ba999bc23f75e395b017",
-        "sourceTitle": "Federal Bill Aims to Establish Hemp Regulations as Ban Looms",
-        "sourceExcerpt": "Senators Tim Sheehy (R-MT) and Amy Klobuchar (D-MN) on Tuesday introduced the Hemp Guardrails Act, which would establish federal regulations for hemp-derived consumer products. The bipartisan proposal would prohibit the…",
-        "title": "Un projet de loi fédéral vise à établir un règlement sur le chanvre comme loi d'interdiction",
-        "excerpt": "Les sénateurs Tim Sheehy (R-MT) et Amy Klobuchar (D-MN) ont présenté mardi la Loi sur les garde-corps en chanvre, qui établirait des règlements fédéraux pour les produits de consommation dérivés du chanvre […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T09:21:24.384726+00:00"
-      }
-    },
-    {
-      "id": "01af4711805ee2ff04f7",
-      "title": "Massachusetts to Allow Drive-Thru Sales at Cannabis Dispensaries",
-      "url": "https://ganjapreneur.com/massachusetts-to-allow-drive-thru-sales-at-cannabis-dispensaries/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-19T06:51:03+00:00",
-      "collectedAt": "2026-11-19T09:21:17.699580+00:00",
-      "excerpt": "The Massachusetts Cannabis Control Commission (CCC) on Tuesday voted unanimously to allow cannabis dispensaries to operate drive-thrus, WCVB 5 reports. Businesses must submit their plans for review and regulatory…",
-      "topics": [
-        "Lois & société",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-aa3c9d6083165001f96c.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/drivingsunset.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "a2424874888beb15a09672659d49fa60952ef134cd0a63dcfcabbb47f41af569",
-        "sourceTitle": "Massachusetts to Allow Drive-Thru Sales at Cannabis Dispensaries",
-        "sourceExcerpt": "The Massachusetts Cannabis Control Commission (CCC) on Tuesday voted unanimously to allow cannabis dispensaries to operate drive-thrus, WCVB 5 reports. Businesses must submit their plans for review and regulatory…",
-        "title": "Le Massachusetts autorise les ventes de drive-thru dans les dispensaires de cannabis",
-        "excerpt": "La Commission de contrôle du cannabis du Massachusetts (CCC) a voté mardi à l'unanimité pour permettre aux dispensaires de cannabis d'opérer en voiture, rapporte WCVB 5 […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T09:21:24.384726+00:00"
-      }
-    },
-    {
-      "id": "469d4ee7818369ffe29f",
-      "title": "Virginia Lawmakers Consider Using Future Cannabis Taxes to Expand Substance Abuse Prevention and Counseling in Public Schools",
-      "url": "https://ganjapreneur.com/virginia-lawmakers-consider-using-future-cannabis-taxes-to-expand-substance-abuse-prevention-and-counseling-in-public-schools/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-19T06:49:11+00:00",
-      "collectedAt": "2026-11-19T09:21:17.699580+00:00",
-      "excerpt": "Virginia lawmakers are considering using future cannabis tax revenue to expand substance use prevention and counseling in public schools, the Virginia Mercury reports. The discussion comes following a recent survey that…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-5f497efb5f676608d953.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/va-legal-2.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "717c749a310b59341667f72f53748eba8d813e04b9108ef2741281564d4bfc13",
-        "sourceTitle": "Virginia Lawmakers Consider Using Future Cannabis Taxes to Expand Substance Abuse Prevention and Counseling in Public Schools",
-        "sourceExcerpt": "Virginia lawmakers are considering using future cannabis tax revenue to expand substance use prevention and counseling in public schools, the Virginia Mercury reports. The discussion comes following a recent survey that…",
-        "title": "Les législateurs de Virginie envisagent d’utiliser les taxes futures sur le cannabis pour développer la prévention de la toxicomanie et le counseling dans les écoles publiques",
-        "excerpt": "Les législateurs de Virginie envisagent d’utiliser les recettes fiscales futures du cannabis pour développer la prévention et le conseil en matière de consommation de substances dans les écoles publiques, rapporte Virginia Mercury […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T09:21:24.384726+00:00"
-      }
-    },
-    {
-      "id": "41e6e53bec10144679ea",
-      "title": "Congress Holds Hearing On Psychedelics’ Medical Benefits For Military Veterans",
-      "url": "https://www.marijuanamoment.net/congress-holds-hearing-on-psychedelics-medical-benefits-for-military-veterans/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-18T21:16:05+00:00",
-      "collectedAt": "2026-11-19T09:21:17.699580+00:00",
-      "excerpt": "A congressional committee held a hearing about increasing military veterans’ access to psychedelic treatments—with officials from the U.S. Department of Veterans Affairs (VA) testifying alongside medical professionals…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-061829129521d4554da9.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/05/us-capitol-congress-psilocybin-psychedelic-mushroom.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "ee9640e99a9c13f5d3e13488d9192275ae1b097f76d254b62deb992b23de0ee8",
-        "sourceTitle": "Congress Holds Hearing On Psychedelics’ Medical Benefits For Military Veterans",
-        "sourceExcerpt": "A congressional committee held a hearing about increasing military veterans’ access to psychedelic treatments—with officials from the U.S. Department of Veterans Affairs (VA) testifying alongside medical professionals…",
-        "title": "Le Congrès tient une audience sur les avantages médicaux des psychédéliques pour les anciens combattants",
-        "excerpt": "Un comité du Congrès a tenu une audience sur l’augmentation de l’accès des anciens combattants militaires aux traitements psychédéliques – avec des responsables des États-Unis […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-19T09:21:24.384726+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13501,9 +13375,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 346,
-    "eligible": 346,
+    "available": 343,
+    "eligible": 343,
     "status": "ok",
-    "updatedAt": "2026-12-18T21:08:22.374723+00:00"
+    "updatedAt": "2026-12-19T14:14:14.071458+00:00"
   }
 }
