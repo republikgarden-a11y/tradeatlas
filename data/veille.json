@@ -1,13 +1,37 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-18T15:08:08Z",
-  "last_success": "2026-12-18T15:08:08Z",
+  "checked_at": "2026-12-19T14:22:56Z",
+  "last_success": "2026-12-19T14:22:56Z",
   "topics_checked": 4,
   "successful_topics": 4,
   "new_items": 4,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTdtdDZPaE04ME1oMVY5MmNpTkwxck9IZERvTDAwUnpCeUdJalpTSlg3cnIwTTFsNlcybDdCN0Z5Z1JkX0NGQjV1cVJwTHJsRktrbHBPbzdYT1FxWExXYzdxWVZMZklBY0x2dkRSMEtGR2VuelhXb2hXR3p1UWVQa1NHZ0FFS044emdfSndmd3dsdThUYVdhVzBEa2JyTUZrY2ZqOTZCQ0VUTy05M01WdklfNUFtbURYOTI1bVVXakZlUTUw?oc=5",
+      "title": "Cannabis Use Associated with Higher Pain and Opioid Use After Surgery - Cannabis Equipment News",
+      "topic": "Vape & accessoires",
+      "domain": "Cannabis Equipment News",
+      "published_at": "2026-12-18T22:04:21Z",
+      "first_seen": "2026-12-19T14:22:56Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTFpsZ2ZpUTRmaE1JTExLZGYwbkxLMGVSY0RYV0ROMEhRbXlSUGtxdUN5TUV2MFA1dkR3QU1pUVA0SWpXTGJaNUNFaGd4ZEJtS2tQWkk1V1QtWExfOGZpaDdvQjRlb0NTcEVDUXROWi1FeG91MzlLc3c4ZXVua0dZMEt3R3NDdUphN0lFQXdEZHpuWVJZSmVBWDJjajc?oc=5",
+      "title": "British street artist Banksy claims latest mural in Wales - The Straits Times",
+      "topic": "Vape & accessoires",
+      "domain": "The Straits Times",
+      "published_at": "2026-12-18T04:40:00Z",
+      "first_seen": "2026-12-19T14:22:56Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JakpjRTN6c2p1RW1uNGxPZXoyTzVDWDE2VGpfSHVRY2hOU21LYkxna3FZaEN3ZzNyUjUxRVdlcDdISkhiYU5pbGZvMWg4TDhQSWVBUUdqd1hFRjlFbDg0YlVuZk03UEtyMHRSTk1Jb3VpdDdGUTUzTQ?oc=5",
+      "title": "2026 Cigar Of The Year - Cigar Aficionado",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Cigar Aficionado",
+      "published_at": "2026-12-17T16:51:41Z",
+      "first_seen": "2026-12-19T14:22:56Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSDZhZ0RGMnMtMjh1SGNWRmtILWFGQzg5MndMWERIb0llVHBmRTlLbUd2eG5BY2VpWjZXNFBqX0NONlBLTU93cFhDVFluWlIwVHFvZWNpYXlMemx2OGZjeG4tZlBfZjA5amhraHZMVDdGSlFOS1llZU02aDdrSl9yR2FMUjBZdw?oc=5",
       "title": "Banksy: New artwork unveiled in Wales - France 24",
@@ -97,6 +121,14 @@
       "first_seen": "2026-12-16T03:48:38Z"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUODZuLUYzV2F1YmNLLXlVbGlkYjNBbEY5bzZ2OVo3d3AtdXg1OFYzLU9oQmZWODNNck42WXduMU1LdW5kUW1ncVQ5UnZiWUpPZEM5U0lvR0ttaHF3Q1pfZi13YXFoMzR2bjE1Z1pWWlcxMTg?oc=5",
+      "title": "No. 7 Cigar Of 2026 - Cigar Aficionado",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Cigar Aficionado",
+      "published_at": "2026-12-15T16:28:52Z",
+      "first_seen": "2026-12-19T14:22:56Z"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yUFVhVjZtSGxmbGNOako4M19hQ3FGOTl6Vld4dkx6UlF2a3JEWmhjSzBHdnJMU3ZFT3JIOEJ1ZDQ5S3RLVmRkWTR1ZWxSYXZZdnpIWmI0alZMLXF6ajk0czNneDFlVWppZmtheHE0UXJjM3c?oc=5",
       "title": "No. 5 Cigar Of 2026 - Cigar Aficionado",
       "topic": "Fabricants & marques suivis",
@@ -133,7 +165,7 @@
       "title": "No. 9 Cigar Of 2026 - Cigar Aficionado",
       "topic": "Fabricants & marques suivis",
       "domain": "Cigar Aficionado",
-      "published_at": "2026-12-14T15:00:19Z",
+      "published_at": "2026-12-14T15:00:58Z",
       "first_seen": "2026-12-16T03:48:38Z"
     },
     {
@@ -935,38 +967,6 @@
       "domain": "EIN News",
       "published_at": "2026-11-16T13:00:00Z",
       "first_seen": "2026-11-17T09:24:21Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEktbEhXbzBJNE1MUTZHZ2dfQzc1RVZmaDJmaHk2YVJSa1NKNzNKSVplcmZPSzlSVXBINk9ubXVhRVdJMHQ1bVkxVGh3QXB6aVMzc0NBLTZEZi1zcGpmMlVIOFV6RVpzeTF3Yi1XMlhwV0FoM3QxV3JQYlQ5QnJuWkRIV3FPTGFPUTg0WGFDWGRqX3k4Qmx3?oc=5",
-      "title": "SVAROG Association Hosts its First Event, \"SVAROG I\", in Luxemburg - Cigar Journal",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Cigar Journal",
-      "published_at": "2026-11-16T12:03:41Z",
-      "first_seen": "2026-11-21T09:08:09Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ005aFJ4S3ZfWTNqR2tNVXFnLTlGLVhpR3VWQVV0NWFhUWdYeU96SGtjbnMwb29vUEVGa2NKdUhLM05zZ0pLZ1ZlMzFKV1NOdW5jU0NGTWxLUXN2bFdsVzRkMU56ZExUeUZaSmFXUzI2TTdrMmF4ZXo2SDNydXJJVUpISnZNcm5VTUtvc1FveGNpSkc4aEM2UjRheTBoT3BQUkthbTczZUxIWFI3NUJEdzZBLWZxaGlQTnA2alQ4MA?oc=5",
-      "title": "Water Pipe Mouth Tips Market To 2035: Hygiene-Driven Growth and Hookah Demand - News and Statistics - IndexBox",
-      "topic": "Vape & accessoires",
-      "domain": "IndexBox",
-      "published_at": "2026-11-16T04:21:04Z",
-      "first_seen": "2026-11-16T10:20:28Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oY1lrZ0VrS3Z4OUt0WHRnRWJwalFvWUlnSHZoOWRVXzBJZTdOdWw5TEdDTXRITW05cUk3U1U1aVJ2UVlUUWlaWWVjdWpycDVHLVN4aUZxQ2s1YllGSW83aHhUZmtZR3NJSWttek5oZw?oc=5",
-      "title": "Smoore International Holdings Limited (58K.F) recent insider transactions - Yahoo Finance UK",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo Finance UK",
-      "published_at": "2026-11-15T18:42:03Z",
-      "first_seen": "2026-11-16T10:20:28Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzVWZRRVZraHY2N3k4aWRMd3p5WGlNMWlxaXE1T0JaUlk5UGFMcGF5eXNCaUtOTWFIM19Ma2M2dnVYdWlyWkJQSnlDSmVaU01KNFY3UzdqZ1B2YWJtandRWm1fSTM0QzQ?oc=5",
-      "title": "Smoore International Holdings Limited (58K.F) insider ownership and holdings - Yahoo Finance UK",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo Finance UK",
-      "published_at": "2026-11-15T16:10:35Z",
-      "first_seen": "2026-11-16T10:20:28Z"
     }
   ]
 }
