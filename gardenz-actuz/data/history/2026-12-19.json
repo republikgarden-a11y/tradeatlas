@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-19T14:14:07.609441+00:00",
-  "lastSuccess": "2026-12-19T14:14:07.609441+00:00",
+  "attemptedAt": "2026-12-19T17:01:16.589015+00:00",
+  "lastSuccess": "2026-12-19T17:01:16.589015+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,100 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
+      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
+      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
+      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
+      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
+      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
+      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
+      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-19T14:14:07.609441+00:00"
+      "checkedAt": "2026-12-19T17:01:16.589015+00:00"
     }
   ],
   "items": [
+    {
+      "id": "f356a3714a5db9311119",
+      "title": "Congressman Tells DEA Head To Reschedule Marijuana And Reject Judge’s Recommendation, As Advocates And Industry Also Weigh In",
+      "url": "https://www.marijuanamoment.net/congressman-tells-dea-head-to-reschedule-marijuana-and-reject-judges-recommendation-as-advocates-and-industry-also-weigh-in/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-19T14:14:59+00:00",
+      "collectedAt": "2026-12-19T17:01:16.589015+00:00",
+      "excerpt": "A Democratic congressman is calling on the head of the Drug Enforcement Administration (DEA) to reject an agency judge’s recommendation that non-medical marijuana remain in Schedule I—joining advocates and industry…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9fef0599e1323cdf2178.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517251_1920-e1543923890731.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9778b4218351e5880b7e897671793cfaff0548041b2f89cfe40fed31c65546e8",
+        "sourceTitle": "Congressman Tells DEA Head To Reschedule Marijuana And Reject Judge’s Recommendation, As Advocates And Industry Also Weigh In",
+        "sourceExcerpt": "A Democratic congressman is calling on the head of the Drug Enforcement Administration (DEA) to reject an agency judge’s recommendation that non-medical marijuana remain in Schedule I—joining advocates and industry…",
+        "title": "Un membre du Congrès dit au chef de la DEA de reporter la marijuana et de rejeter la recommandation du juge, alors que les avocats et l'industrie pèsent également",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-19T17:01:21.619293+00:00"
+      }
+    },
     {
       "id": "183c0cf42decc9786cf0",
       "title": "Zwei Bundesländer, vier Bescheide: der Alltag einer Anbauvereinigung zwischen Brandenburg und Berlin",
@@ -623,9 +657,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 15,
-    "eligible": 15,
+    "available": 16,
+    "eligible": 16,
     "status": "ok",
-    "updatedAt": "2026-12-19T14:14:14.071458+00:00"
+    "updatedAt": "2026-12-19T17:01:21.619293+00:00"
   }
 }
