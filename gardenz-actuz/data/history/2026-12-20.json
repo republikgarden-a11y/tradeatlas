@@ -1,0 +1,218 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-20T14:35:29.142536+00:00",
+  "lastSuccess": "2026-12-20T14:35:29.142536+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-20T14:35:29.142536+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-20T14:35:29.142536+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 10,
+      "checkedAt": "2026-12-20T14:35:29.142536+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-20T14:35:29.142536+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 7,
+      "checkedAt": "2026-12-20T14:35:29.142536+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-20T14:35:29.142536+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-20T14:35:29.142536+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-20T14:35:29.142536+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-20T14:35:29.142536+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "6a6cf5916894fd122c08",
+      "title": "HLVd-Test bei Stecklingen: Was ein negatives Ergebnis aussagt, und was nicht",
+      "url": "https://www.hanf-magazin.com/growing/hlvd-test-bei-stecklingen-was-ein-negatives-ergebnis-aussagt-und-was-nicht/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-20T14:00:00+00:00",
+      "collectedAt": "2026-12-20T14:35:29.142536+00:00",
+      "excerpt": "Ein Steckling bringt dir eine fertige Genetik ins Zelt, und im ungünstigen Fall bringt er noch etwas anderes mit. Das Hop Latent Viroid, kurz HLVd, verbreitet sich vor allem über Vermehrungsmaterial, und es tut das…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-cff8721e2e089e73db4d.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-stecklinge-mit-wurzelballen-und-probenroehrchen-featured.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "e15a2e9045afd22121ba84dc69c71856e6783d87d4c6d1b1c6302eda2511b36e",
+        "sourceTitle": "HLVd-Test bei Stecklingen: Was ein negatives Ergebnis aussagt, und was nicht",
+        "sourceExcerpt": "Ein Steckling bringt dir eine fertige Genetik ins Zelt, und im ungünstigen Fall bringt er noch etwas anderes mit. Das Hop Latent Viroid, kurz HLVd, verbreitet sich vor allem über Vermehrungsmaterial, und es tut das…",
+        "title": "Test HLVd à Stecklingen : ce que signifie un résultat négatif, et ce que cela ne signifie pas",
+        "excerpt": "Un Steckling te donne une génétique complète, et dans le pire des cas, il te rapporte encore autre chose […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-20T14:35:32.126328+00:00"
+      }
+    },
+    {
+      "id": "0e6d83d4655e7f7a8de2",
+      "title": "Vertanical scheitert in Köln: Der BfArM-Bericht zu Exilby darf öffentlich werden",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/vertanical-scheitert-in-koeln-der-bfarm-bericht-zu-exilby-darf-oeffentlich-werden/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-20T10:00:00+00:00",
+      "collectedAt": "2026-12-20T14:35:29.142536+00:00",
+      "excerpt": "Das Verwaltungsgericht Köln hat einen Eilantrag der Vertanical GmbH abgelehnt. Damit darf das Bundesinstitut für Arzneimittel und Medizinprodukte seinen Beurteilungsbericht zu dem Cannabis-Arzneimittel Exilby…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ff98fec2d1f07d67ecb4.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-makroaufnahme-einer-cannabisbluete-mit-tr-featured-85251.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "25cd95521e4b5cda999d6d3f347ae3c066ef2f3bab966adb6a1f15f3b88a0a5e",
+        "sourceTitle": "Vertanical scheitert in Köln: Der BfArM-Bericht zu Exilby darf öffentlich werden",
+        "sourceExcerpt": "Das Verwaltungsgericht Köln hat einen Eilantrag der Vertanical GmbH abgelehnt. Damit darf das Bundesinstitut für Arzneimittel und Medizinprodukte seinen Beurteilungsbericht zu dem Cannabis-Arzneimittel Exilby…",
+        "title": "Vertanical échoue à Cologne : le rapport du BfArM sur Exilby peut être publié publiquement",
+        "excerpt": "Le tribunal administratif de Cologne a rejeté une demande d'urgence de la société Vertanical GmbH […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-20T14:35:32.126328+00:00"
+      }
+    },
+    {
+      "id": "1e5dbb146fd454fa7835",
+      "title": "Vaporizer verstehen & richtig nutzen: Der große Guide zu Technik, Anwendung, Kauf & Trends",
+      "url": "https://www.hanf-magazin.com/genusskonsum-von-cannabis/cannabis-vaporisieren/vaporizer-verstehen-und-richtig-nutzen-der-grosse-guide-zu-technik-anwendung-kauf-und/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-20T07:00:00+00:00",
+      "collectedAt": "2026-12-20T14:35:29.142536+00:00",
+      "excerpt": "Was ist ein Vaporizer? Der sanfte Weg zum Wirkstoff Ein Vaporizer ist längst mehr als ein Trendgerät für Technikbegeisterte oder medizinische Cannabispatienten – er steht sinnbildlich für eine neue Art des Konsums…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1719ad291456e68ecbc4.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2025/07/Vaporizer-Guide.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "e3b1e5ff0d8e090c3438278a4684ae5b29981a406c99e4eda6698f7d365ce838",
+        "sourceTitle": "Vaporizer verstehen & richtig nutzen: Der große Guide zu Technik, Anwendung, Kauf & Trends",
+        "sourceExcerpt": "Was ist ein Vaporizer? Der sanfte Weg zum Wirkstoff Ein Vaporizer ist längst mehr als ein Trendgerät für Technikbegeisterte oder medizinische Cannabispatienten – er steht sinnbildlich für eine neue Art des Konsums…",
+        "title": "Comprendre et utiliser correctement un vaporiseur : le grand guide sur la technologie, l'usage, l'achat et les tendances",
+        "excerpt": "Qu'est-ce qu'un vaporiseur ? […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-20T14:35:32.126328+00:00"
+      }
+    },
+    {
+      "id": "1cbc0e53372efef64404",
+      "title": "Indiana GOP Senator’s Bill Would Move Marijuana To Schedule III Under State Law",
+      "url": "https://www.marijuanamoment.net/indiana-gop-senators-bill-would-move-marijuana-to-schedule-iii-under-state-law/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-19T19:44:53+00:00",
+      "collectedAt": "2026-12-19T20:14:59.102169+00:00",
+      "excerpt": "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-31c2a7d01e94c233916a.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/car-keys-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "7c7f4ca6c9f48b99551553f178267c7190f69936946c0a302e2524af1410c552",
+        "sourceTitle": "Indiana GOP Senator’s Bill Would Move Marijuana To Schedule III Under State Law",
+        "sourceExcerpt": "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because…",
+        "title": "Le projet de loi du sénateur républicain de l'Indiana déplacerait la marijuana à l'annexe III en vertu de la loi de l'État",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-19T20:15:00.871681+00:00"
+      }
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-20",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 4,
+    "eligible": 4,
+    "status": "ok",
+    "updatedAt": "2026-12-20T14:35:32.126328+00:00"
+  }
+}
