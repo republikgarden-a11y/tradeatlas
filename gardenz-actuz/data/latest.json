@@ -1,75 +1,177 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-21T17:56:41.614322+00:00",
-  "lastSuccess": "2026-12-21T17:56:41.614322+00:00",
+  "attemptedAt": "2026-12-21T21:03:38.236169+00:00",
+  "lastSuccess": "2026-12-21T21:03:38.236169+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
+      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 8,
-      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
+      "count": 10,
+      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
+      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
+      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
+      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
+      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
+      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
+      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
     }
   ],
   "items": [
+    {
+      "id": "90aa337263d9def0b828",
+      "title": "Anti-Hemp Texas Lieutenant Governor Who Just Lost Reelection Declares ‘Victory’ On Federal THC Ban",
+      "url": "https://www.marijuanamoment.net/anti-hemp-texas-lieutenant-governor-who-just-lost-reelection-declares-victory-on-federal-thc-ban/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T20:48:19+00:00",
+      "collectedAt": "2026-12-21T21:03:38.236169+00:00",
+      "excerpt": "Texas’s Republican lieutenant governor—who lost his bid for reelection last month in a result that some observers have attributed in part to his crusade against hemp—is now declaring “victory” because a federal THC…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-96c03ff90d4097e4f183.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/roberto-valdivia-HrRm_V-V0sM-unsplash-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "6460f0383fce74f29f48c325c375091f487001f639a4e04f7a2eac676a6bdd8e",
+        "sourceTitle": "Anti-Hemp Texas Lieutenant Governor Who Just Lost Reelection Declares ‘Victory’ On Federal THC Ban",
+        "sourceExcerpt": "Texas’s Republican lieutenant governor—who lost his bid for reelection last month in a result that some observers have attributed in part to his crusade against hemp—is now declaring “victory” because a federal THC…",
+        "title": "Le lieutenant-gouverneur anti-Hemp du Texas qui vient de perdre sa réélection déclare «victoire» à l'interdiction fédérale du THC",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T21:03:48.020445+00:00"
+      }
+    },
+    {
+      "id": "025a4d7b06b7ff0e57fc",
+      "title": "Nebraska Governor Approves New Medical Marijuana Business Fees, But Action On Dispensary Licensing Remains Pending",
+      "url": "https://www.marijuanamoment.net/nebraska-governor-approves-new-medical-marijuana-business-fees-but-action-on-dispensary-licensing-remains-pending/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T20:23:24+00:00",
+      "collectedAt": "2026-12-21T21:03:38.236169+00:00",
+      "excerpt": "Nebraska likely won’t inch toward a fuller supply chain before January 19, when the commission is scheduled to meet. By Zach Wendling, Nebraska Examiner Nebraska Gov. Jim Pillen (R) on Monday approved an amended set of…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5a1d012a6c01271ca5e7.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/03/IMG_20190312_222943-e1552934904995-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "5709bc843cdd61844056fa1bbb8a8eb6992a0d639c6882e1e6e8cd4e578a76d3",
+        "sourceTitle": "Nebraska Governor Approves New Medical Marijuana Business Fees, But Action On Dispensary Licensing Remains Pending",
+        "sourceExcerpt": "Nebraska likely won’t inch toward a fuller supply chain before January 19, when the commission is scheduled to meet. By Zach Wendling, Nebraska Examiner Nebraska Gov. Jim Pillen (R) on Monday approved an amended set of…",
+        "title": "Le gouverneur du Nebraska approuve de nouveaux frais d'affaires pour la marijuana médicale, mais l'action sur la licence de dispensaire reste en attente",
+        "excerpt": "Le Nebraska ne se rapprochera probablement pas d’une chaîne d’approvisionnement plus complète avant le 19 janvier, date prévue de la réunion de la commission […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T21:03:48.020445+00:00"
+      }
+    },
+    {
+      "id": "bd049e8e8d2179387485",
+      "title": "New Michigan House And Senate Leaders Are Open To Rolling Back Marijuana Tax Increase",
+      "url": "https://www.marijuanamoment.net/new-michigan-house-and-senate-leaders-are-open-to-rolling-back-marijuana-tax-increase/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T19:46:15+00:00",
+      "collectedAt": "2026-12-21T21:03:38.236169+00:00",
+      "excerpt": "Michigan’s incoming top legislative leaders say they’re open to changing a recently enacted marijuana tax increase next year, with the next House speaker saying lawmakers can cut the levy before 2028 and the new Senate…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-357f2e60ca42b4a58567.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/02/marijuana-money-cash-6.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a8a5375f0711f606842f7a2a1ecce199d4bf196d2405d3084f5aa8ab3d5520c3",
+        "sourceTitle": "New Michigan House And Senate Leaders Are Open To Rolling Back Marijuana Tax Increase",
+        "sourceExcerpt": "Michigan’s incoming top legislative leaders say they’re open to changing a recently enacted marijuana tax increase next year, with the next House speaker saying lawmakers can cut the levy before 2028 and the new Senate…",
+        "title": "La nouvelle Chambre du Michigan et les dirigeants du Sénat sont ouverts à la réduction de l'augmentation de la taxe sur la marijuana",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T21:03:48.020445+00:00"
+      }
+    },
     {
       "id": "ce3d6df7836ff16a1870",
       "title": "Florida Activists File Another Marijuana Legalization Ballot Initiative, With A Higher Possession Limit And Fewer Restrictions Than Earlier Versions",
@@ -102,6 +204,25 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-21T17:56:48.116167+00:00"
       }
+    },
+    {
+      "id": "f566478ec9a2f48f13ae",
+      "title": "Tilray rachète Carlsberg Canada et poursuit sa diversification au-delà du cannabis",
+      "url": "https://www.newsweed.fr/tilray-rachete-carlsberg-canada-diversification-cannabis/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-21T16:30:34+00:00",
+      "collectedAt": "2026-12-21T21:03:38.236169+00:00",
+      "excerpt": "Le géant canadien du cannabis Tilray Brands accélère sa transformation en groupe international de boissons. L’entreprise a annoncé, le 18 décembre, un accord portant sur l’acquisition des activités canadiennes du…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3589f342ad193cec2ca0.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/tilray-carlsberg.jpg"
     },
     {
       "id": "062b2a8930c8fb0bc881",
@@ -13046,25 +13167,6 @@
       "image": "assets/live-378e5aca696f07418b0f.jpg",
       "credit": "Newsweed · image de l’article",
       "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/medipharm-inhalateur-cannabis.jpg"
-    },
-    {
-      "id": "39f887dbcbf4e5127e75",
-      "title": "CBD en Polynésie française : les huiles sublinguales à 5 % passent en vente libre",
-      "url": "https://lecannabiste.com/cbd-en-polynesie-francaise-les-huiles-sublinguales-a-5-passent-en-vente-libre/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-21T19:33:00+00:00",
-      "collectedAt": "2026-11-22T08:59:56.430230+00:00",
-      "excerpt": "Le conseil des ministres de la Polynésie française autorise la vente libre des huiles sublinguales de CBD dosées à 5 % maximum, les concentrations supérieures restant réservées à la pharmacie sur ordonnance.",
-      "topics": [
-        "CBD & molécules"
-      ],
-      "kind": "Article",
-      "image": "assets/live-5cfa2a2042644b79a1ed.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/featured-11.webp"
     }
   ],
   "windowHours": 24,
@@ -13073,9 +13175,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 336,
-    "eligible": 336,
+    "available": 339,
+    "eligible": 339,
     "status": "ok",
-    "updatedAt": "2026-12-21T17:56:48.116167+00:00"
+    "updatedAt": "2026-12-21T21:03:48.020445+00:00"
   }
 }
