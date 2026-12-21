@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-21T21:03:38.236169+00:00",
-  "lastSuccess": "2026-12-21T21:03:38.236169+00:00",
+  "attemptedAt": "2026-12-21T23:34:05.141759+00:00",
+  "lastSuccess": "2026-12-21T23:34:05.141759+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,100 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
+      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
+      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
+      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
+      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
+      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
+      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
+      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
+      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-21T21:03:38.236169+00:00"
+      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
     }
   ],
   "items": [
+    {
+      "id": "bc940bb75552f8a47ecf",
+      "title": "North Carolina Voters Should Be Able To Decide On Marijuana Legalization At The Ballot, Top Senate Democrat Says",
+      "url": "https://www.marijuanamoment.net/north-carolina-voters-should-be-able-to-decide-on-marijuana-legalization-at-the-ballot-top-senate-democrat-says/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T21:22:49+00:00",
+      "collectedAt": "2026-12-21T23:34:05.141759+00:00",
+      "excerpt": "“I support a constitutional amendment to send this to the people—ask them what they want with regards to cannabis specifically in the hemp industry.” By Clayton Henkel, NC Newsline Senate Democratic Leader Sydney Batch…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7cfe9173b07bbcaad555.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/esteban-lopez-272105-e1544985017556-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0defdba2ac7f9700d6fa9946842592630b5ec415d4715f156f4cc51fc851f765",
+        "sourceTitle": "North Carolina Voters Should Be Able To Decide On Marijuana Legalization At The Ballot, Top Senate Democrat Says",
+        "sourceExcerpt": "“I support a constitutional amendment to send this to the people—ask them what they want with regards to cannabis specifically in the hemp industry.” By Clayton Henkel, NC Newsline Senate Democratic Leader Sydney Batch…",
+        "title": "Les électeurs de Caroline du Nord devraient être en mesure de décider de la légalisation de la marijuana au scrutin, selon le Sénat",
+        "excerpt": "« Je soutiens un amendement constitutionnel pour envoyer cela aux gens – demandez-leur ce qu’ils veulent en ce qui concerne le cannabis spécifiquement dans l’industrie du chanvre. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T23:34:08.092080+00:00"
+      }
+    },
     {
       "id": "90aa337263d9def0b828",
       "title": "Anti-Hemp Texas Lieutenant Governor Who Just Lost Reelection Declares ‘Victory’ On Federal THC Ban",
@@ -13175,9 +13209,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 339,
-    "eligible": 339,
+    "available": 340,
+    "eligible": 340,
     "status": "ok",
-    "updatedAt": "2026-12-21T21:03:48.020445+00:00"
+    "updatedAt": "2026-12-21T23:34:08.092080+00:00"
   }
 }
