@@ -1,75 +1,594 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-20T20:34:46.846969+00:00",
-  "lastSuccess": "2026-12-20T20:34:46.846969+00:00",
+  "attemptedAt": "2026-12-21T17:56:41.614322+00:00",
+  "lastSuccess": "2026-12-21T17:56:41.614322+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-20T20:34:46.846969+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-20T20:34:46.846969+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-20T20:34:46.846969+00:00"
+      "count": 8,
+      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-20T20:34:46.846969+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-20T20:34:46.846969+00:00"
+      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-20T20:34:46.846969+00:00"
+      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-20T20:34:46.846969+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-20T20:34:46.846969+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-20T20:34:46.846969+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-21T17:56:41.614322+00:00"
     }
   ],
   "items": [
+    {
+      "id": "ce3d6df7836ff16a1870",
+      "title": "Florida Activists File Another Marijuana Legalization Ballot Initiative, With A Higher Possession Limit And Fewer Restrictions Than Earlier Versions",
+      "url": "https://www.marijuanamoment.net/florida-activists-file-another-marijuana-legalization-ballot-initiative-with-a-higher-possession-limit-and-fewer-restrictions-than-earlier-versions/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T17:22:20+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Florida activists have filed another proposed marijuana legalization ballot initiative for 2028—their third in recent months—with a higher possession limit and fewer restrictions than earlier versions they submitted…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-775e62771c46e096005a.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-hand-leaf-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "aa77cd13411368d75773b42962c019e17bc739043040d31c43c2eae2ee7d8a54",
+        "sourceTitle": "Florida Activists File Another Marijuana Legalization Ballot Initiative, With A Higher Possession Limit And Fewer Restrictions Than Earlier Versions",
+        "sourceExcerpt": "Florida activists have filed another proposed marijuana legalization ballot initiative for 2028—their third in recent months—with a higher possession limit and fewer restrictions than earlier versions they submitted…",
+        "title": "Les militants de Floride déposent une autre initiative de vote pour la légalisation de la marijuana, avec une limite de possession plus élevée et moins de restrictions que les versions précédentes",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "062b2a8930c8fb0bc881",
+      "title": "DEA Judge Uses Catch-22 in Recommendation to Keep State-Legal Cannabis in Schedule I",
+      "url": "https://ganjapreneur.com/dea-judge-uses-catch-22-in-recommendation-to-keep-state-legal-cannabis-schedule-i/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T16:26:41+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "A Drug Enforcement Administration judge recommended on Friday that cannabis not already moved to Schedule III under the Controlled Substances Act should remain in Schedule I, concluding that the government had failed to…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e976ff87123512009fb2.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/california-gummy-fine.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "06b5b481ead68ceef7d276b6f2601524084eeab65ac76a8f80934e4d2b844e0f",
+        "sourceTitle": "DEA Judge Uses Catch-22 in Recommendation to Keep State-Legal Cannabis in Schedule I",
+        "sourceExcerpt": "A Drug Enforcement Administration judge recommended on Friday that cannabis not already moved to Schedule III under the Controlled Substances Act should remain in Schedule I, concluding that the government had failed to…",
+        "title": "Un juge de la DEA utilise Catch-22 dans sa recommandation pour maintenir le cannabis légal dans l’annexe I",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "145b4ac1a0d96f1e8061",
+      "title": "IRS Releases 280E Transitional Guidance for DEA-Registered Medical Cannabis Businesses",
+      "url": "https://ganjapreneur.com/irs-releases-280e-transitional-guidance-for-dea-registered-medical-cannabis-businesses/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T16:26:30+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "The Internal Revenue Service (IRS) last week issued transitional guidance on Section 280E that allows medical cannabis businesses that obtain Drug Enforcement Administration (DEA) registration to take regular business…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3d8dd47bc1438c431b0c.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/irs-taxes.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ebf9d61ba5a70bebc19fce62d70d2bc2377c524a5719ef6e2318a5e3f484740d",
+        "sourceTitle": "IRS Releases 280E Transitional Guidance for DEA-Registered Medical Cannabis Businesses",
+        "sourceExcerpt": "The Internal Revenue Service (IRS) last week issued transitional guidance on Section 280E that allows medical cannabis businesses that obtain Drug Enforcement Administration (DEA) registration to take regular business…",
+        "title": "L'IRS publie des lignes directrices transitoires 280E pour les entreprises de cannabis médical enregistrées auprès de la DEA",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "55c42db7296093cec9d0",
+      "title": "Minnesota’s Next U.S. Senator Voted To Legalize Marijuana And Sponsored A Psychedelics Task Force Bill As A State Lawmaker",
+      "url": "https://www.marijuanamoment.net/minnesotas-next-u-s-senator-voted-to-legalize-marijuana-and-sponsored-a-psychedelics-task-force-bill-as-a-state-lawmaker/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T15:37:00+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Minnesota’s incoming governor is appointing a congresswoman who voted to legalize marijuana as a state lawmaker to fill her seat in the U.S. Senate—handing the seat of one of the chamber’s leading hemp supporters to a…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b6c7663aab2f19dc3317.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2023/09/capitol-congress-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0b3f898d37453dae9a26cfdd5adf0b549e7c4ecdfa6dd10a7fcba9fcc84b0f72",
+        "sourceTitle": "Minnesota’s Next U.S. Senator Voted To Legalize Marijuana And Sponsored A Psychedelics Task Force Bill As A State Lawmaker",
+        "sourceExcerpt": "Minnesota’s incoming governor is appointing a congresswoman who voted to legalize marijuana as a state lawmaker to fill her seat in the U.S. Senate—handing the seat of one of the chamber’s leading hemp supporters to a…",
+        "title": "Le prochain sénateur du Minnesota a voté pour légaliser la marijuana et a parrainé un projet de loi sur le groupe de travail sur les psychédéliques en tant que législateur de l'État",
+        "excerpt": "Le nouveau gouverneur du Minnesota nomme une membre du Congrès qui a voté pour légaliser la marijuana en tant que législateur de l'État pour occuper son siège aux États-Unis […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "906ee74f9ec2755e17c0",
+      "title": "Cannabis médical : le Maroc se dote d’un cadre taillé pour ses médicaments",
+      "url": "https://lecannabiste.com/cannabis-medical-le-maroc-se-dote-dun-cadre-taille-pour-ses-medicaments/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-21T15:24:00+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Le Maroc a homologué quatre médicaments à base de cannabis et prépare un cadre réglementaire dédié, pendant que la France peine encore à généraliser le cannabis médical.",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-70d04ce8e0100a527718.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/cannabis-medical-maroc.webp"
+    },
+    {
+      "id": "b5cc74d0d03b6c89b4d7",
+      "title": "What does the price per milligram reveal about CBD value?",
+      "url": "https://cannabishealthnews.co.uk/2026/12/21/what-does-the-price-per-milligram-reveal-about-cbd-value/",
+      "source": "Cannabis Health",
+      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-21T14:15:28+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "A cheaper bottle of CBD oil does not necessarily contain cheaper CBD. When looking for the best CBD shop in the UK, comparing the price per milligram expresses the chosen purchase price per stated…",
+      "topics": [
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c7caca05812b9977fca1.jpg",
+      "credit": "Cannabis Health · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/cfb99e7c-9d63-4be5-b61d-928c7c055f59/mxxct1lr-1d475175-c708-41ff-addb-6bb6711349fd.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9c90ec9a095666c1d65275b228e85011c09b3d32b76b595e64b027d829043def",
+        "sourceTitle": "What does the price per milligram reveal about CBD value?",
+        "sourceExcerpt": "A cheaper bottle of CBD oil does not necessarily contain cheaper CBD. When looking for the best CBD shop in the UK, comparing the price per milligram expresses the chosen purchase price per stated…",
+        "title": "Que révèle le prix par milligramme sur la valeur du CBD?",
+        "excerpt": "Une bouteille d’huile de CBD moins chère ne contient pas nécessairement de CBD moins cher […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "c645f7083c8713c007f6",
+      "title": "Suisse : Cannerald fait faillite, 100 millions d’euros disparus ?",
+      "url": "https://www.newsweed.fr/faillite-cannerald-100-millions-euros-disparus/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-21T14:15:09+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Après avoir attiré des milliers de particuliers avec des promesses de rendements élevés grâce à la culture du cannabis, l’entreprise suisse Cannerald a officiellement fait faillite le 16 novembre 2026. Près de 100…",
+      "topics": [
+        "Économie",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e8a1007287db19ead42b.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/faillite-cannerald.jpg"
+    },
+    {
+      "id": "2698e26e4515c3e01b34",
+      "title": "Marijuana Rescheduling Is Now In The Hands Of A DEA Chief Who Said His Stance On Cannabis Is ‘Just Say No’",
+      "url": "https://www.marijuanamoment.net/marijuana-rescheduling-is-now-in-the-hands-of-a-dea-chief-who-said-his-stance-on-cannabis-is-just-say-no/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T14:11:36+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "The decision on whether to move non-medical marijuana out of Schedule I now rests with a federal drug enforcement chief who has linked cannabis use to youth suicide and schizophrenia and selected only opponents of the…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a9d5fa0ecc939da1848f.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/12/dea-badge-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "68b427dbbbd1e67a8b05d148529a6bb9140c19f40f9dc1e396d850734862b973",
+        "sourceTitle": "Marijuana Rescheduling Is Now In The Hands Of A DEA Chief Who Said His Stance On Cannabis Is ‘Just Say No’",
+        "sourceExcerpt": "The decision on whether to move non-medical marijuana out of Schedule I now rests with a federal drug enforcement chief who has linked cannabis use to youth suicide and schizophrenia and selected only opponents of the…",
+        "title": "Le remaniement de la marijuana est maintenant entre les mains d’un chef de la DEA qui a déclaré que sa position sur le cannabis était «juste dire non»",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "e30f337028c35f017911",
+      "title": "Nutzhanf: Bundestag streicht Doppelanzeige, Grünen-Entwurf mit 1 Prozent THC geht in den Ausschuss",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/nutzhanf-bundestag-streicht-doppelanzeige-gruenen-entwurf-mit-1-prozent-thc-geht-in-den/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Am 10. Dezember hat der Bundestag zwei Nutzhanf-Vorlagen in einer Debatte behandelt, mit sehr unterschiedlichem Ergebnis. Beschlossen ist ein Regierungsgesetz, das die doppelte Anbaumeldung für viele Landwirte…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e0d8374dea13916714f6.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-nutzhanf-staengel-und-helle-schaeben-auf-h-featured-84886.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "1f33ef6b5ed64643133fffcf00ef5d0e290ca9167196f2fdb6fc18c5c4740977",
+        "sourceTitle": "Nutzhanf: Bundestag streicht Doppelanzeige, Grünen-Entwurf mit 1 Prozent THC geht in den Ausschuss",
+        "sourceExcerpt": "Am 10. Dezember hat der Bundestag zwei Nutzhanf-Vorlagen in einer Debatte behandelt, mit sehr unterschiedlichem Ergebnis. Beschlossen ist ein Regierungsgesetz, das die doppelte Anbaumeldung für viele Landwirte…",
+        "title": "Chanvre d'usage : le Bundestag annule la double proposition, le projet des Verts avec 1 % de THC est transféré au comité",
+        "excerpt": "Le 10 décembre, le Bundestag a traité deux propositions de chanvre d'usage lors d'une débat, avec des résultats très différents […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "f6db18c3515eea6cc508",
+      "title": "Tennessee Government Commission Recommends Lawmakers Adopt Pharmacist-Led Medical Marijuana Program Without Smokable Products",
+      "url": "https://www.marijuanamoment.net/tennessee-government-commission-recommends-lawmakers-adopt-pharmacist-led-medical-marijuana-program-without-smokable-products/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T13:35:20+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "A GOP senator said he will discuss potential medical cannabis legislation when the commission’s recommendations are formally sent to lawmakers. By Adam Friedman, Tennessee Lookout The Tennessee Medical Cannabis…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f60817c72ea99174410e.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/esteban-lopez-234052-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4930154af4043ce24a83bb6125c5b1d208e3b70d041d081081f80fcfa537aa57",
+        "sourceTitle": "Tennessee Government Commission Recommends Lawmakers Adopt Pharmacist-Led Medical Marijuana Program Without Smokable Products",
+        "sourceExcerpt": "A GOP senator said he will discuss potential medical cannabis legislation when the commission’s recommendations are formally sent to lawmakers. By Adam Friedman, Tennessee Lookout The Tennessee Medical Cannabis…",
+        "title": "La Commission du gouvernement du Tennessee recommande aux législateurs d'adopter un programme de marijuana médicale dirigé par un pharmacien sans produits fumables",
+        "excerpt": "Un sénateur républicain a déclaré qu’il discuterait d’une éventuelle législation sur le cannabis médical lorsque les recommandations de la commission seront officiellement envoyées aux législateurs […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "5791faa4485771a7e4b6",
+      "title": "It’s ‘High Time’ To Legalize Marijuana In Iowa, Incoming Governor Says In New Fundraising Email",
+      "url": "https://www.marijuanamoment.net/its-high-time-to-legalize-marijuana-in-iowa-incoming-governor-says-in-new-fundraising-email/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T12:55:45+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Iowa’s incoming Democratic governor is asking supporters to chip in to help his push to legalize marijuana, saying in a new fundraising email that following last month’s elections he’s no longer the only statewide…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ed579fd43e9c9873e972.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/07/37208596306_152e60fb9b_k.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "450e1cbf6e726468f7faf9e34c2f06f6ddffe5150c9c93ce8c1d41a7ec1198fb",
+        "sourceTitle": "It’s ‘High Time’ To Legalize Marijuana In Iowa, Incoming Governor Says In New Fundraising Email",
+        "sourceExcerpt": "Iowa’s incoming Democratic governor is asking supporters to chip in to help his push to legalize marijuana, saying in a new fundraising email that following last month’s elections he’s no longer the only statewide…",
+        "title": "Il est « grand temps » de légaliser la marijuana dans l’Iowa, déclare le gouverneur entrant dans un nouveau courriel de collecte de fonds",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "e88fd5348d7d0b589f0b",
+      "title": "DEA judge’s cannabis rescheduling recommendation is in (Newsletter: December 21, 2026)",
+      "url": "https://www.marijuanamoment.net/dea-judges-cannabis-rescheduling-recommendation-is-in-newsletter-december-21-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T11:10:00+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "WH: Trump is “clear” on marijuana; IRS cannabis tax guidance; Medicare & medical marijuana; Farm Bill passes with hemp error; Cannabis in court Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b3ab62f96bcb186a9047.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-33-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f729a83abe8e0be4772593fb219c2d0b4e466a92c10d9ac75a822ebef3676864",
+        "sourceTitle": "DEA judge’s cannabis rescheduling recommendation is in (Newsletter: December 21, 2026)",
+        "sourceExcerpt": "WH: Trump is “clear” on marijuana; IRS cannabis tax guidance; Medicare & medical marijuana; Farm Bill passes with hemp error; Cannabis in court Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+        "title": "La recommandation de rééchelonnement du cannabis du juge de la DEA est dans (Newsletter: 21 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "892484b4488f43b58cb8",
+      "title": "Kiffen bei offenem Fenster nur noch 6 Stunden am Tag: Amtsgericht gibt Nachbarin recht",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/kiffen-bei-offenem-fenster-nur-noch-6-stunden-am-tag-amtsgericht-gibt-nachbarin-recht/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-21T10:00:00+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Wer in der eigenen Wohnung kifft, handelt seit dem Cannabisgesetz legal. Wer dabei aber mehrmals täglich das Fenster öffnet und der Rauch regelmäßig in die Nachbarwohnung zieht, muss sich auf feste Zeiten einlassen. Das…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4dd2b3d31076a08c0f65.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-makroaufnahme-eines-einzelnen-cannabisbl-featured-84197.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "a3f26fb4f25f9b06b635f43ea8a8ed516158fc8c4f986e4bcc3a8ec7c30cb189",
+        "sourceTitle": "Kiffen bei offenem Fenster nur noch 6 Stunden am Tag: Amtsgericht gibt Nachbarin recht",
+        "sourceExcerpt": "Wer in der eigenen Wohnung kifft, handelt seit dem Cannabisgesetz legal. Wer dabei aber mehrmals täglich das Fenster öffnet und der Rauch regelmäßig in die Nachbarwohnung zieht, muss sich auf feste Zeiten einlassen. Das…",
+        "title": "Fumer avec la fenêtre ouverte uniquement 6 heures par jour : le tribunal de commerce accorde raison à la voisine",
+        "excerpt": "Fumer dans son propre appartement est désormais légal depuis la loi sur le cannabis. Toutefois, si l'on ouvre la fenêtre plusieurs fois par jour et que la fumée s'infiltre régulièrement dans le logement voisin, il faut s'engager à des horaires précis […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "53ef9ea322debb4338a6",
+      "title": "CBD alimentaire : la justice européenne rappelle que le catalogue Novel Food n’a aucune valeur contraignante",
+      "url": "https://www.newsweed.fr/cbd-alimentaire-la-justice-europeenne-rappelle-que-le-catalogue-novel-food-na-aucune-valeur-contraignante/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-21T09:30:50+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Dans un arrêt rendu le 17 décembre 2026, la Cour de justice de l’Union européenne (CJUE) vient apporter une clarification importante au débat sur la légalité des produits alimentaires contenant du cannabidiol (CBD). Le…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1e923b09ab36e509ce81.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2022/07/efsa-novel-food-cbd.jpg"
+    },
+    {
+      "id": "4f051ab6e68baba35b03",
+      "title": "Cannabis médical : l’Indiana veut sortir la plante de l’annexe I",
+      "url": "https://lecannabiste.com/cannabis-medical-lindiana-veut-sortir-la-plante-de-lannexe-i/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-21T09:24:00+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Un sénateur républicain de l'Indiana propose de reclasser le cannabis en annexe III, un virage pour l'un des derniers États fermés au médical.",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5e4c9b9b1f698514c13b.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/featured-6.webp"
+    },
+    {
+      "id": "421aca360654e500e663",
+      "title": "New farm bill passed by U.S. Congress could ease THC testing for industrial hemp",
+      "url": "https://hemptoday.net/new-farm-bill-passed-by-u-s-congress-could-ease-thc-testing-for-industrial-hemp/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-21T09:19:41+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "U.S. farmers growing hemp for fiber and grain could face fewer THC testing requirements under provisions of the 2026 Farm Bill approved by Congress Friday. The Senate voted 88-9 to […]",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-66b92f33b78a3f27c0b6.jpg",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/hemp-fiber-in-field1000x635-150x150.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "55669d73aee84e703113611d92d4e844f15b7bb34a4ee514947ade771304360b",
+        "sourceTitle": "New farm bill passed by U.S. Congress could ease THC testing for industrial hemp",
+        "sourceExcerpt": "U.S. farmers growing hemp for fiber and grain could face fewer THC testing requirements under provisions of the 2026 Farm Bill approved by Congress Friday. The Senate voted 88-9 to […]",
+        "title": "Un nouveau projet de loi agricole adopté par le Congrès américain pourrait faciliter les tests de THC pour le chanvre industriel",
+        "excerpt": "Les agriculteurs américains qui cultivent du chanvre pour les fibres et les céréales pourraient faire face à moins d’exigences en matière de tests de THC en vertu des dispositions du Farm Bill de 2026 approuvé par le Congrès vendredi […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
+    {
+      "id": "c4ff8e1be3eea84d295a",
+      "title": "Erlaubnis ja, Bauplatz nein: Warum das Baurecht über Anbauvereinigungen entscheidet",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/baurecht-anbauvereinigungen-sondergebiet-bund-laender/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-21T07:00:00+00:00",
+      "collectedAt": "2026-12-21T17:56:41.614322+00:00",
+      "excerpt": "Bayern verlangt ein eigenes Sondergebiet, der Bund sieht keinen Handlungsbedarf, die Gerichte nennen die Lage baurechtliches Neuland. Was das für Vereine heißt. Der Beitrag Erlaubnis ja, Bauplatz nein: Warum das…",
+      "topics": [
+        "Lois & société",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-efec574a133047d61c75.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/baurecht-anbauvereinigungen-sondergebiet.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "a5606e0fdad93982b3117138073c882a8a12bdc0fe5266fc8eb30b48dd7cfb92",
+        "sourceTitle": "Erlaubnis ja, Bauplatz nein: Warum das Baurecht über Anbauvereinigungen entscheidet",
+        "sourceExcerpt": "Bayern verlangt ein eigenes Sondergebiet, der Bund sieht keinen Handlungsbedarf, die Gerichte nennen die Lage baurechtliches Neuland. Was das für Vereine heißt. Der Beitrag Erlaubnis ja, Bauplatz nein: Warum das…",
+        "title": "Autorisation oui, terrain non : pourquoi le droit de construction décide-t-il des associations de culture",
+        "excerpt": "Bavière exige un secteur spécial, l'État voit aucun besoin d'action, les tribunaux qualifient la situation de nouveau territoire du droit de construction. Quelle implication pour les associations ? […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-21T17:56:48.116167+00:00"
+      }
+    },
     {
       "id": "f97ca47847f52a46b8f1",
       "title": "Canada : Carlsberg cède ses brasseries à Tilray, géant du cannabis",
@@ -12546,183 +13065,6 @@
       "image": "assets/live-5cfa2a2042644b79a1ed.webp",
       "credit": "Le Cannabiste · image de l’article",
       "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/featured-11.webp"
-    },
-    {
-      "id": "cf5c8f0f964e146f3171",
-      "title": "New Mexico Officials Move To Ease Medical Psilocybin Rules Following Pushback",
-      "url": "https://www.marijuanamoment.net/new-mexico-officials-move-to-ease-medical-psilocybin-rules-following-pushback/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-21T16:53:46+00:00",
-      "collectedAt": "2026-11-21T17:50:07.737076+00:00",
-      "excerpt": "“New Mexico is modeling how government, health experts, and community stakeholders can build something together.” By Jack Gorsline, Psychedelic State(s) of America Following significant pushback from grassroots…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-12ef213d6825961ea619.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2021/09/MaxPixel.net-Psilocybin-Fungus-Toadstool-Mushrooms-Fungi-5198533-e1630672011710.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "d4b4ee6cd1e899055190d3be78a0720b257bbd79b0dd28932729329684a99496",
-        "sourceTitle": "New Mexico Officials Move To Ease Medical Psilocybin Rules Following Pushback",
-        "sourceExcerpt": "“New Mexico is modeling how government, health experts, and community stakeholders can build something together.” By Jack Gorsline, Psychedelic State(s) of America Following significant pushback from grassroots…",
-        "title": "Les fonctionnaires du Nouveau-Mexique déménagent pour faciliter les règles de psilocybine médicale après le retour en arrière",
-        "excerpt": "« Le Nouveau-Mexique modélise la façon dont le gouvernement, les experts en santé et les intervenants communautaires peuvent construire quelque chose ensemble. » […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-21T17:50:12.114442+00:00"
-      }
-    },
-    {
-      "id": "c604161f4814bdb81363",
-      "title": "11 Stunden gegen 7 Tage: Was Gefriertrocknung, Ofen und VPD mit den Terpenen machen",
-      "url": "https://www.hanf-magazin.com/wissenschaft/studien/cannabis-trocknung-gefriertrocknung-ofen-vpd-vergleich/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-21T15:00:00+00:00",
-      "collectedAt": "2026-11-21T17:50:07.737076+00:00",
-      "excerpt": "Die Trocknung gilt als Handwerk, über das jeder eine Meinung hat und zu dem es wenig belastbare Zahlen gibt. Eine neue Arbeit hat drei Verfahren an pharmazeutischem Cannabis nebeneinandergestellt und gemessen statt…",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-3ad923bf9889bfe348a2.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-cannabisblueten-auf-trocknungsgitter-featured-83409.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "4896fa3f93f754c7d583f0531c0f5ecb75fb0cf913599b82a409ad2203c36199",
-        "sourceTitle": "11 Stunden gegen 7 Tage: Was Gefriertrocknung, Ofen und VPD mit den Terpenen machen",
-        "sourceExcerpt": "Die Trocknung gilt als Handwerk, über das jeder eine Meinung hat und zu dem es wenig belastbare Zahlen gibt. Eine neue Arbeit hat drei Verfahren an pharmazeutischem Cannabis nebeneinandergestellt und gemessen statt…",
-        "title": "11 heures contre 7 jours : ce que la congélation séchante, le four et le VPD font aux terpènes",
-        "excerpt": "La séchage est considéré comme un art, sur lequel chacun a une opinion et pour lequel il existe peu de données fiables […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-21T17:50:12.114442+00:00"
-      }
-    },
-    {
-      "id": "52b0e7c43551942af26a",
-      "title": "Legalizing Marijuana In Wisconsin Can Save Hemp Business As Federal Policy Changes, Lawmakers Say",
-      "url": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-can-save-hemp-business-as-federal-policy-changes-lawmakers-say/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-21T13:50:27+00:00",
-      "collectedAt": "2026-11-21T17:50:07.737076+00:00",
-      "excerpt": "“Nobody who invested their money, who’s trying to make a legal living, should be forced to shut down just because the government changed its mind.” By Isiah Holmes, Wisconsin Examiner The Badger State has a chance to…",
-      "topics": [
-        "Lois & société",
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-615d47c962e025113ef0.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/11/Grow_Max-Jackson_0104.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "e51948d32f95bb2dc8deb2e089b2d28dfdf47d84199bee42f0386cec5e34b4d6",
-        "sourceTitle": "Legalizing Marijuana In Wisconsin Can Save Hemp Business As Federal Policy Changes, Lawmakers Say",
-        "sourceExcerpt": "“Nobody who invested their money, who’s trying to make a legal living, should be forced to shut down just because the government changed its mind.” By Isiah Holmes, Wisconsin Examiner The Badger State has a chance to…",
-        "title": "La légalisation de la marijuana dans le Wisconsin peut sauver les affaires du chanvre alors que la politique fédérale change, selon les législateurs",
-        "excerpt": "« Personne qui a investi son argent, qui essaie de gagner sa vie légalement, ne devrait être forcé de fermer juste parce que le gouvernement a changé d’avis. » […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-21T17:50:12.114442+00:00"
-      }
-    },
-    {
-      "id": "762572ff3f5487001143",
-      "title": "Sensi Seeds et High Times s’associent pour lancer cinq nouvelles variétés de cannabis",
-      "url": "https://www.newsweed.fr/sensi-seeds-high-times-cinq-varietes/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-21T13:00:15+00:00",
-      "collectedAt": "2026-11-21T17:50:07.737076+00:00",
-      "excerpt": "High Times s’est associé à Sensi Seeds pour lancer cinq variétés de cannabis féminisées. Lancée le 9 novembre 2026, cette collaboration marque la première fois que le magazine américain spécialisé dans le cannabis prête…",
-      "topics": [
-        "Autres actualités"
-      ],
-      "kind": "Article",
-      "image": "assets/live-29e9d634a64256810169.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/sensi-seeds-high-times.jpg"
-    },
-    {
-      "id": "286d74b60e560aa49555",
-      "title": "Brains Bioceutical vise le Nasdaq avec une valorisation de 750 millions de dollars",
-      "url": "https://www.newsweed.fr/brains-bioceutical-vise-le-nasdaq-avec-une-valorisation-de-750-millions-de-dollars/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-21T09:00:04+00:00",
-      "collectedAt": "2026-11-21T13:04:41.678091+00:00",
-      "excerpt": "Brains Bioceutical , entreprise canadienne spécialiste des cannabinoïdes pharmaceutiques, prépare son entrée au Nasdaq à travers une fusion avec une société d’acquisition cotée. Valorisé à 750 millions de dollars , le…",
-      "topics": [
-        "CBD & molécules",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-1aa4cf40a9919552a587.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/brains-bioceutical-nasdaq.jpg"
-    },
-    {
-      "id": "e464312912aecea84d14",
-      "title": "107 Personen im Fahrversuch: Mehr Fehler nach Cannabis, doch der THC-Wert sagt sie nicht voraus",
-      "url": "https://www.hanf-magazin.com/wissenschaft/forschung/107-personen-im-fahrversuch-mehr-fehler-nach-cannabis-doch-der-thc-wert-sagt-sie-nicht/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-21T07:00:00+00:00",
-      "collectedAt": "2026-11-21T08:59:40.572577+00:00",
-      "excerpt": "Fahrversuche der BGHW mit 107 Personen zeigen mehr Fahrfehler nach Cannabiskonsum. Der THC-Wert sagt diese Fehler aber nicht voraus. Was das bedeutet und was offen bleibt. Der Beitrag 107 Personen im Fahrversuch: Mehr…",
-      "topics": [
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-6af1616b8236492f852e.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-nahaufnahme-eines-gruenen-cannabisblattes-featured-83832.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "366e5d1c80c62682d5553e8b14f165e701d85584b72c909c97b2e36ba62d7b8c",
-        "sourceTitle": "107 Personen im Fahrversuch: Mehr Fehler nach Cannabis, doch der THC-Wert sagt sie nicht voraus",
-        "sourceExcerpt": "Fahrversuche der BGHW mit 107 Personen zeigen mehr Fahrfehler nach Cannabiskonsum. Der THC-Wert sagt diese Fehler aber nicht voraus. Was das bedeutet und was offen bleibt. Der Beitrag 107 Personen im Fahrversuch: Mehr…",
-        "title": "107 personnes dans le test de conduite : plus d'erreurs après consommation de cannabis, mais la valeur de THC ne permet pas de les prédire",
-        "excerpt": "Les essais de conduite menés par la BGHW avec 107 personnes révèlent plus d'erreurs après consommation de cannabis. La valeur de THC ne permet toutefois pas de prédire ces erreurs. Ce que cela signifie et ce qui reste encore indéterminé […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-21T08:59:45.987647+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -12731,9 +13073,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 327,
-    "eligible": 327,
+    "available": 336,
+    "eligible": 336,
     "status": "ok",
-    "updatedAt": "2026-12-20T20:34:52.201790+00:00"
+    "updatedAt": "2026-12-21T17:56:48.116167+00:00"
   }
 }
