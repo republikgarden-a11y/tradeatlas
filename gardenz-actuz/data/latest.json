@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-22T19:18:29.845929+00:00",
-  "lastSuccess": "2026-12-22T19:18:29.845929+00:00",
+  "attemptedAt": "2026-12-22T21:56:29.880822+00:00",
+  "lastSuccess": "2026-12-22T21:56:29.880822+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,137 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
+      "checkedAt": "2026-12-22T21:56:29.880822+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
+      "checkedAt": "2026-12-22T21:56:29.880822+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
+      "checkedAt": "2026-12-22T21:56:29.880822+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
+      "checkedAt": "2026-12-22T21:56:29.880822+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
+      "checkedAt": "2026-12-22T21:56:29.880822+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
+      "checkedAt": "2026-12-22T21:56:29.880822+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
+      "checkedAt": "2026-12-22T21:56:29.880822+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
+      "checkedAt": "2026-12-22T21:56:29.880822+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
+      "checkedAt": "2026-12-22T21:56:29.880822+00:00"
     }
   ],
   "items": [
+    {
+      "id": "dd05b72225bfaafb33fa",
+      "title": "Kansas Senate Has No ‘Appetite’ For Medical Marijuana, GOP Leader Says Despite Incoming Governor’s Legalization Push",
+      "url": "https://www.marijuanamoment.net/kansas-senate-has-no-appetite-for-medical-marijuana-gop-leader-says-despite-incoming-governors-legalization-push/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T21:47:24+00:00",
+      "collectedAt": "2026-12-22T21:56:29.880822+00:00",
+      "excerpt": "The top Republican in the Kansas Senate says his chamber has no “appetite” to pass medical marijuana legislation—a sign that a pro-legalization Democrat’s win in last month’s governor’s race may not be enough to get…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-19384b1743a94486a729.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/06/MaxPixel.freegreatpicture.com-Grass-Plant-Marijuana-Nature-Leaf-Hashish-3364697-e1549572889614.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "592228e65bc14ff9a73508af5c6e2828e3a2d184f8d25f40225ebd3d3576db9f",
+        "sourceTitle": "Kansas Senate Has No ‘Appetite’ For Medical Marijuana, GOP Leader Says Despite Incoming Governor’s Legalization Push",
+        "sourceExcerpt": "The top Republican in the Kansas Senate says his chamber has no “appetite” to pass medical marijuana legislation—a sign that a pro-legalization Democrat’s win in last month’s governor’s race may not be enough to get…",
+        "title": "Le Sénat du Kansas n'a pas d'appétit pour la marijuana médicale, déclare le chef du GOP malgré la poussée de légalisation du gouverneur entrant",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T21:56:31.914081+00:00"
+      }
+    },
+    {
+      "id": "dc56a3d2d4881db0122d",
+      "title": "Maine GOP Lawmaker Files Bill To Keep Hemp THC Products Legal In State Despite Federal Ban",
+      "url": "https://www.marijuanamoment.net/maine-gop-lawmaker-files-bill-to-keep-hemp-thc-products-legal-in-state-despite-federal-ban/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T19:41:45+00:00",
+      "collectedAt": "2026-12-22T21:56:29.880822+00:00",
+      "excerpt": "“If Washington wants to shut hemp down, Maine can build a market of its own, with hemp grown by Maine farmers.” By Emma Davis, Maine Morning Star After several federal changes, lawmakers and public health groups are…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3675f2ed76605697a820.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/12/hemp_1513645936-e1711367462469.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "cb94ba599033d5bb8e3f3b04fa3830b0bda4bc1ce627cbde41151293843e1f40",
+        "sourceTitle": "Maine GOP Lawmaker Files Bill To Keep Hemp THC Products Legal In State Despite Federal Ban",
+        "sourceExcerpt": "“If Washington wants to shut hemp down, Maine can build a market of its own, with hemp grown by Maine farmers.” By Emma Davis, Maine Morning Star After several federal changes, lawmakers and public health groups are…",
+        "title": "Le législateur du Maine GOP dépose un projet de loi pour garder les produits à base de chanvre THC légaux dans l'État malgré l'interdiction fédérale",
+        "excerpt": "Si Washington veut fermer le chanvre, le Maine peut construire son propre marché, avec du chanvre cultivé par les agriculteurs du Maine […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T21:56:31.914081+00:00"
+      }
+    },
     {
       "id": "461711c8898009ae35c6",
       "title": "Utah Medical Marijuana Businesses Could Import And Export Across State Lines Under New Bill For 2027 Session",
@@ -13658,9 +13729,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 352,
-    "eligible": 352,
+    "available": 354,
+    "eligible": 354,
     "status": "ok",
-    "updatedAt": "2026-12-22T19:18:33.169730+00:00"
+    "updatedAt": "2026-12-22T21:56:31.914081+00:00"
   }
 }
