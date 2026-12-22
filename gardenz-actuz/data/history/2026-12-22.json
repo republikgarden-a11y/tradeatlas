@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-22T15:54:42.603721+00:00",
-  "lastSuccess": "2026-12-22T15:54:42.603721+00:00",
+  "attemptedAt": "2026-12-22T19:18:29.845929+00:00",
+  "lastSuccess": "2026-12-22T19:18:29.845929+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,134 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
+      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
+      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
+      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
+      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
+      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
+      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
+      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
+      "checkedAt": "2026-12-22T19:18:29.845929+00:00"
     }
   ],
   "items": [
+    {
+      "id": "461711c8898009ae35c6",
+      "title": "Utah Medical Marijuana Businesses Could Import And Export Across State Lines Under New Bill For 2027 Session",
+      "url": "https://www.marijuanamoment.net/utah-medical-marijuana-businesses-could-import-and-export-across-state-lines-under-new-bill-for-2027-session/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T18:50:56+00:00",
+      "collectedAt": "2026-12-22T19:18:29.845929+00:00",
+      "excerpt": "A Utah lawmaker has filed a bill for the 2027 session to let the state’s medical marijuana businesses import and export cannabis across state lines under agreements with other states—as long as those jurisdictions…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9dfa84895e7807818454.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/12/nmweed-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9e90311635c7126c682a79bf7fd63b623625d2acffbacd920bb7a5b4baf9f4fc",
+        "sourceTitle": "Utah Medical Marijuana Businesses Could Import And Export Across State Lines Under New Bill For 2027 Session",
+        "sourceExcerpt": "A Utah lawmaker has filed a bill for the 2027 session to let the state’s medical marijuana businesses import and export cannabis across state lines under agreements with other states—as long as those jurisdictions…",
+        "title": "Les entreprises de marijuana médicale de l'Utah pourraient importer et exporter à travers les États en vertu d'un nouveau projet de loi pour 2027 Session",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T19:18:33.169730+00:00"
+      }
+    },
+    {
+      "id": "dc54cd41be6abc0bedd4",
+      "title": "Medicare Patients Could Get Up To $500 A Year In Medical Marijuana And Hemp Products From Doctors Under Expanded Program, Feds Confirm",
+      "url": "https://www.marijuanamoment.net/medicare-patients-could-get-up-to-500-a-year-in-medical-marijuana-and-hemp-products-from-doctors-under-expanded-program-feds-confirm/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T17:49:08+00:00",
+      "collectedAt": "2026-12-22T19:18:29.845929+00:00",
+      "excerpt": "Federal health officials have restored an announcement that a Trump administration program allowing doctors to provide certain hemp products to Medicare patients will expand to include state-licensed medical marijuana…",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-dc7b05e9af51f2d00bfa.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cananbis-leaf-hand-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3c7c122883da2d5c5480506e484372fcd24c00cdf9ea585f1692ef407a574c24",
+        "sourceTitle": "Medicare Patients Could Get Up To $500 A Year In Medical Marijuana And Hemp Products From Doctors Under Expanded Program, Feds Confirm",
+        "sourceExcerpt": "Federal health officials have restored an announcement that a Trump administration program allowing doctors to provide certain hemp products to Medicare patients will expand to include state-licensed medical marijuana…",
+        "title": "Les patients de Medicare pourraient obtenir jusqu'à 500 $ par an en produits de marijuana médicale et de chanvre de médecins sous programme élargi, les fédéraux confirment",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T19:18:33.169730+00:00"
+      }
+    },
     {
       "id": "2efbeaba509eb1edfd05",
       "title": "Germany's 201-tonne import boom exposes cannabis's working-capital bottleneck",
@@ -1276,9 +1344,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 30,
-    "eligible": 30,
+    "available": 32,
+    "eligible": 32,
     "status": "ok",
-    "updatedAt": "2026-12-22T15:54:50.988930+00:00"
+    "updatedAt": "2026-12-22T19:18:33.169730+00:00"
   }
 }
