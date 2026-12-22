@@ -1,75 +1,599 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-21T23:34:05.141759+00:00",
-  "lastSuccess": "2026-12-21T23:34:05.141759+00:00",
+  "attemptedAt": "2026-12-22T15:54:42.603721+00:00",
+  "lastSuccess": "2026-12-22T15:54:42.603721+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
+      "count": 6,
+      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
+      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
+      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
+      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
+      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 0,
-      "checkedAt": "2026-12-21T23:34:05.141759+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-22T15:54:42.603721+00:00"
     }
   ],
   "items": [
+    {
+      "id": "2efbeaba509eb1edfd05",
+      "title": "Germany's 201-tonne import boom exposes cannabis's working-capital bottleneck",
+      "url": "https://businessofcannabis.com/underground-overground-every-which-way/",
+      "source": "Business of Cannabis",
+      "sourceFeed": "https://businessofcannabis.com/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-22T15:45:40+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Germany imported 201 tonnes of medical cannabis flower in 2025, up 176%, and almost none of the profit stayed with the farmers who grew it.",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-cb4a20646c3719afd4cd.jpg",
+      "credit": "Business of Cannabis · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/a1ebe266-8a75-462d-8dce-eb45f8be5fdc/mxyvg8j7-pexels-gunnar-hoffmann-2154527493-34220116.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9090f659c0d86924c387562e790ceca7f65d59353771119471cb5cca673fec58",
+        "sourceTitle": "Germany's 201-tonne import boom exposes cannabis's working-capital bottleneck",
+        "sourceExcerpt": "Germany imported 201 tonnes of medical cannabis flower in 2025, up 176%, and almost none of the profit stayed with the farmers who grew it.",
+        "title": "Le boom des importations de 201 tonnes en Allemagne expose le goulot d'étranglement du capital de travail du cannabis",
+        "excerpt": "L’Allemagne a importé 201 tonnes de fleurs de cannabis médical en 2025, en hausse de 176%, et presque aucun des bénéfices n’est resté avec les agriculteurs qui l’ont cultivé.",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "44dbb0a96d727e544777",
+      "title": "All Delaware’s Top Cannabis Regulator Wants For Christmas Is Cooperation On Hemp And Marijuana Policy (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/all-delawares-top-cannabis-regulator-wants-for-christmas-is-cooperation-on-hemp-and-marijuana-policy-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T15:36:14+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "“I have a Christmas wish: that everyone with a stake in this issue finally sits down at the same table.” By Joshua Sanderlin, Delaware Marijuana Commissioner The debate over the hemp loophole has exposed a larger…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-8da97dd51cb007c2b3fd.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-sky-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e57b28abb760398ca8a1e62f3878d14b81ef1f3fb366d41f24ba7c7a193a2ce1",
+        "sourceTitle": "All Delaware’s Top Cannabis Regulator Wants For Christmas Is Cooperation On Hemp And Marijuana Policy (Op-Ed)",
+        "sourceExcerpt": "“I have a Christmas wish: that everyone with a stake in this issue finally sits down at the same table.” By Joshua Sanderlin, Delaware Marijuana Commissioner The debate over the hemp loophole has exposed a larger…",
+        "title": "Le principal régulateur du cannabis du Delaware veut pour Noël est la coopération sur la politique du chanvre et de la marijuana (Tribune)",
+        "excerpt": "« J’ai un souhait de Noël : que tous ceux qui ont un intérêt dans cette question s’assoient enfin à la même table. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "15b26684e3fef2d1084a",
+      "title": "Medical Marijuana Patients In New Hampshire Could Grow Plants At Home And Possess Up To Eight Ounces Under New Bill",
+      "url": "https://www.marijuanamoment.net/medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-home-and-possess-up-to-eight-ounces-under-new-bill/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T14:35:09+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "A New Hampshire lawmaker is renewing her push to let medical marijuana patients and their caregivers grow cannabis at home, filing a bill for the 2027 session after Republican senators blocked the reform last year and…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-aa2e405dfdf7aaaa1bda.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/11/Grow_Max-Jackson_0121.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "759b7e7b6bc98ce0e767a5a6746c3f53cc4f44b344cdcd4cc7ef31a64774c0f7",
+        "sourceTitle": "Medical Marijuana Patients In New Hampshire Could Grow Plants At Home And Possess Up To Eight Ounces Under New Bill",
+        "sourceExcerpt": "A New Hampshire lawmaker is renewing her push to let medical marijuana patients and their caregivers grow cannabis at home, filing a bill for the 2027 session after Republican senators blocked the reform last year and…",
+        "title": "Les patients de marijuana médicale dans le New Hampshire pourraient cultiver des plantes à la maison et posséder jusqu'à huit onces en vertu du nouveau projet de loi",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "0bb3b23f70c2f6e4cf84",
+      "title": "Fleurs CBD : la TVA à 20 % uniformisée en 2027, quelles conséquences pour la filière et les contentieux en cours ?",
+      "url": "https://www.newsweed.fr/fleurs-cbd-tva-20/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-22T14:00:18+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Le projet de loi de finances (PLF) pour 2027 prévoit d’uniformiser à 20% le taux de TVA applicable aux fleurs de CBD, indépendamment de leur destination commerciale. Soutenue par plusieurs organisations professionnelles…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4fb5d78e4c1bebb400c0.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/fleurs-cbd-tva-france-1.jpg"
+    },
+    {
+      "id": "4b0123968d77a491f3b9",
+      "title": "Nichtraucherschutz in Rheinland-Pfalz: Verbot soll auch Cannabis-Vaporizer erfassen",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/nichtraucherschutz-in-rheinland-pfalz-verbot-soll-auch-cannabis-vaporizer-erfassen/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-22T14:00:00+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Rheinland-Pfalz will seinen Nichtraucherschutz verschärfen und dabei ausdrücklich auch Cannabis erfassen. Der Ministerrat hat am 17. November 2026 im ersten Durchgang den Entwurf eines neuen…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5fb9d58c766b6d98c45c.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-einzelnes-gruenes-cannabisblatt-auf-natuer-featured-84225.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "1a5bec9cad86d9bffdb613a63cf0dfa721e200989c1949f70d4512d31787f259",
+        "sourceTitle": "Nichtraucherschutz in Rheinland-Pfalz: Verbot soll auch Cannabis-Vaporizer erfassen",
+        "sourceExcerpt": "Rheinland-Pfalz will seinen Nichtraucherschutz verschärfen und dabei ausdrücklich auch Cannabis erfassen. Der Ministerrat hat am 17. November 2026 im ersten Durchgang den Entwurf eines neuen…",
+        "title": "Protection contre le tabagisme en Rhénanie-Palatinat : la interdiction devrait également s'appliquer aux vaporisateurs de cannabis",
+        "excerpt": "La Rhénanie-Palatinat souhaite renforcer sa protection contre le tabagisme et y inclure explicitement le cannabis. Le conseil des ministres a décidé le 17 […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "ec3848b51ce57f26c385",
+      "title": "Firefighters And Rescue Workers Who Live Out Of State Can Now Register For Medical Marijuana Protections In Maryland, Officials Announce",
+      "url": "https://www.marijuanamoment.net/firefighters-and-rescue-workers-who-live-out-of-state-can-now-register-for-medical-marijuana-protections-in-maryland-officials-announce/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T13:21:08+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Firefighters and rescue workers who are employed in Maryland but live in other states can now register as legal medical marijuana patients, opening the door for them to benefit from a new law that protects first…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4e4b29220724b43d19d7.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/12/fire-truck-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4de1d67844b23eb804c2af0f97081981430544feb04b7b5a561219d69d6a1dea",
+        "sourceTitle": "Firefighters And Rescue Workers Who Live Out Of State Can Now Register For Medical Marijuana Protections In Maryland, Officials Announce",
+        "sourceExcerpt": "Firefighters and rescue workers who are employed in Maryland but live in other states can now register as legal medical marijuana patients, opening the door for them to benefit from a new law that protects first…",
+        "title": "Les pompiers et les secouristes qui vivent hors de l'État peuvent maintenant s'inscrire pour des protections médicales contre la marijuana dans le Maryland",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "4f0198faff821bff6ef7",
+      "title": "NORML Op-Ed: Dire Warnings Regarding Cannabis and Cancer Risk Are Neither New Nor Definitive",
+      "url": "https://norml.org/blog/2026/12/22/norml-op-ed-dire-warnings-regarding-cannabis-and-cancer-risk-are-neither-new-nor-definitive/",
+      "source": "NORML",
+      "sourceFeed": "https://norml.org/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T13:00:00+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Longitudinal studies have stubbornly failed to substantiate an increased cancer risk in humans who smoke marijuana. Further, consumers concerned about such risks can mitigate them by consuming cannabis in various forms…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-8ac31c6875d16479ebe8.png",
+      "credit": "NORML · image de l’article",
+      "imageSource": "https://norml.org/wp-content/uploads/2025/06/woman-legal-cannabis-joint.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "82e6d276082727b0b73dfa0f540ff26c3645d185197c85d339d926d58cb3a549",
+        "sourceTitle": "NORML Op-Ed: Dire Warnings Regarding Cannabis and Cancer Risk Are Neither New Nor Definitive",
+        "sourceExcerpt": "Longitudinal studies have stubbornly failed to substantiate an increased cancer risk in humans who smoke marijuana. Further, consumers concerned about such risks can mitigate them by consuming cannabis in various forms…",
+        "title": "NORML Op-Ed: Les avertissements concernant le cannabis et le risque de cancer ne sont ni nouveaux ni définitifs",
+        "excerpt": "Les études longitudinales ont obstinément échoué à justifier un risque accru de cancer chez les humains qui fument de la marijuana […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "cd1b42571f69c5b30587",
+      "title": "Cannabis Group Asks DOJ To Investigate If Beer Giants Made Private Agreements To Limit Competition From THC Drinks",
+      "url": "https://www.marijuanamoment.net/cannabis-group-asks-doj-to-investigate-if-beer-giants-made-private-agreements-to-limit-competition-from-thc-drinks/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T12:26:23+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Anheuser-Busch, Molson Coors and other alcohol producers should face a federal probe into whether they made private agreements to limit competition from hemp drinks, a cannabis advocacy group say in an antitrust…",
+      "topics": [
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7f3a6e30713fcdfc5392.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2024/03/beer-alcohol-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2844adfd97bd31a1306ad1949f0d4fac52d3aa81c2a236f28989fbed8aec082d",
+        "sourceTitle": "Cannabis Group Asks DOJ To Investigate If Beer Giants Made Private Agreements To Limit Competition From THC Drinks",
+        "sourceExcerpt": "Anheuser-Busch, Molson Coors and other alcohol producers should face a federal probe into whether they made private agreements to limit competition from hemp drinks, a cannabis advocacy group say in an antitrust…",
+        "title": "Le groupe de cannabis demande au DOJ d’enquêter si les géants de la bière ont conclu des accords privés pour limiter la concurrence des boissons au THC",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "394f7123b62113a41dd1",
+      "title": "Sainte-Lucie donne son feu vert à une industrie légale du cannabis",
+      "url": "https://www.newsweed.fr/sainte-lucie-feu-vert-industrie-legale-cannabis/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-22T11:30:30+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Près de deux ans après avoir dévoilé ses premiers projets visant à réglementer le cannabis, Sainte-Lucie avance vers la mise en place de son industrie du cannabis. Le 17 décembre, le Sénat a approuvé deux projets de loi…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-610f2480c1f218a6b010.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/sainte-lucie-feu-vert-legalisation-cannabis.jpg"
+    },
+    {
+      "id": "6f715955339ef43df62b",
+      "title": "Allemagne : le Bundestag examine un seuil de THC à 1 % pour le chanvre",
+      "url": "https://lecannabiste.com/allemagne-le-bundestag-examine-un-seuil-de-thc-a-1-pour-le-chanvre/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-22T11:10:00+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Le Bundestag a supprimé une déclaration administrative pour les cultivateurs de chanvre et renvoyé en commission un projet des Verts qui porterait le seuil de THC à 1 %.",
+      "topics": [
+        "CBD & molécules",
+        "Chanvre",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-78301c487ef762499a41.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/une-chanvre-bundestag.webp"
+    },
+    {
+      "id": "1287c3a3fc5dc0131a2c",
+      "title": "Cannabis rescheduling now up to “just say no” DEA chief (Newsletter: December 22, 2026)",
+      "url": "https://www.marijuanamoment.net/cannabis-rescheduling-now-up-to-just-say-no-dea-chief-newsletter-december-22-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T11:10:00+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "IA gov-elect: “high time” to legalize marijuana; TX lt gov celebrates hemp ban; New FL legalization initiative; MI leaders talk cannabis tax Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-74c996d73ea66dcfcd54.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-13-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "c7f27188bb800e5702c3483c847aeacfa45baf81209d6188fc0c1ec8c0892230",
+        "sourceTitle": "Cannabis rescheduling now up to “just say no” DEA chief (Newsletter: December 22, 2026)",
+        "sourceExcerpt": "IA gov-elect: “high time” to legalize marijuana; TX lt gov celebrates hemp ban; New FL legalization initiative; MI leaders talk cannabis tax Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+        "title": "Cannabis rééchelonnant maintenant jusqu'à «juste dire non» chef de la DEA (Newsletter: 22 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "eb46970122bcd9fc8cf3",
+      "title": "New Jersey Gov. Signs Bill Allowing Food and Beverage Sales at Dispensaries",
+      "url": "https://ganjapreneur.com/new-jersey-gov-signs-bill-allowing-food-and-beverage-sales-at-dispensaries/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T10:51:52+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "New Jersey Gov. Mikie Sherrill (D) last week signed a law to allow the state’s cannabis retailers to sell packaged food and nonalcoholic beverages. Revenues from packaged food and beverage sales may not exceed 10% of a…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f6d55bf1ae50c9839a71.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/infusedmuffin.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4d5788ff71f0bd06b4276e2623688edb96ece21d90c584cb8840e5f1c7609a5a",
+        "sourceTitle": "New Jersey Gov. Signs Bill Allowing Food and Beverage Sales at Dispensaries",
+        "sourceExcerpt": "New Jersey Gov. Mikie Sherrill (D) last week signed a law to allow the state’s cannabis retailers to sell packaged food and nonalcoholic beverages. Revenues from packaged food and beverage sales may not exceed 10% of a…",
+        "title": "Le gouvernement du New Jersey signe un projet de loi autorisant les ventes d'aliments et de boissons dans les dispensaires",
+        "excerpt": "Le gouverneur du New Jersey, Mikie Sherrill (D), a signé la semaine dernière une loi autorisant les détaillants de cannabis de l’État à vendre des aliments emballés et des boissons non alcoolisées […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "cc364e79c488377dea29",
+      "title": "Nebraska Gov. Approves New Medical Cannabis Licensing Fees",
+      "url": "https://ganjapreneur.com/nebraska-gov-approves-new-medical-cannabis-licensing-fees/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T10:51:08+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Nebraska Gov. Jim Pillen (R) on Monday signed medical cannabis regulatory amendments that cement licensing fee hikes and other changes into law, the Nebraska Examiner reports. The regulations, proposed by the Nebraska…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-df6dc9ae3b2214a4f143.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/new-licenses.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "7be962d92789d1188a87ab833f2c28bd7037bcc038d7ae07b8ca1a8234722f28",
+        "sourceTitle": "Nebraska Gov. Approves New Medical Cannabis Licensing Fees",
+        "sourceExcerpt": "Nebraska Gov. Jim Pillen (R) on Monday signed medical cannabis regulatory amendments that cement licensing fee hikes and other changes into law, the Nebraska Examiner reports. The regulations, proposed by the Nebraska…",
+        "title": "Le gouverneur du Nebraska approuve de nouveaux frais de licence de cannabis médical",
+        "excerpt": "Le gouverneur du Nebraska, Jim Pillen, a signé lundi des modifications réglementaires sur le cannabis médical qui cimentent les augmentations des frais de licence et d’autres modifications législatives, rapporte le Nebraska Examiner […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "263d6014fd06bb85a36f",
+      "title": "Tennessee Medical Cannabis Commission to Recommend Medical Cannabis Sales Through Pharmacies",
+      "url": "https://ganjapreneur.com/tennessee-medical-cannabis-commission-to-recommend-medical-cannabis-sales-through-pharmacies/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-22T10:49:10+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "The Tennessee Medical Cannabis Commission will recommend that lawmakers pass a medical cannabis law that would see products sold through pharmacies and would not allow smokable products, Tennessee Lookout reports. The…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4180290004461aa74fd3.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/tennessee-3-questions.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a16e7acdf372fa049df8b1f04b22ba522dd742d4423d7925864f45bb24f4a76e",
+        "sourceTitle": "Tennessee Medical Cannabis Commission to Recommend Medical Cannabis Sales Through Pharmacies",
+        "sourceExcerpt": "The Tennessee Medical Cannabis Commission will recommend that lawmakers pass a medical cannabis law that would see products sold through pharmacies and would not allow smokable products, Tennessee Lookout reports. The…",
+        "title": "La Commission du cannabis médical du Tennessee recommande la vente de cannabis médical par les pharmacies",
+        "excerpt": "La Tennessee Medical Cannabis Commission recommandera aux législateurs d’adopter une loi sur le cannabis médical qui verrait les produits vendus dans les pharmacies et n’autoriserait pas les produits fumables, rapporte Tennessee Lookout […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "e69d7bddfadec7349f26",
+      "title": "Von 188.453 auf 9.757 Verfahren: Alternativer Drogenbericht zieht gemischte CanG-Bilanz",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/von-188-453-auf-9-757-verfahren-alternativer-drogenbericht-zieht-gemischte-cang-bilanz/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-22T10:00:00+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Der 13. Alternative Drogen- und Suchtbericht ist da, und sein Cannabis-Kapitel fällt deutlich aus. Georg Wurth, Geschäftsführer des Deutschen Hanfverbands, lobt die Entkriminalisierung als großen Fortschritt. Zugleich…",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-697cbb0f11bb298e14ed.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-getrocknete-cannabisbluete-im-makro-auf-h-featured-84366.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "7b56d7ca0494c18b72099c7210ea73a459e8378f8c269e89709526f1f91388fd",
+        "sourceTitle": "Von 188.453 auf 9.757 Verfahren: Alternativer Drogenbericht zieht gemischte CanG-Bilanz",
+        "sourceExcerpt": "Der 13. Alternative Drogen- und Suchtbericht ist da, und sein Cannabis-Kapitel fällt deutlich aus. Georg Wurth, Geschäftsführer des Deutschen Hanfverbands, lobt die Entkriminalisierung als großen Fortschritt. Zugleich…",
+        "title": "De 188 453 à 9 757 procédures : le rapport alternatif sur les drogues donne une évaluation mixte sur le cannabis",
+        "excerpt": "Le 13e rapport alternatif sur les drogues et la dépendance est disponible, et son chapitre sur le cannabis est nettement positif. Georg Wurth, directeur du Département de chanvre allemand, salue l'entkriminalisation comme un grand progrès […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
+    {
+      "id": "7aa19a55756e7e260242",
+      "title": "Que contient vraiment votre 10-OH-HHC ? Un producteur de CBD a mené l’enquête",
+      "url": "https://www.newsweed.fr/que-contient-vraiment-10-oh-hhc/",
+      "source": "Newsweed",
+      "sourceFeed": "https://www.newsweed.fr/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-22T09:00:19+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Que contiennent réellement les produits au 10-OH-HHC ? Pour tenter de répondre à cette question, Quentin, producteur de chanvre au sein de L’Herbe Enchantée , a remonté la chaîne d’approvisionnement des…",
+      "topics": [
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-071fdef52744b27e8168.jpg",
+      "credit": "Newsweed · image de l’article",
+      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/10-oh-hhc-enquete.jpg"
+    },
+    {
+      "id": "5c31925428eec8b1efcb",
+      "title": "Die Kasse zahlt keine Blüten mehr. Und jetzt?",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/kassenrezept-cannabisblueten-was-patienten-jetzt-tun-koennen/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-22T07:00:00+00:00",
+      "collectedAt": "2026-12-22T15:54:42.603721+00:00",
+      "excerpt": "Seit Juli zahlen die Kassen keine Cannabisblüten mehr, Extrakte dagegen schon. Was das bedeutet, was gegen eine Ablehnung hilft und warum der Versand entgegen vieler Annahmen noch erlaubt ist. Der Beitrag Die Kasse…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4bd0c327497759bac710.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/symbolbild-leeres-formular.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "a0f662f1b336787d2b4378183ae0724667f61d2edc33c587aacb4339676a8e0e",
+        "sourceTitle": "Die Kasse zahlt keine Blüten mehr. Und jetzt?",
+        "sourceExcerpt": "Seit Juli zahlen die Kassen keine Cannabisblüten mehr, Extrakte dagegen schon. Was das bedeutet, was gegen eine Ablehnung hilft und warum der Versand entgegen vieler Annahmen noch erlaubt ist. Der Beitrag Die Kasse…",
+        "title": "La caisse ne paie plus de fleurs. Et maintenant ?",
+        "excerpt": "Depuis juillet, les caisses ne financent plus les fleurs de cannabis, mais les extraits oui. Ce que cela signifie, comment s'opposer à une refus et pourquoi l'envoi est encore autorisé malgré de nombreuses suppositions […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-22T15:54:50.988930+00:00"
+      }
+    },
     {
       "id": "bc940bb75552f8a47ecf",
       "title": "North Carolina Voters Should Be Able To Decide On Marijuana Legalization At The Ballot, Top Senate Democrat Says",
@@ -13079,128 +13603,6 @@
       "image": "assets/live-66ca0bb8d658c940d1df.webp",
       "credit": "Le Cannabiste · image de l’article",
       "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/chanvre-champ.webp"
-    },
-    {
-      "id": "5e1d33a71ce880f8e8c9",
-      "title": "Next Month’s Federal Hemp Ban Is A ‘Self-Inflicted Wound’ On An Industry That Refused To Regulate Itself (Op-Ed)",
-      "url": "https://www.marijuanamoment.net/next-months-federal-hemp-ban-is-a-self-inflicted-wound-on-an-industry-that-refused-to-regulate-itself-op-ed/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-22T15:37:10+00:00",
-      "collectedAt": "2026-11-22T17:49:50.019002+00:00",
-      "excerpt": "“The industry that abused the Farm Bill’s silence are shedding crocodile tears about the crackdown. These companies should look in the mirror.” By Laura Freeman, Mt. Folly via Kentucky Lantern In the spring of 2025, my…",
-      "topics": [
-        "Lois & société",
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Opinion",
-      "image": "assets/live-90e64dc5c0b873739ae6.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2022/08/pexels-kindel-media-7668053-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "43171d447414188be0f5d2d332448a4263b376795633c800350678cc169d32d5",
-        "sourceTitle": "Next Month’s Federal Hemp Ban Is A ‘Self-Inflicted Wound’ On An Industry That Refused To Regulate Itself (Op-Ed)",
-        "sourceExcerpt": "“The industry that abused the Farm Bill’s silence are shedding crocodile tears about the crackdown. These companies should look in the mirror.” By Laura Freeman, Mt. Folly via Kentucky Lantern In the spring of 2025, my…",
-        "title": "L’interdiction fédérale du chanvre le mois prochain est une «blessure auto-infligée» sur une industrie qui a refusé de se réglementer elle-même (Tribune)",
-        "excerpt": "« L’industrie qui a abusé du silence du Farm Bill verse des larmes de crocodile sur la répression. Ces entreprises devraient se regarder dans le miroir. » Par Laura Freeman, Mt […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-22T17:49:54.228545+00:00"
-      }
-    },
-    {
-      "id": "a3a6ee620cc76862ca8c",
-      "title": "91,8 Gramm statt 2 Kilo: Was an Streecks Cannabis-Interview stimmt und was nicht",
-      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/91-8-gramm-statt-2-kilo-was-an-streecks-cannabis-interview-stimmt-und-was-nicht/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-22T11:05:09+00:00",
-      "collectedAt": "2026-11-22T13:02:42.549020+00:00",
-      "excerpt": "Streeck begründet Nachbesserungen am Cannabisgesetz mit bis zu zwei Kilogramm Ernte aus drei Pflanzen. Der Evaluationsbericht, auf den er sich beruft, nennt 91,8 Gramm. Der Beitrag 91,8 Gramm statt 2 Kilo: Was an…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-d6a00ed6c6f85fda2253.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-nahaufnahme-eines-einzelnen-cannabisblat-featured-84241.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "f1e4ebf5e150dfa192fbfb06d0e103c51df1beb0879b056ec50c5330d89a9a29",
-        "sourceTitle": "91,8 Gramm statt 2 Kilo: Was an Streecks Cannabis-Interview stimmt und was nicht",
-        "sourceExcerpt": "Streeck begründet Nachbesserungen am Cannabisgesetz mit bis zu zwei Kilogramm Ernte aus drei Pflanzen. Der Evaluationsbericht, auf den er sich beruft, nennt 91,8 Gramm. Der Beitrag 91,8 Gramm statt 2 Kilo: Was an…",
-        "title": "91,8 gramme au lieu de 2 kilos : ce qui est vrai et ce qui ne l'est pas dans l'interview de Streeck sur le cannabis",
-        "excerpt": "Streeck justifie les modifications apportées à la loi sur le cannabis par une récolte de jusqu'à deux kilos provenant de trois plantes. Le rapport d'évaluation qu'il cite indique 91,8 gramme […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-22T13:02:47.124048+00:00"
-      }
-    },
-    {
-      "id": "2d18a2ec8f63fb04dd46",
-      "title": "16,3 Prozent, aber nicht von allen Ärzten: Was die Zahl zur Cannabis-Verordnung wirklich misst",
-      "url": "https://www.hanf-magazin.com/wissenschaft/studien/163-prozent-aber-nicht-von-allen-aerzten-was-die-zahl-zur-cannabis-verordnung-wirklich-misst/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-22T10:58:20+00:00",
-      "collectedAt": "2026-11-22T13:02:42.549020+00:00",
-      "excerpt": "Die Zahl stammt aus einer Befragung von 153 Fortbildungsteilnehmenden, erhoben 2018, 2020 und 2024. Was sie belegt und was nicht. Der Beitrag 16,3 Prozent, aber nicht von allen Ärzten: Was die Zahl zur…",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-adf676980b3cfdc13f17.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/09/hm-arzthand-mit-rezeptblock-und-fuellfederha-featured-83077.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "ed3922cdb51d6f4c4c934ed551475d6648afca8e29cf57bf3f283bc879816e3e",
-        "sourceTitle": "16,3 Prozent, aber nicht von allen Ärzten: Was die Zahl zur Cannabis-Verordnung wirklich misst",
-        "sourceExcerpt": "Die Zahl stammt aus einer Befragung von 153 Fortbildungsteilnehmenden, erhoben 2018, 2020 und 2024. Was sie belegt und was nicht. Der Beitrag 16,3 Prozent, aber nicht von allen Ärzten: Was die Zahl zur…",
-        "title": "16,3 pour cent, mais pas de tous les médecins : ce que cette donnée réellement mesure pour la réglementation du cannabis",
-        "excerpt": "Ce chiffre provient d'une enquête menée auprès de 153 participants à des formations, réalisée en 2018, 2020 et 2024. Ce que cela prouve et ce que cela ne prouve pas […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-22T13:02:47.124048+00:00"
-      }
-    },
-    {
-      "id": "61834935d11583e815f1",
-      "title": "MediPharm prépare l’arrivée de son inhalateur de cannabis en Europe",
-      "url": "https://www.newsweed.fr/medipharm-inhalateur-cbd-europe/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-22T09:00:58+00:00",
-      "collectedAt": "2026-11-22T13:02:42.549020+00:00",
-      "excerpt": "Le fabricant MediPharm Labs se rapproche de la commercialisation de son inhalateur de cannabis à dose mesurée en Europe. Après sa première livraison commerciale d’inhalateurs de CBD au Panama, l’entreprise a franchi une…",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-378e5aca696f07418b0f.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/medipharm-inhalateur-cannabis.jpg"
     }
   ],
   "windowHours": 24,
@@ -13209,9 +13611,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 340,
-    "eligible": 340,
+    "available": 350,
+    "eligible": 350,
     "status": "ok",
-    "updatedAt": "2026-12-21T23:34:08.092080+00:00"
+    "updatedAt": "2026-12-22T15:54:50.988930+00:00"
   }
 }
