@@ -1,16 +1,32 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-21T17:59:24Z",
-  "last_success": "2026-12-21T17:59:24Z",
+  "checked_at": "2026-12-22T15:58:29Z",
+  "last_success": "2026-12-22T15:58:29Z",
   "topics_checked": 4,
   "successful_topics": 4,
   "new_items": 3,
   "errors": [],
   "articles": [
     {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FTFp5bWlHblBCeDRIVVQ1WGdrN25xUkZrSzB3V3JPX283V0xXT051cVZEY1pMVnc3ZVNfejU1VlF4Z2NVZExYYkpPM1J6TXFQM2lYNzRaUFhZbm9tZ0dOSEhabUhKWW9E?oc=5",
+      "title": "What's Really in Your 10-OH-HHC? A CBD Manufacturer Investigated - Newsweed",
+      "topic": "Packaging & chanvre",
+      "domain": "Newsweed",
+      "published_at": "2026-12-22T09:37:15Z",
+      "first_seen": "2026-12-22T15:58:29Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Wa01WVkU3NmVKYkNwTDB5RXJsOFdnTndJMWlXWEF3eUJwOUE5ekhpMlpRUGtvSkwxRGZscEtFT3dWV055aEc1Sm1nSFpxU0lKQTBoeDlEV1BYMU5sU1JlMWZ3THA0czA?oc=5",
+      "title": "SMHRY Seasonals Chart - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-21T23:51:02Z",
+      "first_seen": "2026-12-22T15:58:29Z"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlpTYTZIcC1BTk9YR3g4bTVoSVdhNEJuWGFzYmVpMmpCeE5sRmdfSnd5aDYtOVBjQWd4ZFZfMHFvb0syV0pRSGE1U2dLTlVMVmN2a000UndfV0RwYTVYaVhBUTZ1NzFaUUdZSU9zbUJZY1FTdktVY0dIZjcwdkxDVGU3QVZocjRSZVkxNUdqRFdieWZXaHVDX1VWOTg3Slc1WU9vSTRfUXo3enFRanBpU25n?oc=5",
-      "title": "Altria, Japan Tobacco offer £29bn for Imperial Brands - Galaxy Television",
+      "title": "Altria, Japan Tobacco raise Imperial Brands takeover bid to £29bn - Galaxy Television",
       "topic": "Papier & cônes",
       "domain": "Galaxy Television",
       "published_at": "2026-12-21T10:53:09Z",
@@ -119,6 +135,14 @@
       "domain": "Gujarat Samachar",
       "published_at": "2026-12-16T13:49:25Z",
       "first_seen": "2026-12-16T19:00:09Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1dfalBFOGRHa0RHMlZ4d0lrQ2FUVFYwTjhpTVZqQV9mUEZNbWpNR0JDY3doaXdMcFBWaUZUbk9qWmtkanFrelJOT1ljMHpRdWR6b0hoLUFFUXlRQjR6YWJpdnNRb1hJUUp0cXpmUllkdkpaTmFFb3dEUDZJOWFQamNGY3VGS2QyVHZwdjhZSkdQMHhWbVhza2xTVk1SQ0d5RUlIaTRnYXdGVDlQVWFuMTdB?oc=5",
+      "title": "Ahmedabad Police Intensify Anti-Drug Drive With 71 Cases, Online Monitoring - Rediff.com",
+      "topic": "Vape & accessoires",
+      "domain": "Rediff.com",
+      "published_at": "2026-12-16T12:38:33Z",
+      "first_seen": "2026-12-22T15:58:29Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1dfalBFOGRHa0RHMlZ4d0lrQ2FUVFYwTjhpTVZqQV9mUEZNbWpNR0JDY3doaXdMcFBWaUZUbk9qWmtkanFrelJOT1ljMHpRdWR6b0hoLUFFUXlRQjR6YWJpdnNRb1hJUUp0cXpmUllkdkpaTmFFb3dEUDZJOWFQamNGY3VGS2QyVHZwdjhZSkdQMHhWbVhza2xTVk1SQ0d5RUlIaTRnYXdGVDlQVWFuMTdB0gG0AUFVX3lxTFA3YzBUUEZmNTl3Z3duNHVoNDRSTXNVUVRzWEZJZ2MtX0dYVHdmdVREZER3WVBVWkVGMHBxcExRcHhLSU5heUpCMHJuRzVFZkxqd0hzbFl2QmFnMFVRVmdLaHJDVFUxWUpaOEQ5bl9GV21QaFpIUkxjZWhCaF9CWWs3RGJJNzlBbEZJVk0wd0tlTUl3dFhyRncxZXQwcUFWSWZXeEV1QmlQb1RQNVRRVWxlVXgwUw?oc=5",
@@ -943,30 +967,6 @@
       "domain": "MMJDaily",
       "published_at": "2026-11-17T16:16:56Z",
       "first_seen": "2026-11-18T09:26:05Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWZLTktWdUlnOWxBOWJwOWdhMHJmVHREMmxCcXR3SkxPYnU0blFSbHZMeW1RRFdERTh5ckU5UW1zTzlNbklSU0lJZEZuLXVoUGt2ajdOTVQwcHVlM2pKYllrUDNQeGkxc2EzdWNSSnNOOFpKWjNzTGptSzd4RGlvX29TOGxKeDROa0QzUVdhY0VaSG1ETWtIOGFmTlVXNV9SWWc?oc=5",
-      "title": "Boveda Introduces New 100-Count Humidor, Expanding Its Award-Winning Humidor Line - Yahoo Finance",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo Finance",
-      "published_at": "2026-11-17T14:00:00Z",
-      "first_seen": "2026-11-22T09:07:53Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOTV4NXVwWVphNEYtUEtYTEw3TGQ0dTVIRU1ZVnUtTDhEb2JYSjhDQ2lyTXA2TDBCbUh6QmhvX0lqSUZhUmVKSFdaTG9RajFhaElqdEV1bXVHQ09VWk83UElVLUJUX0RkSzBQR3JPM0NNaV9fZW5nSG12VHJMcFV0dFc2TWZ5MVpyNDZqVzkyQnJKcHlFNjBBY1ZqUkozOG1vNVJlTGRoOUhTa0lHQXRXRGthT0d3VWkwMWVNYUFGbFNZaURVeEh3V0lDTzBONXh0Y0dN?oc=5",
-      "title": "Boveda Introduces New 100-Count Humidor, Expanding Its Award-Winning Humidor Line - Business Wire",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Business Wire",
-      "published_at": "2026-11-17T14:00:00Z",
-      "first_seen": "2026-11-18T09:26:05Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaHlfZWY2Y0NYSHB6WXpWU0hFRmY0M0FzbzYtTFZZRGtMU1lxcHNmNmROOHJFZFc2MnJyMnpKZ0cwd2psM3VuN1FBcEpyQXZuVWl4dHhsUTVpYmJ6cm93LVhWWnBTSWFLNk11cXFBbzZEeG93a0dsYngwWUJTcGhsRmVpQUtmOEhjREVtNVln?oc=5",
-      "title": "The Ultimate Guide to Choosing Cannabis Vape Hardware - Programming Insider",
-      "topic": "Vape & accessoires",
-      "domain": "Programming Insider",
-      "published_at": "2026-11-17T08:14:17Z",
-      "first_seen": "2026-11-09T13:53:22Z"
     }
   ]
 }
