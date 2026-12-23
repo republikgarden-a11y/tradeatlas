@@ -1,75 +1,177 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-23T15:49:53.327718+00:00",
-  "lastSuccess": "2026-12-23T15:49:53.327718+00:00",
+  "attemptedAt": "2026-12-23T18:59:01.158367+00:00",
+  "lastSuccess": "2026-12-23T18:59:01.158367+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-23T15:49:53.327718+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-23T15:49:53.327718+00:00"
+      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-23T15:49:53.327718+00:00"
+      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-23T15:49:53.327718+00:00"
+      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-23T15:49:53.327718+00:00"
+      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-23T15:49:53.327718+00:00"
+      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-23T15:49:53.327718+00:00"
+      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-23T15:49:53.327718+00:00"
+      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-23T15:49:53.327718+00:00"
+      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
     }
   ],
   "items": [
+    {
+      "id": "593ec598a59573437939",
+      "title": "Cannabis Can’t Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/cannabis-cant-build-a-sustainable-future-by-destroying-its-own-and-the-hemp-debate-shows-why-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-23T16:16:39+00:00",
+      "collectedAt": "2026-12-23T18:59:01.158367+00:00",
+      "excerpt": "“No segment of this industry is insulated from federal policy decisions. An attack on one part of this plant is an attack on all of us.” By Gretchen Gailey, Project Champion The warnings were there. The opportunities to…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-e6d2c2447fdec54f84e4.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2021/02/Screen-Shot-2021-02-26-at-11.25.41-AM-e1614367594554.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3c9afb5ad2778aa692f064e74a7d0e9081f18ca54300b889e6320adfd74c47ee",
+        "sourceTitle": "Cannabis Can’t Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed)",
+        "sourceExcerpt": "“No segment of this industry is insulated from federal policy decisions. An attack on one part of this plant is an attack on all of us.” By Gretchen Gailey, Project Champion The warnings were there. The opportunities to…",
+        "title": "Le cannabis ne peut pas construire un avenir durable en détruisant le sien, et le débat sur le chanvre montre pourquoi (Tribune)",
+        "excerpt": "« Aucun segment de cette industrie n’est à l’abri des décisions de politique fédérale. Une attaque contre une partie de cette usine est une attaque contre nous tous. » Par Gretchen Gailey, Project Champion Les avertissements étaient là […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-23T18:59:06.104992+00:00"
+      }
+    },
+    {
+      "id": "44596534617b4835451c",
+      "title": "Texas Bill Would Allow Medical Cannabis Flower and Expand Patient Access",
+      "url": "https://ganjapreneur.com/texas-bill-would-allow-medical-cannabis-flower-and-expand-patient-access/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-23T15:52:01+00:00",
+      "collectedAt": "2026-12-23T18:59:01.158367+00:00",
+      "excerpt": "A new Texas proposal, HB 1542, would grant medical cannabis patients in the state access to flower products and remove the program’s qualifying conditions list, allowing doctors to recommend patients for the program on…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-378d648ef5ba5b5fa0ee.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/01/cannabis-retail.jpeg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "bf32299fa8123fc661a15605b18a06bf10c46ec55649d00ae338873775fba18a",
+        "sourceTitle": "Texas Bill Would Allow Medical Cannabis Flower and Expand Patient Access",
+        "sourceExcerpt": "A new Texas proposal, HB 1542, would grant medical cannabis patients in the state access to flower products and remove the program’s qualifying conditions list, allowing doctors to recommend patients for the program on…",
+        "title": "Le projet de loi du Texas permettrait au cannabis médical de fleurir et d’élargir l’accès des patients",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-23T18:59:06.104992+00:00"
+      }
+    },
+    {
+      "id": "fb5c8c6ecb1cfc0534fc",
+      "title": "Ohio Cannabis Sales Have Surpassed $1.2B in 2026",
+      "url": "https://ganjapreneur.com/ohio-cannabis-sales-have-surpassed-1-2b-in-2026/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-23T15:51:50+00:00",
+      "collectedAt": "2026-12-23T18:59:01.158367+00:00",
+      "excerpt": "Ohio consumers have spent over $1.26 billion on cannabis products in 2026, including nearly $170 million on medical cannabis, WCMH reports. Retailers reported the most adult-use sales in September ($120.5 million) while…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c7a3890d8fa78ea45d0c.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/new-mexico-first-year-sales.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "54999a2c3d867eb66802c20e88d1b310d1b49dc51d80448d3dd3462138308895",
+        "sourceTitle": "Ohio Cannabis Sales Have Surpassed $1.2B in 2026",
+        "sourceExcerpt": "Ohio consumers have spent over $1.26 billion on cannabis products in 2026, including nearly $170 million on medical cannabis, WCMH reports. Retailers reported the most adult-use sales in September ($120.5 million) while…",
+        "title": "Les ventes de cannabis dans l'Ohio ont dépassé 1,2 milliard de dollars en 2026",
+        "excerpt": "Les consommateurs de l’Ohio ont dépensé plus de 1,26 milliard de dollars en produits à base de cannabis en 2026, dont près de 170 millions de dollars en cannabis médical, rapporte WCMH […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-23T18:59:06.104992+00:00"
+      }
+    },
     {
       "id": "35de739f5c98f582997a",
       "title": "RFK Jr. Said There Are ‘Forces’ Trying To Keep Marijuana In Schedule I, Joe Rogan Recalls",
@@ -630,9 +732,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 15,
-    "eligible": 15,
+    "available": 18,
+    "eligible": 18,
     "status": "ok",
-    "updatedAt": "2026-12-23T15:49:59.638984+00:00"
+    "updatedAt": "2026-12-23T18:59:06.104992+00:00"
   }
 }
