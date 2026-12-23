@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-23T18:59:01.158367+00:00",
-  "lastSuccess": "2026-12-23T18:59:01.158367+00:00",
+  "attemptedAt": "2026-12-23T21:55:49.270155+00:00",
+  "lastSuccess": "2026-12-23T21:55:49.270155+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,63 +10,63 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
+      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
+      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
+      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
+      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
+      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
+      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
+      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
+      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-23T18:59:01.158367+00:00"
+      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
     }
   ],
   "items": [
@@ -13611,40 +13611,6 @@
         "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
         "translatedAt": "2026-11-24T09:23:20.777631+00:00"
       }
-    },
-    {
-      "id": "5a5b3274ddcd2c4df0eb",
-      "title": "DEA Pushes Back Against Marijuana Businesses’ Legal Challenges To New Rescheduling Rules",
-      "url": "https://www.marijuanamoment.net/dea-pushes-back-against-marijuana-businesses-legal-challenges-to-new-rescheduling-rules/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-23T20:50:51+00:00",
-      "collectedAt": "2026-11-24T09:23:17.869117+00:00",
-      "excerpt": "The Drug Enforcement Administration (DEA) has filed a reply in federal court pushing back against litigation from marijuana businesses that are challenging restrictions the agency is placing on cannabis businesses in…",
-      "topics": [
-        "Lois & société",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-96c03ff90d4097e4f183.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/roberto-valdivia-HrRm_V-V0sM-unsplash-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "ee82f050c1444c1df50750d7a890d9fc68a80fbd702e911a5c4c45b9af107482",
-        "sourceTitle": "DEA Pushes Back Against Marijuana Businesses’ Legal Challenges To New Rescheduling Rules",
-        "sourceExcerpt": "The Drug Enforcement Administration (DEA) has filed a reply in federal court pushing back against litigation from marijuana businesses that are challenging restrictions the agency is placing on cannabis businesses in…",
-        "title": "La DEA repousse les défis juridiques des entreprises de marijuana aux nouvelles règles de rééchelonnement",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T09:23:20.777631+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13653,9 +13619,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 353,
-    "eligible": 353,
+    "available": 352,
+    "eligible": 352,
     "status": "ok",
-    "updatedAt": "2026-12-23T18:59:06.104992+00:00"
+    "updatedAt": "2026-12-23T21:55:50.866151+00:00"
   }
 }
