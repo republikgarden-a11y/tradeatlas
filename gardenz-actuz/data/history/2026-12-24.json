@@ -1,76 +1,109 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-24T15:44:00.988990+00:00",
-  "lastSuccess": "2026-12-24T15:44:00.988990+00:00",
-  "status": "partial",
+  "attemptedAt": "2026-12-24T18:43:39.442836+00:00",
+  "lastSuccess": "2026-12-24T18:43:39.442836+00:00",
+  "status": "ok",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+      "checkedAt": "2026-12-24T18:43:39.442836+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": false,
-      "count": 0,
-      "checkedAt": "2026-12-24T15:44:00.988990+00:00",
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-24T18:43:39.442836+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+      "checkedAt": "2026-12-24T18:43:39.442836+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+      "checkedAt": "2026-12-24T18:43:39.442836+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+      "checkedAt": "2026-12-24T18:43:39.442836+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-24T18:43:39.442836+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+      "checkedAt": "2026-12-24T18:43:39.442836+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+      "checkedAt": "2026-12-24T18:43:39.442836+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+      "checkedAt": "2026-12-24T18:43:39.442836+00:00"
     }
   ],
   "items": [
+    {
+      "id": "857a0abc4aa3d0e89649",
+      "title": "Federal Marijuana Rescheduling Has Been Followed By ‘One Turn After Another On A Roller Coaster,’ Top Missouri Cannabis Regulator Says",
+      "url": "https://www.marijuanamoment.net/federal-marijuana-rescheduling-has-been-followed-by-one-turn-after-another-on-a-roller-coaster-top-missouri-cannabis-regulator-says/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T16:03:45+00:00",
+      "collectedAt": "2026-12-24T18:43:39.442836+00:00",
+      "excerpt": "“By some measures, we have a very successful program, and that doesn’t mean it’s easy, particularly for the operators.” By Rebecca Rivas, Missouri Independent Missouri issued 42 marijuana microbusiness licenses in…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-2bbbc27ef7ab43bf7c6d.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/03/Grow_Max-Jackson_0023.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "894f332cb02390c3f61f12de8bc67da6f6d26712a9286c93996886329117cd7d",
+        "sourceTitle": "Federal Marijuana Rescheduling Has Been Followed By ‘One Turn After Another On A Roller Coaster,’ Top Missouri Cannabis Regulator Says",
+        "sourceExcerpt": "“By some measures, we have a very successful program, and that doesn’t mean it’s easy, particularly for the operators.” By Rebecca Rivas, Missouri Independent Missouri issued 42 marijuana microbusiness licenses in…",
+        "title": "Le rééchelonnement fédéral de la marijuana a été suivi par «un tour après l'autre sur un roller-coaster», selon le principal régulateur du cannabis du Missouri",
+        "excerpt": "\"Par certaines mesures, nous avons un programme très réussi, et cela ne signifie pas que c'est facile, en particulier pour les opérateurs.\" […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T18:43:41.094559+00:00"
+      }
+    },
     {
       "id": "a5d61ac44566d60f10b6",
       "title": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
@@ -417,9 +450,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 10,
-    "eligible": 10,
+    "available": 11,
+    "eligible": 11,
     "status": "ok",
-    "updatedAt": "2026-12-24T15:44:09.553980+00:00"
+    "updatedAt": "2026-12-24T18:43:41.094559+00:00"
   }
 }
