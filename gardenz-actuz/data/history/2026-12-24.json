@@ -1,0 +1,425 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-24T15:44:00.988990+00:00",
+  "lastSuccess": "2026-12-24T15:44:00.988990+00:00",
+  "status": "partial",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00",
+      "error": "HTTP 415"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 10,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 4,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "a5d61ac44566d60f10b6",
+      "title": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
+      "url": "https://www.marijuanamoment.net/new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-hemp-thc-drinks-illegally-under-new-bill/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T15:05:11+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local stores under a newly filed bill that comes on the heels of a federal ban on…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-db9b1fea5f8b75c3aa69.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-29.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f197220575572fdbdeb8cf1bd2c9e7325e14535c79e2a6db6078cc323ff3e758",
+        "sourceTitle": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
+        "sourceExcerpt": "New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local stores under a newly filed bill that comes on the heels of a federal ban on…",
+        "title": "Les New-Yorkais pourraient obtenir 50 $ de récompenses pour avoir nargué des magasins vendant illégalement des boissons au chanvre au THC en vertu du nouveau projet de loi",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "70edbe77db6b1f814301",
+      "title": "Boxing Champion Nicola Adams on Chronic Pain, ADHD, and ‘Life-Changing’ Medical Cannabis",
+      "url": "https://cannabishealthnews.co.uk/2026/12/24/nicola-adams-on-chronic-pain-life-after-boxing-and-medical-cannabis/",
+      "source": "Cannabis Health",
+      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-24T12:52:25+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "The double Olympic gold medallist has opened up about living with debilitating pain and her experience of prescribed medical cannabis, as she fronts a new awareness campaign to challenge the stigma surrounding the…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9cf5f4fbeba8f935e1ae.jpg",
+      "credit": "Cannabis Health · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/9e551bc5-9f0e-40f6-98d4-0d91338f1d3e/my0f7vi6-Nicola_10.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "266226c8e9fd31b414e9b65d05e200661d9f97b3e5da849de63e65f495a31e57",
+        "sourceTitle": "Boxing Champion Nicola Adams on Chronic Pain, ADHD, and ‘Life-Changing’ Medical Cannabis",
+        "sourceExcerpt": "The double Olympic gold medallist has opened up about living with debilitating pain and her experience of prescribed medical cannabis, as she fronts a new awareness campaign to challenge the stigma surrounding the…",
+        "title": "La championne de boxe Nicola Adams parle de la douleur chronique, du TDAH et du cannabis médical « qui change la vie »",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "8f36e49d3b98c2534703",
+      "title": "9 In 10 Virginia Medical Marijuana Patients Say It Reduces Their Need For Prescription Pain Drugs, But Most Say It Costs Too Much, State Survey Finds",
+      "url": "https://www.marijuanamoment.net/9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-need-for-prescription-pain-drugs-but-most-say-it-costs-too-much-state-survey-finds/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T12:39:35+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "Nearly all medical marijuana patients who took a new Virginia government survey say cannabis improves their conditions, and about nine in 10 say it reduces their need for prescription pain drugs—but most aren’t happy…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f6b25ac433a8bca14637.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/10/pills-opioids-marijuana-cannabis.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d002dac6718aa3f30ffc0dc1bbdbf2005ebb048e4c0ecc5c228d11026b796a97",
+        "sourceTitle": "9 In 10 Virginia Medical Marijuana Patients Say It Reduces Their Need For Prescription Pain Drugs, But Most Say It Costs Too Much, State Survey Finds",
+        "sourceExcerpt": "Nearly all medical marijuana patients who took a new Virginia government survey say cannabis improves their conditions, and about nine in 10 say it reduces their need for prescription pain drugs—but most aren’t happy…",
+        "title": "9 patients de marijuana médicale de Virginie sur 10 disent que cela réduit leur besoin de médicaments contre la douleur sur ordonnance, mais la plupart disent que cela coûte trop cher, selon une enquête d'État",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "ae54444e6bcafc4757c6",
+      "title": "Trump signs Farm Bill with some hemp fixes—and an error (Newsletter: December 24, 2026)",
+      "url": "https://www.marijuanamoment.net/trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newsletter-december-24-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T11:10:00+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way…",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9cd057629423b66cd1a6.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2021/01/Screen-Shot-2021-01-28-at-10.58.02-AM-e1611860353683.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "07072affc3395264c0d9c3ac70ba668882674b9bd6337aa53b5dfc8218348fbf",
+        "sourceTitle": "Trump signs Farm Bill with some hemp fixes—and an error (Newsletter: December 24, 2026)",
+        "sourceExcerpt": "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way…",
+        "title": "Trump signe Farm Bill avec des correctifs de chanvre – et une erreur (Newsletter: 24 décembre 2026)",
+        "excerpt": "CA vs DEA sur l’enregistrement des entreprises de marijuana; mouvement de test de chanvre USDA; RFK & Rogan sur les adversaires de reprogrammation de cannabis Inscrivez-vous pour recevoir la newsletter de Marijuana Moment dans votre boîte de réception tous les matins de la semaine […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "50594098b40d10221d6f",
+      "title": "Cannabis gießen: Menge, Rhythmus und was die Pflanze dir zeigt",
+      "url": "https://www.hanf-magazin.com/growing/indoor-growing/cannabis-giessen-menge-rhythmus-und-was-die-pflanze-dir-zeigt/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-24T07:00:00+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "Zu viel Wasser ist der häufigste Fehler beim Eigenanbau, und er sieht aus wie zu wenig. Wie du den Bedarf misst statt zu raten. Der Beitrag Cannabis gießen: Menge, Rhythmus und was die Pflanze dir zeigt erschien zuerst…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7ffe46bc0a0f9786a20a.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-junge-cannabispflanze-im-terrakottatopf-featured-84419.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "26130499a06c8814bad39951301eb1c73470262603b1c46a75b9cc53a1f530fa",
+        "sourceTitle": "Cannabis gießen: Menge, Rhythmus und was die Pflanze dir zeigt",
+        "sourceExcerpt": "Zu viel Wasser ist der häufigste Fehler beim Eigenanbau, und er sieht aus wie zu wenig. Wie du den Bedarf misst statt zu raten. Der Beitrag Cannabis gießen: Menge, Rhythmus und was die Pflanze dir zeigt erschien zuerst…",
+        "title": "Arroser le cannabis : quantité, rythme et ce que la plante te révèle",
+        "excerpt": "Trop d'eau est l'erreur la plus fréquente lors de la culture en plein air, et elle ressemble à un manque. Comment mesurer la demande plutôt que de se baser sur des suppositions […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "a4d674339025765315da",
+      "title": "Chinese group eyes hemp fiber investment in Brazil’s cotton-growing Mato Grosso state",
+      "url": "https://hemptoday.net/chinese-group-eyes-hemp-fiber-investment-in-brazils-cotton-growing-mato-grosso-state/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T06:33:23+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "Chinese investors are reportedly exploring the development of a hemp fiber supply chain in Brazil’s agricultural heartland, attracted by the availability of land, potentially competitive production costs and the…",
+      "topics": [
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3d0f07f4e119d374610c.jpg",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Sinop-Brazil-150x150.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e9edb002e74f89d592f9ea3141abb5132d2460c6a5309acfeb87eafc8898ccc7",
+        "sourceTitle": "Chinese group eyes hemp fiber investment in Brazil’s cotton-growing Mato Grosso state",
+        "sourceExcerpt": "Chinese investors are reportedly exploring the development of a hemp fiber supply chain in Brazil’s agricultural heartland, attracted by the availability of land, potentially competitive production costs and the…",
+        "title": "Un groupe chinois envisage un investissement dans la fibre de chanvre dans l'État brésilien du Mato Grosso",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "9f4de61f0bbbe50c4a36",
+      "title": "Trump Signs Farm Bill Changing Hemp Crop Rules, As Industry Group Pledges To Push Congress For ‘Technical Fix’ To Drafting Error",
+      "url": "https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-23T22:01:51+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "President Donald Trump has signed large-scale agricultural legislation into law that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp—as an industry group says it will press…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c148b11cb6db0cdfdc17.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/hemp-plant-3661210_1920.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "66b8ec159f2cd8265adcec79111006f64793940c30feb49db12e676f7177555c",
+        "sourceTitle": "Trump Signs Farm Bill Changing Hemp Crop Rules, As Industry Group Pledges To Push Congress For ‘Technical Fix’ To Drafting Error",
+        "sourceExcerpt": "President Donald Trump has signed large-scale agricultural legislation into law that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp—as an industry group says it will press…",
+        "title": "Trump signe un projet de loi agricole modifiant les règles sur les récoltes de chanvre, alors que le groupe industriel s'engage à pousser le Congrès à «régler techniquement» l'erreur de rédaction",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "593ec598a59573437939",
+      "title": "Cannabis Can’t Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/cannabis-cant-build-a-sustainable-future-by-destroying-its-own-and-the-hemp-debate-shows-why-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-23T16:16:39+00:00",
+      "collectedAt": "2026-12-23T18:59:01.158367+00:00",
+      "excerpt": "“No segment of this industry is insulated from federal policy decisions. An attack on one part of this plant is an attack on all of us.” By Gretchen Gailey, Project Champion The warnings were there. The opportunities to…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-e6d2c2447fdec54f84e4.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2021/02/Screen-Shot-2021-02-26-at-11.25.41-AM-e1614367594554.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3c9afb5ad2778aa692f064e74a7d0e9081f18ca54300b889e6320adfd74c47ee",
+        "sourceTitle": "Cannabis Can’t Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed)",
+        "sourceExcerpt": "“No segment of this industry is insulated from federal policy decisions. An attack on one part of this plant is an attack on all of us.” By Gretchen Gailey, Project Champion The warnings were there. The opportunities to…",
+        "title": "Le cannabis ne peut pas construire un avenir durable en détruisant le sien, et le débat sur le chanvre montre pourquoi (Tribune)",
+        "excerpt": "« Aucun segment de cette industrie n’est à l’abri des décisions de politique fédérale. Une attaque contre une partie de cette usine est une attaque contre nous tous. » Par Gretchen Gailey, Project Champion Les avertissements étaient là […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-23T18:59:06.104992+00:00"
+      }
+    },
+    {
+      "id": "44596534617b4835451c",
+      "title": "Texas Bill Would Allow Medical Cannabis Flower and Expand Patient Access",
+      "url": "https://ganjapreneur.com/texas-bill-would-allow-medical-cannabis-flower-and-expand-patient-access/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-23T15:52:01+00:00",
+      "collectedAt": "2026-12-23T18:59:01.158367+00:00",
+      "excerpt": "A new Texas proposal, HB 1542, would grant medical cannabis patients in the state access to flower products and remove the program’s qualifying conditions list, allowing doctors to recommend patients for the program on…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-378d648ef5ba5b5fa0ee.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/01/cannabis-retail.jpeg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "bf32299fa8123fc661a15605b18a06bf10c46ec55649d00ae338873775fba18a",
+        "sourceTitle": "Texas Bill Would Allow Medical Cannabis Flower and Expand Patient Access",
+        "sourceExcerpt": "A new Texas proposal, HB 1542, would grant medical cannabis patients in the state access to flower products and remove the program’s qualifying conditions list, allowing doctors to recommend patients for the program on…",
+        "title": "Le projet de loi du Texas permettrait au cannabis médical de fleurir et d’élargir l’accès des patients",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-23T18:59:06.104992+00:00"
+      }
+    },
+    {
+      "id": "fb5c8c6ecb1cfc0534fc",
+      "title": "Ohio Cannabis Sales Have Surpassed $1.2B in 2026",
+      "url": "https://ganjapreneur.com/ohio-cannabis-sales-have-surpassed-1-2b-in-2026/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-23T15:51:50+00:00",
+      "collectedAt": "2026-12-23T18:59:01.158367+00:00",
+      "excerpt": "Ohio consumers have spent over $1.26 billion on cannabis products in 2026, including nearly $170 million on medical cannabis, WCMH reports. Retailers reported the most adult-use sales in September ($120.5 million) while…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c7a3890d8fa78ea45d0c.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/new-mexico-first-year-sales.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "54999a2c3d867eb66802c20e88d1b310d1b49dc51d80448d3dd3462138308895",
+        "sourceTitle": "Ohio Cannabis Sales Have Surpassed $1.2B in 2026",
+        "sourceExcerpt": "Ohio consumers have spent over $1.26 billion on cannabis products in 2026, including nearly $170 million on medical cannabis, WCMH reports. Retailers reported the most adult-use sales in September ($120.5 million) while…",
+        "title": "Les ventes de cannabis dans l'Ohio ont dépassé 1,2 milliard de dollars en 2026",
+        "excerpt": "Les consommateurs de l’Ohio ont dépensé plus de 1,26 milliard de dollars en produits à base de cannabis en 2026, dont près de 170 millions de dollars en cannabis médical, rapporte WCMH […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-23T18:59:06.104992+00:00"
+      }
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-24",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 10,
+    "eligible": 10,
+    "status": "ok",
+    "updatedAt": "2026-12-24T15:44:09.553980+00:00"
+  }
+}

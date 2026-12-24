@@ -1,75 +1,312 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-23T21:55:49.270155+00:00",
-  "lastSuccess": "2026-12-23T21:55:49.270155+00:00",
-  "status": "ok",
+  "attemptedAt": "2026-12-24T15:44:00.988990+00:00",
+  "lastSuccess": "2026-12-24T15:44:00.988990+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00",
+      "error": "HTTP 415"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 6,
-      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-23T21:55:49.270155+00:00"
+      "count": 1,
+      "checkedAt": "2026-12-24T15:44:00.988990+00:00"
     }
   ],
   "items": [
+    {
+      "id": "a5d61ac44566d60f10b6",
+      "title": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
+      "url": "https://www.marijuanamoment.net/new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-hemp-thc-drinks-illegally-under-new-bill/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T15:05:11+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local stores under a newly filed bill that comes on the heels of a federal ban on…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-db9b1fea5f8b75c3aa69.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-29.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f197220575572fdbdeb8cf1bd2c9e7325e14535c79e2a6db6078cc323ff3e758",
+        "sourceTitle": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
+        "sourceExcerpt": "New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local stores under a newly filed bill that comes on the heels of a federal ban on…",
+        "title": "Les New-Yorkais pourraient obtenir 50 $ de récompenses pour avoir nargué des magasins vendant illégalement des boissons au chanvre au THC en vertu du nouveau projet de loi",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "70edbe77db6b1f814301",
+      "title": "Boxing Champion Nicola Adams on Chronic Pain, ADHD, and ‘Life-Changing’ Medical Cannabis",
+      "url": "https://cannabishealthnews.co.uk/2026/12/24/nicola-adams-on-chronic-pain-life-after-boxing-and-medical-cannabis/",
+      "source": "Cannabis Health",
+      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-24T12:52:25+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "The double Olympic gold medallist has opened up about living with debilitating pain and her experience of prescribed medical cannabis, as she fronts a new awareness campaign to challenge the stigma surrounding the…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9cf5f4fbeba8f935e1ae.jpg",
+      "credit": "Cannabis Health · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/9e551bc5-9f0e-40f6-98d4-0d91338f1d3e/my0f7vi6-Nicola_10.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "266226c8e9fd31b414e9b65d05e200661d9f97b3e5da849de63e65f495a31e57",
+        "sourceTitle": "Boxing Champion Nicola Adams on Chronic Pain, ADHD, and ‘Life-Changing’ Medical Cannabis",
+        "sourceExcerpt": "The double Olympic gold medallist has opened up about living with debilitating pain and her experience of prescribed medical cannabis, as she fronts a new awareness campaign to challenge the stigma surrounding the…",
+        "title": "La championne de boxe Nicola Adams parle de la douleur chronique, du TDAH et du cannabis médical « qui change la vie »",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "8f36e49d3b98c2534703",
+      "title": "9 In 10 Virginia Medical Marijuana Patients Say It Reduces Their Need For Prescription Pain Drugs, But Most Say It Costs Too Much, State Survey Finds",
+      "url": "https://www.marijuanamoment.net/9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-need-for-prescription-pain-drugs-but-most-say-it-costs-too-much-state-survey-finds/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T12:39:35+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "Nearly all medical marijuana patients who took a new Virginia government survey say cannabis improves their conditions, and about nine in 10 say it reduces their need for prescription pain drugs—but most aren’t happy…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f6b25ac433a8bca14637.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/10/pills-opioids-marijuana-cannabis.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d002dac6718aa3f30ffc0dc1bbdbf2005ebb048e4c0ecc5c228d11026b796a97",
+        "sourceTitle": "9 In 10 Virginia Medical Marijuana Patients Say It Reduces Their Need For Prescription Pain Drugs, But Most Say It Costs Too Much, State Survey Finds",
+        "sourceExcerpt": "Nearly all medical marijuana patients who took a new Virginia government survey say cannabis improves their conditions, and about nine in 10 say it reduces their need for prescription pain drugs—but most aren’t happy…",
+        "title": "9 patients de marijuana médicale de Virginie sur 10 disent que cela réduit leur besoin de médicaments contre la douleur sur ordonnance, mais la plupart disent que cela coûte trop cher, selon une enquête d'État",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "ae54444e6bcafc4757c6",
+      "title": "Trump signs Farm Bill with some hemp fixes—and an error (Newsletter: December 24, 2026)",
+      "url": "https://www.marijuanamoment.net/trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newsletter-december-24-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T11:10:00+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way…",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9cd057629423b66cd1a6.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2021/01/Screen-Shot-2021-01-28-at-10.58.02-AM-e1611860353683.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "07072affc3395264c0d9c3ac70ba668882674b9bd6337aa53b5dfc8218348fbf",
+        "sourceTitle": "Trump signs Farm Bill with some hemp fixes—and an error (Newsletter: December 24, 2026)",
+        "sourceExcerpt": "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way…",
+        "title": "Trump signe Farm Bill avec des correctifs de chanvre – et une erreur (Newsletter: 24 décembre 2026)",
+        "excerpt": "CA vs DEA sur l’enregistrement des entreprises de marijuana; mouvement de test de chanvre USDA; RFK & Rogan sur les adversaires de reprogrammation de cannabis Inscrivez-vous pour recevoir la newsletter de Marijuana Moment dans votre boîte de réception tous les matins de la semaine […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "50594098b40d10221d6f",
+      "title": "Cannabis gießen: Menge, Rhythmus und was die Pflanze dir zeigt",
+      "url": "https://www.hanf-magazin.com/growing/indoor-growing/cannabis-giessen-menge-rhythmus-und-was-die-pflanze-dir-zeigt/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-24T07:00:00+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "Zu viel Wasser ist der häufigste Fehler beim Eigenanbau, und er sieht aus wie zu wenig. Wie du den Bedarf misst statt zu raten. Der Beitrag Cannabis gießen: Menge, Rhythmus und was die Pflanze dir zeigt erschien zuerst…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7ffe46bc0a0f9786a20a.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-junge-cannabispflanze-im-terrakottatopf-featured-84419.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "26130499a06c8814bad39951301eb1c73470262603b1c46a75b9cc53a1f530fa",
+        "sourceTitle": "Cannabis gießen: Menge, Rhythmus und was die Pflanze dir zeigt",
+        "sourceExcerpt": "Zu viel Wasser ist der häufigste Fehler beim Eigenanbau, und er sieht aus wie zu wenig. Wie du den Bedarf misst statt zu raten. Der Beitrag Cannabis gießen: Menge, Rhythmus und was die Pflanze dir zeigt erschien zuerst…",
+        "title": "Arroser le cannabis : quantité, rythme et ce que la plante te révèle",
+        "excerpt": "Trop d'eau est l'erreur la plus fréquente lors de la culture en plein air, et elle ressemble à un manque. Comment mesurer la demande plutôt que de se baser sur des suppositions […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "a4d674339025765315da",
+      "title": "Chinese group eyes hemp fiber investment in Brazil’s cotton-growing Mato Grosso state",
+      "url": "https://hemptoday.net/chinese-group-eyes-hemp-fiber-investment-in-brazils-cotton-growing-mato-grosso-state/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T06:33:23+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "Chinese investors are reportedly exploring the development of a hemp fiber supply chain in Brazil’s agricultural heartland, attracted by the availability of land, potentially competitive production costs and the…",
+      "topics": [
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3d0f07f4e119d374610c.jpg",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Sinop-Brazil-150x150.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e9edb002e74f89d592f9ea3141abb5132d2460c6a5309acfeb87eafc8898ccc7",
+        "sourceTitle": "Chinese group eyes hemp fiber investment in Brazil’s cotton-growing Mato Grosso state",
+        "sourceExcerpt": "Chinese investors are reportedly exploring the development of a hemp fiber supply chain in Brazil’s agricultural heartland, attracted by the availability of land, potentially competitive production costs and the…",
+        "title": "Un groupe chinois envisage un investissement dans la fibre de chanvre dans l'État brésilien du Mato Grosso",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
+    {
+      "id": "9f4de61f0bbbe50c4a36",
+      "title": "Trump Signs Farm Bill Changing Hemp Crop Rules, As Industry Group Pledges To Push Congress For ‘Technical Fix’ To Drafting Error",
+      "url": "https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-23T22:01:51+00:00",
+      "collectedAt": "2026-12-24T15:44:00.988990+00:00",
+      "excerpt": "President Donald Trump has signed large-scale agricultural legislation into law that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp—as an industry group says it will press…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c148b11cb6db0cdfdc17.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/hemp-plant-3661210_1920.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "66b8ec159f2cd8265adcec79111006f64793940c30feb49db12e676f7177555c",
+        "sourceTitle": "Trump Signs Farm Bill Changing Hemp Crop Rules, As Industry Group Pledges To Push Congress For ‘Technical Fix’ To Drafting Error",
+        "sourceExcerpt": "President Donald Trump has signed large-scale agricultural legislation into law that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp—as an industry group says it will press…",
+        "title": "Trump signe un projet de loi agricole modifiant les règles sur les récoltes de chanvre, alors que le groupe industriel s'engage à pousser le Congrès à «régler techniquement» l'erreur de rédaction",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T15:44:09.553980+00:00"
+      }
+    },
     {
       "id": "593ec598a59573437939",
       "title": "Cannabis Can’t Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed)",
@@ -13197,420 +13434,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-11-24T17:59:42.032913+00:00"
       }
-    },
-    {
-      "id": "fc0f7779747fa49accad",
-      "title": "DEA Adjusts Cannabis-Related And Psychedelic Drug Production Quotas For 2026 While Reviewing Medical Marijuana Levels",
-      "url": "https://www.marijuanamoment.net/dea-adjusts-cannabis-related-and-psychedelic-drug-production-quotas-for-2026-while-reviewing-medical-marijuana-levels/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-24T15:37:05+00:00",
-      "collectedAt": "2026-11-24T17:59:39.642729+00:00",
-      "excerpt": "The Drug Enforcement Administration (DEA) is making adjustments to its quotas for legal manufacturing of certain cannabis-related and psychedelic compounds in 2026 for medical, scientific, research and industrial…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-42095fcae4b380b97e27.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2021/09/psilocybin-mushroom-marijuana-leaf.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "e3853d5755675edd09fd96d037740bf6e7d8a556c7227eea59d398e80773c47b",
-        "sourceTitle": "DEA Adjusts Cannabis-Related And Psychedelic Drug Production Quotas For 2026 While Reviewing Medical Marijuana Levels",
-        "sourceExcerpt": "The Drug Enforcement Administration (DEA) is making adjustments to its quotas for legal manufacturing of certain cannabis-related and psychedelic compounds in 2026 for medical, scientific, research and industrial…",
-        "title": "La DEA ajuste les quotas de production de médicaments liés au cannabis et psychédéliques pour 2026 tout en examinant les niveaux de marijuana médicale",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T17:59:42.032913+00:00"
-      }
-    },
-    {
-      "id": "6b657b38b1580a5d3e64",
-      "title": "DEA’s Medical Marijuana Business Restrictions Under Rescheduling Are Now Facing A Third Lawsuit",
-      "url": "https://www.marijuanamoment.net/deas-medical-marijuana-business-restrictions-under-rescheduling-are-now-facing-a-third-lawsuit/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-24T14:03:31+00:00",
-      "collectedAt": "2026-11-24T17:59:39.642729+00:00",
-      "excerpt": "The Drug Enforcement Administration (DEA) is now facing a third legal challenge to restrictions the agency is placing on cannabis businesses in conjunction with the Trump administration’s federal rescheduling move. On…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-66c90e04d0ea822322a9.jpg",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cananbis-leaf-hand-scaled.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "b04e085d13a794fcacc60fd6f073f4535c9cff5c40205a743e2ed42b768373ca",
-        "sourceTitle": "DEA’s Medical Marijuana Business Restrictions Under Rescheduling Are Now Facing A Third Lawsuit",
-        "sourceExcerpt": "The Drug Enforcement Administration (DEA) is now facing a third legal challenge to restrictions the agency is placing on cannabis businesses in conjunction with the Trump administration’s federal rescheduling move. On…",
-        "title": "Les restrictions commerciales de la marijuana médicale de la DEA sous rééchelonnement font maintenant face à une troisième poursuite",
-        "excerpt": "La Drug Enforcement Administration (DEA) fait maintenant face à une troisième contestation juridique des restrictions imposées par l’agence aux entreprises de cannabis en conjonction avec le changement de calendrier fédéral de l’administration Trump […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T17:59:42.032913+00:00"
-      }
-    },
-    {
-      "id": "9076092c989abed007d9",
-      "title": "North Carolina Officials Reveal Plan For State-Controlled Marijuana Dispensaries",
-      "url": "https://www.marijuanamoment.net/north-carolina-officials-reveal-plan-for-state-controlled-marijuana-dispensaries/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-24T13:46:48+00:00",
-      "collectedAt": "2026-11-24T17:59:39.642729+00:00",
-      "excerpt": "The North Carolina governor’s cannabis council is revealing more details about its draft proposal to legalize marijuana sales through a system of state-controlled dispensaries. Members of the North Carolina Advisory…",
-      "topics": [
-        "Lois & société",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-260059c95603a75ac833.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/16043513285_47926157fa_k.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "3c9e17ce1bffd9bdf54fac5823b68e31a7baecef59516dfe3cacc39eb83da91d",
-        "sourceTitle": "North Carolina Officials Reveal Plan For State-Controlled Marijuana Dispensaries",
-        "sourceExcerpt": "The North Carolina governor’s cannabis council is revealing more details about its draft proposal to legalize marijuana sales through a system of state-controlled dispensaries. Members of the North Carolina Advisory…",
-        "title": "Les autorités de Caroline du Nord révèlent un plan pour les dispensaires de marijuana contrôlés par l'État",
-        "excerpt": "Le conseil du cannabis du gouverneur de Caroline du Nord révèle plus de détails sur son projet de proposition visant à légaliser les ventes de marijuana par le biais d’un système de dispensaires contrôlés par l’État […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T17:59:42.032913+00:00"
-      }
-    },
-    {
-      "id": "2afbfae25140c6b56383",
-      "title": "Allemagne : des pharmaciens proposent d’expérimenter la vente de cannabis récréatif en pharmacie",
-      "url": "https://www.newsweed.fr/allemagne-pharmaciens-experimentation-vente-cannabis-pharmacie/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-24T13:44:48+00:00",
-      "collectedAt": "2026-11-24T17:59:39.642729+00:00",
-      "excerpt": "Plus de deux ans après la légalisation partielle du cannabis en Allemagne, la question de son approvisionnement à grande échelle n’est pas résolue. Alors que le gouvernement envisage de durcir les conditions d’accès au…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-e690e2d9238c398f7a85.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/pharmacie-allemagne-vente-cannabis.jpg"
-    },
-    {
-      "id": "9241e434d411e18e8bde",
-      "title": "White House Asks Congress To Keep Hemp Products Legal As GOP Senators Tell Trump To Close ‘Loophole’",
-      "url": "https://www.marijuanamoment.net/white-house-asks-congress-to-keep-hemp-products-legal-as-gop-senators-tell-trump-to-close-loophole/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-24T12:53:54+00:00",
-      "collectedAt": "2026-11-24T13:26:46.592138+00:00",
-      "excerpt": "The White House is pressing Congress to include provisions to keep certain hemp products federally legal in an end-of-year funding bill. Meanwhile a coalition of 14 Republican senators is urging President Donald Trump…",
-      "topics": [
-        "Lois & société",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-d890e1cdbe056bcdba92.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2024/03/white-house-marijuana-1.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "82cb88ea3951a75cc6c8f2b0e837f51f9a615ef60bce9156ca387ede7c30e4b6",
-        "sourceTitle": "White House Asks Congress To Keep Hemp Products Legal As GOP Senators Tell Trump To Close ‘Loophole’",
-        "sourceExcerpt": "The White House is pressing Congress to include provisions to keep certain hemp products federally legal in an end-of-year funding bill. Meanwhile a coalition of 14 Republican senators is urging President Donald Trump…",
-        "title": "La Maison Blanche demande au Congrès de garder les produits de chanvre légaux alors que les sénateurs républicains demandent à Trump de fermer «Loophole»",
-        "excerpt": "La Maison Blanche presse le Congrès d’inclure des dispositions pour garder certains produits de chanvre légaux au niveau fédéral dans un projet de loi de financement de fin d’année […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T13:27:06.822133+00:00"
-      }
-    },
-    {
-      "id": "6df2c2b7ed862f89238f",
-      "title": "Development of hemp with no detectable THC could give growers a way to cut crop losses",
-      "url": "https://hemptoday.net/development-of-hemp-with-no-detectable-thc-could-give-growers-a-way-to-cut-crop-losses/",
-      "source": "HempToday",
-      "sourceFeed": "https://hemptoday.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-24T12:10:38+00:00",
-      "collectedAt": "2026-11-24T13:26:46.592138+00:00",
-      "excerpt": "A Texas agricultural research agency said it has developed a hemp plant with no detectable THC, a trait that could reduce the risk of crop destruction for growers and make […]",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-d829e9d80083c90a1342.jpg",
-      "credit": "HempToday · image de l’article",
-      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/11/Jessup-Texas-AM-1000x635-1.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "f4d9d7c2d7d77c016ccf36072e150529158432c50e09b65ddcb5e44cdf19652d",
-        "sourceTitle": "Development of hemp with no detectable THC could give growers a way to cut crop losses",
-        "sourceExcerpt": "A Texas agricultural research agency said it has developed a hemp plant with no detectable THC, a trait that could reduce the risk of crop destruction for growers and make […]",
-        "title": "Le développement du chanvre sans THC détectable pourrait donner aux producteurs un moyen de réduire les pertes de récolte",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T13:27:06.822133+00:00"
-      }
-    },
-    {
-      "id": "70c0d2b612c93c660509",
-      "title": "Is Cannabis Legal in Thailand? Boom, Backlash and the Medical-Only Bill",
-      "url": "https://businessofcannabis.com/is-cannabis-legal-in-thailand-boom-backlash-and-the-medical-only-bill/",
-      "source": "Business of Cannabis",
-      "sourceFeed": "https://businessofcannabis.com/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-11-24T11:25:19+00:00",
-      "collectedAt": "2026-11-24T13:26:46.592138+00:00",
-      "excerpt": "Is cannabis legal in Thailand in 2026? Cannabis is decriminalised in Thailand but no longer freely sold. On June 26, 2025, a ministerial notification significantly restricted access to cannabis flower, in theory…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-113c044b88b0ef2145ae.webp",
-      "credit": "Business of Cannabis · image de l’article",
-      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/09/laurin-steffens-IVGZ6NsmyBI-unsplash-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "a05e09b0c1ce0cdcea16ad021b90a9c7dd2426f3e8e1aab2f2f175d9609ad5ab",
-        "sourceTitle": "Is Cannabis Legal in Thailand? Boom, Backlash and the Medical-Only Bill",
-        "sourceExcerpt": "Is cannabis legal in Thailand in 2026? Cannabis is decriminalised in Thailand but no longer freely sold. On June 26, 2025, a ministerial notification significantly restricted access to cannabis flower, in theory…",
-        "title": "Le cannabis est-il légal en Thaïlande? Boom, Backlash et la loi médicale seulement",
-        "excerpt": "Le cannabis est-il légal en Thaïlande en 2026 ? Le cannabis est décriminalisé en Thaïlande mais n’est plus vendu librement […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T13:27:06.822133+00:00"
-      }
-    },
-    {
-      "id": "b5e1b49a7db619f8d0a4",
-      "title": "DEA pushes back on cannabis biz lawsuits over rescheduling rules (Newsletter: November 24, 2026)",
-      "url": "https://www.marijuanamoment.net/dea-pushes-back-on-cannabis-biz-lawsuits-over-rescheduling-rules-newsletter-november-24-2026/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-24T11:12:27+00:00",
-      "collectedAt": "2026-11-24T13:26:46.592138+00:00",
-      "excerpt": "GOP senator pushes hemp THC ban; Bipartisan WI lawmakers talk marijuana cooperation; DoorDash’s hemp lobbying; Medical cannabis op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-da211490070f94c7bded.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2022/09/Screen-Shot-2022-09-26-at-10.40.21-AM-e1664215643829.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "20e104c866b295fecb752d6d288381a516fc4567d85f740747efb8945fec7bbd",
-        "sourceTitle": "DEA pushes back on cannabis biz lawsuits over rescheduling rules (Newsletter: November 24, 2026)",
-        "sourceExcerpt": "GOP senator pushes hemp THC ban; Bipartisan WI lawmakers talk marijuana cooperation; DoorDash’s hemp lobbying; Medical cannabis op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
-        "title": "La DEA repousse les poursuites contre le secteur du cannabis à propos des règles de rééchelonnement (Newsletter: 24 novembre 2026)",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T13:27:06.822133+00:00"
-      }
-    },
-    {
-      "id": "7b150cd3032d930fc04e",
-      "title": "Survey: 87% of U.S. Veterans Support Federal Medical Cannabis Legalization",
-      "url": "https://ganjapreneur.com/survey-87-of-u-s-veterans-support-federal-medical-cannabis-legalization/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-24T08:14:10+00:00",
-      "collectedAt": "2026-11-24T13:26:46.592138+00:00",
-      "excerpt": "Eighty-seven percent of U.S. military veterans support federal legalization of medical cannabis, according to an Iraq and Afghanistan Veterans of America (IAVA) survey published October 15. The survey also found 91% of…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-d7d2f887e14ce83aa4c9.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/07/cannabis-veterans.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "d34cb6c2ceb8557362290fa44c4a1ff2a52bc058d6217e4a0532fddf2ccb094f",
-        "sourceTitle": "Survey: 87% of U.S. Veterans Support Federal Medical Cannabis Legalization",
-        "sourceExcerpt": "Eighty-seven percent of U.S. military veterans support federal legalization of medical cannabis, according to an Iraq and Afghanistan Veterans of America (IAVA) survey published October 15. The survey also found 91% of…",
-        "title": "87% des vétérans américains soutiennent la légalisation du cannabis médical fédéral",
-        "excerpt": "Quatre-vingt-sept pour cent des anciens combattants de l’armée américaine soutiennent la légalisation fédérale du cannabis médical, selon un sondage de l’Irak et de l’Afghanistan Veterans of America (IAVA) publié le 15 octobre […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T13:27:06.822133+00:00"
-      }
-    },
-    {
-      "id": "15d816c793667e47c2e7",
-      "title": "Au Canada, le cannabis quotidien dépasse l’alcool chez les moins de 50 ans",
-      "url": "https://lecannabiste.com/au-canada-le-cannabis-quotidien-depasse-lalcool-chez-les-moins-de-50-ans/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-24T08:13:00+00:00",
-      "collectedAt": "2026-11-24T09:23:17.869117+00:00",
-      "excerpt": "Une étude nationale montre qu'au Canada l'usage quotidien de cannabis dépasse celui de l'alcool chez les moins de 50 ans, signe d'un basculement générationnel installé depuis la légalisation de 2018.",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-b0e3c02a040e12db71c9.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/generation-cannabis-alcool.webp"
-    },
-    {
-      "id": "9a18ab4394ea7da25ad6",
-      "title": "Study: More Canadians Consuming Cannabis Daily than Using Alcohol Daily",
-      "url": "https://ganjapreneur.com/study-more-canadians-consuming-cannabis-daily-than-using-alcohol-daily/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-24T08:05:46+00:00",
-      "collectedAt": "2026-11-24T13:26:46.592138+00:00",
-      "excerpt": "More Canadians are consuming cannabis daily or nearly every day compared to those using alcohol daily or near-daily, according to a study published Monday in the Canadian Medical Association Journal. The study analyzed…",
-      "topics": [
-        "Santé & recherche",
-        "Culture"
-      ],
-      "kind": "Article",
-      "image": "assets/live-d18dab5893f3e2b74778.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/nugwithflag.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "bb82252fefdb465d64fd7aedd231b24d594fd66f515253a69d7a3ae06c088075",
-        "sourceTitle": "Study: More Canadians Consuming Cannabis Daily than Using Alcohol Daily",
-        "sourceExcerpt": "More Canadians are consuming cannabis daily or nearly every day compared to those using alcohol daily or near-daily, according to a study published Monday in the Canadian Medical Association Journal. The study analyzed…",
-        "title": "Étude : Plus de Canadiens consomment du cannabis quotidiennement que de l’alcool quotidiennement",
-        "excerpt": "Plus de Canadiens consomment du cannabis tous les jours ou presque tous les jours par rapport à ceux qui consomment de l’alcool tous les jours ou presque, selon une étude publiée lundi dans le Journal de l’Association médicale canadienne […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T13:27:06.822133+00:00"
-      }
-    },
-    {
-      "id": "3532c70247e61335bdec",
-      "title": "Los Angeles Dispensary Workers Reach Tentative Agreement After Authorizing Strike",
-      "url": "https://ganjapreneur.com/los-angeles-dispensary-workers-reach-tentative-agreement-after-authorizing-strike/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-24T08:02:20+00:00",
-      "collectedAt": "2026-11-24T09:23:17.869117+00:00",
-      "excerpt": "Workers at Sweet Flower cannabis dispensaries in Los Angeles, California, represented by United Food and Commercial Workers (UFCW) Local 770, have come to a tentative agreement with the company on a new contract…",
-      "topics": [
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-2b2eee81d4408a3f8927.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/LosAng.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "d21132c897e36a5872a42d784fa79d0e6e67b7131504bf51fde36a88650fb514",
-        "sourceTitle": "Los Angeles Dispensary Workers Reach Tentative Agreement After Authorizing Strike",
-        "sourceExcerpt": "Workers at Sweet Flower cannabis dispensaries in Los Angeles, California, represented by United Food and Commercial Workers (UFCW) Local 770, have come to a tentative agreement with the company on a new contract…",
-        "title": "Les travailleurs des dispensaires de Los Angeles concluent un accord provisoire après avoir autorisé la grève",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-24T09:23:20.777631+00:00"
-      }
-    },
-    {
-      "id": "c3ade0aa7df75d209c1f",
-      "title": "Medizinalcannabis Strain Review: ZOIKS 31/1 MN – Moonlight Nectar",
-      "url": "https://www.hanf-magazin.com/medizin/cannabismedizin-allgemein/medizinalcannabis-strain-review-zoiks-31-1-mn-moonlight-nectar/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-24T07:00:00+00:00",
-      "collectedAt": "2026-11-24T09:23:17.869117+00:00",
-      "excerpt": "Genetik, Terpenprofil und Bestrahlungsstatus von Moonlight Nectar, und warum ein Sortenprospekt Angaben enthaelt, die nicht in einen oeffentlichen Beitrag gehoeren. Der Beitrag Medizinalcannabis Strain Review: ZOIKS…",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-6464c86b31146c48cf02.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/10/zoiks-31-1-mn-moonlight-nectar-bluete.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "1eff66ca91eee1ff2da75923f59106ac6cf5f484413961e61cdea23c10bef9c7",
-        "sourceTitle": "Medizinalcannabis Strain Review: ZOIKS 31/1 MN – Moonlight Nectar",
-        "sourceExcerpt": "Genetik, Terpenprofil und Bestrahlungsstatus von Moonlight Nectar, und warum ein Sortenprospekt Angaben enthaelt, die nicht in einen oeffentlichen Beitrag gehoeren. Der Beitrag Medizinalcannabis Strain Review: ZOIKS…",
-        "title": "Revue du strain médical de cannabis : ZOIKS 31/1 MN – Moonlight Nectar",
-        "excerpt": "Génétique, profil de terpènes et état de radiation de Moonlight Nectar, et pourquoi un prospectus de variété contient des indications qui ne relèvent pas d'un contenu public […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-24T09:23:20.777631+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13619,9 +13442,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 352,
-    "eligible": 352,
+    "available": 348,
+    "eligible": 348,
     "status": "ok",
-    "updatedAt": "2026-12-23T21:55:50.866151+00:00"
+    "updatedAt": "2026-12-24T15:44:09.553980+00:00"
   }
 }
