@@ -1,13 +1,21 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-23T15:52:27Z",
-  "last_success": "2026-12-23T15:52:27Z",
+  "checked_at": "2026-12-24T15:46:30Z",
+  "last_success": "2026-12-24T15:46:30Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 0,
+  "new_items": 2,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaSmdoVVF3MDctSWRGY2tWSmFFaXBWMTVxbVhHdEZ5aXU1U19XYUU5LUxtcDFLUjVZbWJsdEN2cEs5Sk9WY2g1RW5kQXBDd05BeEFkWUh6dDliR1dBbnljMmNjZlkzUnNrVlBlUGJPSVVzX29iVFE?oc=5",
+      "title": "Republic Technologies Inc. Market Cap – CSE:DOCT - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-23T04:06:06Z",
+      "first_seen": "2026-12-24T15:46:30Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FTFp5bWlHblBCeDRIVVQ1WGdrN25xUkZrSzB3V3JPX283V0xXT051cVZEY1pMVnc3ZVNfejU1VlF4Z2NVZExYYkpPM1J6TXFQM2lYNzRaUFhZbm9tZ0dOSEhabUhKWW9E?oc=5",
       "title": "What's Really in Your 10-OH-HHC? A CBD Manufacturer Investigated - Newsweed",
@@ -15,6 +23,14 @@
       "domain": "Newsweed",
       "published_at": "2026-12-22T09:37:15Z",
       "first_seen": "2026-12-22T15:58:29Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWpEc1oxdDFQOFJ2TFZhSG5iRGFqODlVSGpwR1FJLUdGd3l2TmtIMS11aHlEbG4wTmw2UF80U3QxQ0JIbXVwNjc4a1RlUDRnNTFqMTY2RlJzQ3g3NHBfd0JZMlNiNmEtams0WExvdmtISkxDZ0lNXzZldEpvR01TQmswOVlzazJYcDZYdHZuY21UcE5pakJqSXI3MnEyUy1ra3V2Z3g5Y0NuNGVxSzF4dFB1V1J0OTdsX1pV?oc=5",
+      "title": "Street artist Banksy says new mural on wall in Wales is his - Magzter",
+      "topic": "Vape & accessoires",
+      "domain": "Magzter",
+      "published_at": "2026-12-22T05:50:09Z",
+      "first_seen": "2026-12-24T15:46:30Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Wa01WVkU3NmVKYkNwTDB5RXJsOFdnTndJMWlXWEF3eUJwOUE5ekhpMlpRUGtvSkwxRGZscEtFT3dWV055aEc1Sm1nSFpxU0lKQTBoeDlEV1BYMU5sU1JlMWZ3THA0czA?oc=5",
@@ -951,22 +967,6 @@
       "domain": "Yahoo! Finance Canada",
       "published_at": "2026-11-17T18:58:12Z",
       "first_seen": "2026-11-13T09:20:24Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORU1NdUxGVlFJYjExaVdQUFdoVlZCRlFSOWRGTkNPLVoxY294azhIUVY1M0xsQzlxSUtLdjBxNWJKbTh1aWI5MHJuTEVaTU93ckJ6ZTV1emVXMUFLb2dXYU8tOG9rQWNNckxzVzZrMkt0UVd3cVlORnpweGJPUThycw?oc=5",
-      "title": "Still Smoking? Time to Upgrade Your Ritual - Hanf Magazin",
-      "topic": "Papier & cônes",
-      "domain": "Hanf Magazin",
-      "published_at": "2026-11-17T16:56:42Z",
-      "first_seen": "2026-11-18T09:26:05Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ05KaWFiZ09rdmhUUEZBVncxbTNNMXQtTEx4MVdjRUdRcGxnNFh5SDFaZi1oalctWU10cDBHeFJDdi1hcFlWcTgtLWFmMF9tamtQSUY5ME9mWmEwUkI5WE8xQkZLTUwtMFBtNUVSbExjMldBa1NlU21aMGgxU2VaQklySkxLZEVxSHV5UmlfcU02M2RsLVM0b2FBVHktNWIxZExEdDBjUGZ6eGRwY0tvY2NIMC12Vm44Wmx2ZDRJTFhMdEwwa0E?oc=5",
-      "title": "Treeform launches new website with cannabis packaging resources and compliance guides - MMJDaily",
-      "topic": "Packaging & chanvre",
-      "domain": "MMJDaily",
-      "published_at": "2026-11-17T16:16:56Z",
-      "first_seen": "2026-11-18T09:26:05Z"
     }
   ]
 }
