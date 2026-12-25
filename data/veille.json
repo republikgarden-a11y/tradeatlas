@@ -1,13 +1,21 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-24T15:46:30Z",
-  "last_success": "2026-12-24T15:46:30Z",
+  "checked_at": "2026-12-25T15:50:23Z",
+  "last_success": "2026-12-25T15:50:23Z",
   "topics_checked": 4,
   "successful_topics": 4,
   "new_items": 2,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XVHRsb0ZCR2lvekdEZm5ta3BLNDUwdW9EM05LQXJ0ZWlVYlNycm1fLXhPeC03ak82VWpYaVBGYzhXYmQ1QmJNZFMxM2xiVUlaMWRZR2d2ZHNCNlBWLTY5R2FyM3MyaDEzR1VGTjU0QzJ0TS0tOVZZ?oc=5",
+      "title": "Smoore International Holdings Limited Market Cap – HKEX:6969 - TradingView",
+      "topic": "Fabricants & marques suivis",
+      "domain": "TradingView",
+      "published_at": "2026-12-23T20:52:45Z",
+      "first_seen": "2026-12-25T15:50:23Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaSmdoVVF3MDctSWRGY2tWSmFFaXBWMTVxbVhHdEZ5aXU1U19XYUU5LUxtcDFLUjVZbWJsdEN2cEs5Sk9WY2g1RW5kQXBDd05BeEFkWUh6dDliR1dBbnljMmNjZlkzUnNrVlBlUGJPSVVzX29iVFE?oc=5",
       "title": "Republic Technologies Inc. Market Cap – CSE:DOCT - TradingView",
@@ -55,6 +63,14 @@
       "domain": "Igeekphone.com",
       "published_at": "2026-12-21T08:37:27Z",
       "first_seen": "2026-12-21T17:59:24Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUxmWm1SbkhrZ3lXZjJucjIzTG1tcUxTTlhRNE56cVJ3SDhtQVFWd1pLclhmMkJOVUNVN0gteEd5WTdyc3ZydDJCaWkyVFB5Wmg5czZFNzIxdWRVS2MtbkdnYkpYRlFvYU9aOUs1d1pTTGpfZTc4eHBzUDY5Q29xWU51eGhWcndIZkJydmtiZmw0eUhVV0pVT0lhbW1BbVBTZm5OdW1TZFppMVphUGNaM0Jzb9IBtwFBVV95cUxNaWYwRDNoMlJ4a3Z1OGp2Vm9QTHdrU004WGNwOFBBSXRjNjRna0RuZ09FT0dPQ1JEdGI1X1F3dEpjdF9fMWtEczBaaG91VUR3TEJya3BEbTQ1NG1OSk5KODNSa29KZUY0WUJjV0kyWHlFbXctMVpjLXVVdkx6am90NG4xejRsV1FWWC1TbTlId045aGZ6M2NJdUVaQXM1R3lxX3dmRkdaTk5MaEY4Y0RJLS0wamdiSVk?oc=5",
+      "title": "UK street artist Banksy claims latest mural in Wales - Kuwait Times",
+      "topic": "Vape & accessoires",
+      "domain": "Kuwait Times",
+      "published_at": "2026-12-19T15:21:27Z",
+      "first_seen": "2026-12-25T15:50:23Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTdtdDZPaE04ME1oMVY5MmNpTkwxck9IZERvTDAwUnpCeUdJalpTSlg3cnIwTTFsNlcybDdCN0Z5Z1JkX0NGQjV1cVJwTHJsRktrbHBPbzdYT1FxWExXYzdxWVZMZklBY0x2dkRSMEtGR2VuelhXb2hXR3p1UWVQa1NHZ0FFS044emdfSndmd3dsdThUYVdhVzBEa2JyTUZrY2ZqOTZCQ0VUTy05M01WdklfNUFtbURYOTI1bVVXakZlUTUw?oc=5",
@@ -951,22 +967,6 @@
       "domain": "Cannabis Business Times",
       "published_at": "2026-11-19T00:26:11Z",
       "first_seen": "2026-11-19T09:29:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1RxSmJCdlJtaWQxUFB0bjNhUFdFR0ItQmpTLUtCcFFzU0h0dEVmVUZEcHBsUXJ5RUdDa3RPUmZ6a1VSY21QaklnZ2tncF9MNVNKZkdaZzBrdzNYX1VaQ2p2X183Nlp5QTVGbHc1T0M5aVFqNXZWdXdEeEN0cWxuMV9xelNYbmZqS21qV0paSzlmUzA?oc=5",
-      "title": "Five Questions With Sean Knutsen Of Boveda - Cigar Aficionado",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Cigar Aficionado",
-      "published_at": "2026-11-18T19:14:43Z",
-      "first_seen": "2026-11-19T09:29:22Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCQ1pGdlVvM2hDR2dwZThZbW9EMEx2VUpOQ2VqRTRIUS13Y1RwSG5WSUl4RGE5ZzQtbE9WeVNSMjlWc1dvV01xVmp1azc1Z3FyUzdEbmNn?oc=5",
-      "title": "Republic Technologies Inc. (DOCT.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo! Finance Canada",
-      "published_at": "2026-11-17T18:58:12Z",
-      "first_seen": "2026-11-13T09:20:24Z"
     }
   ]
 }
