@@ -1,0 +1,241 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-25T15:45:37.881900+00:00",
+  "lastSuccess": "2026-12-25T15:45:37.881900+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-25T15:45:37.881900+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-25T15:45:37.881900+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 8,
+      "checkedAt": "2026-12-25T15:45:37.881900+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-25T15:45:37.881900+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-25T15:45:37.881900+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-25T15:45:37.881900+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-25T15:45:37.881900+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-25T15:45:37.881900+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-25T15:45:37.881900+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "fccd7414ed74dd4e8f13",
+      "title": "Researchers Are On Track To Publish A Record Number Of Marijuana Studies This Year, NORML Analysis Shows",
+      "url": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-25T15:27:43+00:00",
+      "collectedAt": "2026-12-25T15:45:37.881900+00:00",
+      "excerpt": "For the sixth year in a row, researchers worldwide have published more than 4,000 scientific papers related to marijuana—and they are on track to set a new annual record in 2026, according to a new analysis by the…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-be8b258ef8f5ec2a3f1b.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-8.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3fb2b8f33a7424a26d603064fdea4e1a3bb7cda51247775889936b6dbe45fce8",
+        "sourceTitle": "Researchers Are On Track To Publish A Record Number Of Marijuana Studies This Year, NORML Analysis Shows",
+        "sourceExcerpt": "For the sixth year in a row, researchers worldwide have published more than 4,000 scientific papers related to marijuana—and they are on track to set a new annual record in 2026, according to a new analysis by the…",
+        "title": "Les chercheurs sont sur la bonne voie pour publier un nombre record d’études sur la marijuana cette année, selon une analyse de NORML",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-25T15:45:41.587502+00:00"
+      }
+    },
+    {
+      "id": "3301bd5e2cb56429c8a1",
+      "title": "750 Apotheken, 400 Patienten: Frankreichs Medizinalcannabis steckt in der Warteschleife",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/750-apotheken-400-patienten-frankreichs-medizinalcannabis-steckt-in-der-warteschleife/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-25T07:00:00+00:00",
+      "collectedAt": "2026-12-25T15:45:37.881900+00:00",
+      "excerpt": "Frankreich hat ein neues Paradox in der Cannabismedizin. Die Arzneimittelbehörde ANSM hat am 15. Dezember 2026 die Liste der Apotheken erweitert, die Medizinalcannabis bestellen und abgeben dürfen, auf fast 750.…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f4cafcd57025e0cf043e.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-makroaufnahme-einer-cannabisbluete-mit-tr-featured-85244.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "f658c44cc47cf5d6de8b0801dab00634ebfa0612afa3cd6c2dcb3bb5e3741e52",
+        "sourceTitle": "750 Apotheken, 400 Patienten: Frankreichs Medizinalcannabis steckt in der Warteschleife",
+        "sourceExcerpt": "Frankreich hat ein neues Paradox in der Cannabismedizin. Die Arzneimittelbehörde ANSM hat am 15. Dezember 2026 die Liste der Apotheken erweitert, die Medizinalcannabis bestellen und abgeben dürfen, auf fast 750.…",
+        "title": "750 pharmacies, 400 patients : le cannabis médical en France se trouve dans la file d'attente",
+        "excerpt": "Le français a un nouveau paradoxe dans la médecine du cannabis. L'agence de réglementation des médicaments ANSM a étendu le 15 décembre 2026 la liste des pharmacies autorisées à commander et à distribuer du cannabis médical, à près de 750 […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-25T15:45:41.587502+00:00"
+      }
+    },
+    {
+      "id": "00c43d66dd10778e6f3e",
+      "title": "Hawaii Governor Issues Mass Pardon For Marijuana Possession And Other Low-Level Drug Convictions, Giving Relief To More Than 10,000 People",
+      "url": "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T23:34:02+00:00",
+      "collectedAt": "2026-12-25T15:45:37.881900+00:00",
+      "excerpt": "Hawaii’s governor has pardoned more than 10,000 people for low-level drug convictions dating back to the 1970s, including marijuana possession—taking the clemency step as lawmakers have repeatedly failed to send him a…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3b716ffe763be8382b8c.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/05/marijuana-handcuffs-2.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "de495a00cc0b236bf4760e2aff9197e719fc4e6930e9cbd705722c630591a7c6",
+        "sourceTitle": "Hawaii Governor Issues Mass Pardon For Marijuana Possession And Other Low-Level Drug Convictions, Giving Relief To More Than 10,000 People",
+        "sourceExcerpt": "Hawaii’s governor has pardoned more than 10,000 people for low-level drug convictions dating back to the 1970s, including marijuana possession—taking the clemency step as lawmakers have repeatedly failed to send him a…",
+        "title": "Le gouverneur d'Hawaï accorde un pardon de masse pour possession de marijuana et autres condamnations pour drogue de bas niveau, soulageant plus de 10 000 personnes",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-25T15:45:41.587502+00:00"
+      }
+    },
+    {
+      "id": "480352250a750a935339",
+      "title": "Chanvre aux États-Unis : la loi de Trump dérègle la culture, erreur de rédaction incluse",
+      "url": "https://lecannabiste.com/chanvre-aux-etats-unis-la-loi-de-trump-deregle-la-culture-erreur-de-redaction-incluse/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-24T18:36:00+00:00",
+      "collectedAt": "2026-12-24T21:58:37.476518+00:00",
+      "excerpt": "Le Farm Bill signé le 23 décembre allège la culture du chanvre industriel aux États-Unis, mais une erreur de rédaction fait du chanvre légal une infraction sur le papier.",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6fb1050254a885816fb4.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/capitole-chanvre.webp"
+    },
+    {
+      "id": "857a0abc4aa3d0e89649",
+      "title": "Federal Marijuana Rescheduling Has Been Followed By ‘One Turn After Another On A Roller Coaster,’ Top Missouri Cannabis Regulator Says",
+      "url": "https://www.marijuanamoment.net/federal-marijuana-rescheduling-has-been-followed-by-one-turn-after-another-on-a-roller-coaster-top-missouri-cannabis-regulator-says/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-24T16:03:45+00:00",
+      "collectedAt": "2026-12-24T18:43:39.442836+00:00",
+      "excerpt": "“By some measures, we have a very successful program, and that doesn’t mean it’s easy, particularly for the operators.” By Rebecca Rivas, Missouri Independent Missouri issued 42 marijuana microbusiness licenses in…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-2bbbc27ef7ab43bf7c6d.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/03/Grow_Max-Jackson_0023.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "894f332cb02390c3f61f12de8bc67da6f6d26712a9286c93996886329117cd7d",
+        "sourceTitle": "Federal Marijuana Rescheduling Has Been Followed By ‘One Turn After Another On A Roller Coaster,’ Top Missouri Cannabis Regulator Says",
+        "sourceExcerpt": "“By some measures, we have a very successful program, and that doesn’t mean it’s easy, particularly for the operators.” By Rebecca Rivas, Missouri Independent Missouri issued 42 marijuana microbusiness licenses in…",
+        "title": "Le rééchelonnement fédéral de la marijuana a été suivi par «un tour après l'autre sur un roller-coaster», selon le principal régulateur du cannabis du Missouri",
+        "excerpt": "\"Par certaines mesures, nous avons un programme très réussi, et cela ne signifie pas que c'est facile, en particulier pour les opérateurs.\" […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-24T18:43:41.094559+00:00"
+      }
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-25",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 4,
+    "eligible": 4,
+    "status": "ok",
+    "updatedAt": "2026-12-25T15:45:41.587502+00:00"
+  }
+}
