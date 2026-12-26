@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-26T14:55:55.238103+00:00",
-  "lastSuccess": "2026-12-26T14:55:55.238103+00:00",
+  "attemptedAt": "2026-12-26T17:40:20.548940+00:00",
+  "lastSuccess": "2026-12-26T17:40:20.548940+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,99 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+      "checkedAt": "2026-12-26T17:40:20.548940+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+      "checkedAt": "2026-12-26T17:40:20.548940+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-26T17:40:20.548940+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+      "checkedAt": "2026-12-26T17:40:20.548940+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+      "checkedAt": "2026-12-26T17:40:20.548940+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+      "checkedAt": "2026-12-26T17:40:20.548940+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+      "checkedAt": "2026-12-26T17:40:20.548940+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+      "checkedAt": "2026-12-26T17:40:20.548940+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+      "checkedAt": "2026-12-26T17:40:20.548940+00:00"
     }
   ],
   "items": [
+    {
+      "id": "92cac048458a54fa5853",
+      "title": "White House Office Overseeing War On Drugs Still Isn’t Meeting Legal Requirements To Measure Effectiveness Of Its Efforts, Federal Watchdog Says",
+      "url": "https://www.marijuanamoment.net/white-house-office-overseeing-war-on-drugs-still-isnt-meeting-legal-requirements-to-measure-effectiveness-of-its-efforts-federal-watchdog-says/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-26T16:44:13+00:00",
+      "collectedAt": "2026-12-26T17:40:20.548940+00:00",
+      "excerpt": "“It’s just inexcusable that they still don’t even have measurements and targets for some of the goals that have been set in statute.” By Morgan Sweeney, The Center Square The federal office overseeing the nation’s drug…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d890e1cdbe056bcdba92.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2024/03/white-house-marijuana-1.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "2a1bfed7d0297754924158e3322bc7c6b7f967234ce8869c54cd36a5ee33c4ec",
+        "sourceTitle": "White House Office Overseeing War On Drugs Still Isn’t Meeting Legal Requirements To Measure Effectiveness Of Its Efforts, Federal Watchdog Says",
+        "sourceExcerpt": "“It’s just inexcusable that they still don’t even have measurements and targets for some of the goals that have been set in statute.” By Morgan Sweeney, The Center Square The federal office overseeing the nation’s drug…",
+        "title": "Le bureau de la Maison Blanche chargé de superviser la guerre contre la drogue ne répond toujours pas aux exigences légales pour mesurer l'efficacité de ses efforts, selon le chien de garde fédéral",
+        "excerpt": "\"C'est juste inexcusable qu'ils n'aient même pas de mesures et de cibles pour certains des objectifs qui ont été fixés dans la loi.\" […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-26T17:40:22.092670+00:00"
+      }
+    },
     {
       "id": "559b1278d4056f22da6a",
       "title": "New Hampshire Medical Marijuana Businesses Could Trade Across State And National Borders Under New Bill",
@@ -238,9 +271,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 3,
-    "eligible": 3,
+    "available": 4,
+    "eligible": 4,
     "status": "ok",
-    "updatedAt": "2026-12-26T14:55:58.738555+00:00"
+    "updatedAt": "2026-12-26T17:40:22.092670+00:00"
   }
 }
