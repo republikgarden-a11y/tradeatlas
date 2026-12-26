@@ -1,0 +1,246 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-26T14:55:55.238103+00:00",
+  "lastSuccess": "2026-12-26T14:55:55.238103+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 4,
+      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 5,
+      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-26T14:55:55.238103+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "559b1278d4056f22da6a",
+      "title": "New Hampshire Medical Marijuana Businesses Could Trade Across State And National Borders Under New Bill",
+      "url": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-26T14:27:27+00:00",
+      "collectedAt": "2026-12-26T14:55:55.238103+00:00",
+      "excerpt": "A New Hampshire lawmaker filed a bill to let the state’s medical marijuana businesses buy and sell cannabis across state lines and internationally if federal policy allows it—while also ending a requirement that…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9503bde2a7408edc2a80.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/get-budding-72798-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f44be54e379cea01f2a9ca490e01aee25f0a08789d344d0bdc8eaa7d0d247809",
+        "sourceTitle": "New Hampshire Medical Marijuana Businesses Could Trade Across State And National Borders Under New Bill",
+        "sourceExcerpt": "A New Hampshire lawmaker filed a bill to let the state’s medical marijuana businesses buy and sell cannabis across state lines and internationally if federal policy allows it—while also ending a requirement that…",
+        "title": "Les entreprises de marijuana médicale du New Hampshire pourraient faire du commerce au-delà des frontières nationales et des États-Unis en vertu d'un nouveau projet de loi",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-26T14:55:58.738555+00:00"
+      }
+    },
+    {
+      "id": "563ffc94ac39bd71af18",
+      "title": "Cannabis et Ozempic : le cumul qui met l’estomac à rude épreuve",
+      "url": "https://lecannabiste.com/cannabis-et-ozempic-le-cumul-qui-met-lestomac-a-rude-epreuve/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-26T07:07:00+00:00",
+      "collectedAt": "2026-12-26T14:55:55.238103+00:00",
+      "excerpt": "Cannabis et médicaments GLP-1 ralentissent tous deux l'estomac : un brief clinique alerte sur le cumul de nausées et de vomissements, cas à l'appui.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d1db6fdec08f63537609.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/featured-10.webp"
+    },
+    {
+      "id": "27ebaf87c9c04a9704a4",
+      "title": "Indoor-Grow im Winter: kalte Zuluft, trockene Heizungsluft und die Nacht",
+      "url": "https://www.hanf-magazin.com/growing/indoor-growing/indoor-grow-winter-zuluft-luftfeuchte-nachttemperatur/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-26T07:00:00+00:00",
+      "collectedAt": "2026-12-26T14:55:55.238103+00:00",
+      "excerpt": "Kalte Zuluft, trockene Heizungsluft und ein Temperatursturz in der Dunkelphase: drei Wintereffekte, die im Sommer nicht auftreten, und was dagegen hilft. Der Beitrag Indoor-Grow im Winter: kalte Zuluft, trockene…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-0cc57fccb36948685ad0.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-gesunde-cannabispflanzen-im-hellen-indoo-featured-84519.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "805f077bf5d1fecbfa0de4e5a4d0075e45a8ec9cfc811f8b0fff5d0521ec62e0",
+        "sourceTitle": "Indoor-Grow im Winter: kalte Zuluft, trockene Heizungsluft und die Nacht",
+        "sourceExcerpt": "Kalte Zuluft, trockene Heizungsluft und ein Temperatursturz in der Dunkelphase: drei Wintereffekte, die im Sommer nicht auftreten, und was dagegen hilft. Der Beitrag Indoor-Grow im Winter: kalte Zuluft, trockene…",
+        "title": "Culture de chanvre à l'intérieur en hiver : air froid entrant, air chauffé sec et la nuit",
+        "excerpt": "Air froid entrant, air chauffé sec et une chute de température pendant la phase sombre : trois effets hivernaux qui ne se produisent pas en été, et ce qui y remédie […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-26T14:55:58.738555+00:00"
+      }
+    },
+    {
+      "id": "c3a55af8c915da0ee20e",
+      "title": "Virginie : 9 patients du cannabis médical sur 10 réduisent leurs antidouleurs",
+      "url": "https://lecannabiste.com/virginie-9-patients-du-cannabis-medical-sur-10-reduisent-leurs-antidouleurs/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-25T19:39:00+00:00",
+      "collectedAt": "2026-12-25T21:56:45.745839+00:00",
+      "excerpt": "Dans l'enquête officielle de la Cannabis Control Authority de Virginie, 91 % des patients déclarent réduire leurs antidouleurs sur ordonnance, mais 68 % jugent le prix déraisonnable.",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-2f9f567a542458254417.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/featured-9.webp"
+    },
+    {
+      "id": "cc55ef1c156226e4083a",
+      "title": "Cannabis au volant : Hawaï écarte les tests de sobriété routiers",
+      "url": "https://lecannabiste.com/cannabis-au-volant-hawai-ecarte-les-tests-de-sobriete-routiers/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-25T16:33:00+00:00",
+      "collectedAt": "2026-12-25T18:43:00.577425+00:00",
+      "excerpt": "À trois voix contre deux, la Cour suprême d'Hawaï juge que les tests de sobriété au bord de la route ne prouvent pas la conduite sous cannabis.",
+      "topics": [
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b9ee6451e4c7a6cc6cf1.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/controle-nocturne-une.webp"
+    },
+    {
+      "id": "fccd7414ed74dd4e8f13",
+      "title": "Researchers Are On Track To Publish A Record Number Of Marijuana Studies This Year, NORML Analysis Shows",
+      "url": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-25T15:27:43+00:00",
+      "collectedAt": "2026-12-25T15:45:37.881900+00:00",
+      "excerpt": "For the sixth year in a row, researchers worldwide have published more than 4,000 scientific papers related to marijuana—and they are on track to set a new annual record in 2026, according to a new analysis by the…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-be8b258ef8f5ec2a3f1b.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-8.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3fb2b8f33a7424a26d603064fdea4e1a3bb7cda51247775889936b6dbe45fce8",
+        "sourceTitle": "Researchers Are On Track To Publish A Record Number Of Marijuana Studies This Year, NORML Analysis Shows",
+        "sourceExcerpt": "For the sixth year in a row, researchers worldwide have published more than 4,000 scientific papers related to marijuana—and they are on track to set a new annual record in 2026, according to a new analysis by the…",
+        "title": "Les chercheurs sont sur la bonne voie pour publier un nombre record d’études sur la marijuana cette année, selon une analyse de NORML",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-25T15:45:41.587502+00:00"
+      }
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-26",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 3,
+    "eligible": 3,
+    "status": "ok",
+    "updatedAt": "2026-12-26T14:55:58.738555+00:00"
+  }
+}
