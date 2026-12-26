@@ -1,13 +1,21 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-25T15:50:23Z",
-  "last_success": "2026-12-25T15:50:23Z",
+  "checked_at": "2026-12-26T14:59:46Z",
+  "last_success": "2026-12-26T14:59:46Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 2,
+  "new_items": 1,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEx6UlZJSnpxWXBUNmlqRC12N2pEN1F3Q3J5T3YtR05qNFF1V3J0bUxuZjkxOXc2cXFOaF9NblNoT1c1SXE1eENidHFKQ1QxNlRGZC0wNE1TZXNqVWJtR2tlV1NRUVJrZlpmQkVQcWRudXUzOHJvWEp2bVpvUVoydmNoRC1GaXN5SXJBQi1BcGhOTjFWU1htakJ3eTIxTHhfajF0UlhWS1hhNEgtZDY3dGdURmc5QjFsQ1h3Qk9SczRxeFJOX1YxM0ZzamhPcHZZanfSAdcBQVVfeXFMTTRPSXJ5ZUZNUm52RGxUcGVTb3RtNUFCOGdILWJObHMyZ09Zcll3S19DeWdOcW1scGpPZ0l1TXdienhtYVNiODVscl9GX3M3dGxzZGE1eE1tOXVmQi13ZGt2d3U0THZBX3JUeERzN3dxSUxDWjV2NkhoZHhRX2JqRG8zSWt5dnVMNjc0eWkzeTRIWHJXOGd6ZlZCbk5LSzloQnNNc1duNDQxckhKMzEwb01hbC1HVnV1dFBkRVhmaXJoX3BsOWFZVU5rRzhTbVdvcmg4TEp1NWM?oc=5",
+      "title": "Large quantity of banned smoking cones and rolling paper seized: 70 boxes found from suspect, total 3,800 s... - Bhaskar English",
+      "topic": "Vape & accessoires",
+      "domain": "Bhaskar English",
+      "published_at": "2026-12-26T12:52:27Z",
+      "first_seen": "2026-12-26T14:59:46Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XVHRsb0ZCR2lvekdEZm5ta3BLNDUwdW9EM05LQXJ0ZWlVYlNycm1fLXhPeC03ak82VWpYaVBGYzhXYmQ1QmJNZFMxM2xiVUlaMWRZR2d2ZHNCNlBWLTY5R2FyM3MyaDEzR1VGTjU0QzJ0TS0tOVZZ?oc=5",
       "title": "Smoore International Holdings Limited Market Cap – HKEX:6969 - TradingView",
@@ -959,14 +967,6 @@
       "domain": "Sage Journals",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen": "2026-11-22T09:07:53Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeDBzT0hZc1VOVWthZkhmMTR1Q2Y5M1h0S0JhUzBnclU1VjJheXBWdUlZeGlDOHJnVWZGVjZSUHc3VEFjY3VmTjNBSHpBbzk5ODl1UUtpSTRhWTIyUmhEeFFOX2JaeWo3VEhuWGFMa19PRF9adU9ha3ZmS2V2NXhsanFVUEFtNG9hQnE5Q1htbm9ETDdQbnFZbmFXYm9YUFZGSU14YlhjcFA1TkhzLTN3LWlBQWRWbjRKSDZoc2JzdGJDUTZBcGE4UWZfOGdSZWt4ZkRCUy1rd1hfVlVKQ212dW4yOVJUdUZWTGJRMUtZcw?oc=5",
-      "title": "Vibe Packaging Now Offers a Certified Child-Resistant, Resealable Can End for Cannabis Beverages - Cannabis Business Times",
-      "topic": "Packaging & chanvre",
-      "domain": "Cannabis Business Times",
-      "published_at": "2026-11-19T00:26:11Z",
-      "first_seen": "2026-11-19T09:29:22Z"
     }
   ]
 }
