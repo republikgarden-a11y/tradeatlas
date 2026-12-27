@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-27T15:23:20.935597+00:00",
-  "lastSuccess": "2026-12-27T15:23:20.935597+00:00",
+  "attemptedAt": "2026-12-27T18:03:48.027060+00:00",
+  "lastSuccess": "2026-12-27T18:03:48.027060+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,135 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-27T15:23:20.935597+00:00"
+      "checkedAt": "2026-12-27T18:03:48.027060+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-27T15:23:20.935597+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-27T18:03:48.027060+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-27T15:23:20.935597+00:00"
+      "count": 4,
+      "checkedAt": "2026-12-27T18:03:48.027060+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-27T15:23:20.935597+00:00"
+      "checkedAt": "2026-12-27T18:03:48.027060+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-27T15:23:20.935597+00:00"
+      "checkedAt": "2026-12-27T18:03:48.027060+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-27T15:23:20.935597+00:00"
+      "checkedAt": "2026-12-27T18:03:48.027060+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-27T15:23:20.935597+00:00"
+      "checkedAt": "2026-12-27T18:03:48.027060+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-27T15:23:20.935597+00:00"
+      "checkedAt": "2026-12-27T18:03:48.027060+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-27T15:23:20.935597+00:00"
+      "checkedAt": "2026-12-27T18:03:48.027060+00:00"
     }
   ],
   "items": [
+    {
+      "id": "48bfcab55a84ae99b872",
+      "title": "The Federal Hemp Ban Is Already Disrupting Spring Planting Decisions, And Many Farmers May Abandon The Crop If Congress Doesn’t Act (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/the-federal-hemp-ban-is-already-disrupting-spring-planting-decisions-and-many-farmers-may-abandon-the-crop-if-congress-doesnt-act-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-27T16:24:46+00:00",
+      "collectedAt": "2026-12-27T18:03:48.027060+00:00",
+      "excerpt": "“I firmly believe industrial hemp has a significant role to play in the future of American agriculture.” By Ben Watson via Daily Montanan In the small farming community of Fairfield, Montana, where I grew up, our family…",
+      "topics": [
+        "Lois & société",
+        "Chanvre",
+        "Culture"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-18329185a19037c2e52a.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/02/cannabis-2773112_1280-e1550522099138.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "c542d396d8acd2caaf1b36cdd445902f27943f0e65a7735d538666be3a2119a2",
+        "sourceTitle": "The Federal Hemp Ban Is Already Disrupting Spring Planting Decisions, And Many Farmers May Abandon The Crop If Congress Doesn’t Act (Op-Ed)",
+        "sourceExcerpt": "“I firmly believe industrial hemp has a significant role to play in the future of American agriculture.” By Ben Watson via Daily Montanan In the small farming community of Fairfield, Montana, where I grew up, our family…",
+        "title": "L'interdiction fédérale du chanvre perturbe déjà les décisions de plantation au printemps, et de nombreux agriculteurs peuvent abandonner la culture si le Congrès n'agit pas (Tribune)",
+        "excerpt": "« Je crois fermement que le chanvre industriel a un rôle important à jouer dans l’avenir de l’agriculture américaine. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-27T18:03:50.072900+00:00"
+      }
+    },
+    {
+      "id": "b8e196aa80e64a0bc134",
+      "title": "Michigan Governor Pledges To Sign Marijuana Testing Bill Aimed At Stopping THC ‘Potency Inflation’ Though New State-Run Lab",
+      "url": "https://www.marijuanamoment.net/michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-at-stopping-thc-potency-inflation-though-new-state-run-lab/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-27T15:48:19+00:00",
+      "collectedAt": "2026-12-27T18:03:48.027060+00:00",
+      "excerpt": "Michigan’s governor says she will sign a bill to let state regulators run their own marijuana testing laboratory, giving officials a way to double-check results from private facilities amid concerns about contaminated…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-41db9bba198b1a5380c9.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-leaf-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "82be2b5f80d36bf8d1178779c619cd39138120e192b0683c4744e260a30a0c2c",
+        "sourceTitle": "Michigan Governor Pledges To Sign Marijuana Testing Bill Aimed At Stopping THC ‘Potency Inflation’ Though New State-Run Lab",
+        "sourceExcerpt": "Michigan’s governor says she will sign a bill to let state regulators run their own marijuana testing laboratory, giving officials a way to double-check results from private facilities amid concerns about contaminated…",
+        "title": "Le gouverneur du Michigan s'engage à signer un projet de loi sur les tests de marijuana visant à arrêter l'inflation de potentiel du THC, bien que le nouveau laboratoire d'État",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-27T18:03:50.072900+00:00"
+      }
+    },
     {
       "id": "3e2d0784d0b4fdba47b3",
       "title": "Hawaï gracie plus de 10 000 condamnés de la drogue, cannabis compris",
@@ -164,9 +233,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 2,
-    "eligible": 2,
+    "available": 4,
+    "eligible": 4,
     "status": "ok",
-    "updatedAt": "2026-12-27T15:23:25.396908+00:00"
+    "updatedAt": "2026-12-27T18:03:50.072900+00:00"
   }
 }
