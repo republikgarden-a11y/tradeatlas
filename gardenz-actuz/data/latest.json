@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-29T16:34:27.882855+00:00",
-  "lastSuccess": "2026-12-29T16:34:27.882855+00:00",
+  "attemptedAt": "2026-12-29T19:56:41.365494+00:00",
+  "lastSuccess": "2026-12-29T19:56:41.365494+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,99 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
+      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
+      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
+      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
+      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
+      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
+      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
+      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
+      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
+      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
     }
   ],
   "items": [
+    {
+      "id": "ea9c782a0e6f85d72059",
+      "title": "New York Lawmaker’s Bill Aims To Fix Local Marijuana Tax Payments After Comptroller Warns Of ‘Discrepancies And Confusion’",
+      "url": "https://www.marijuanamoment.net/new-york-lawmakers-bill-aims-to-fix-local-marijuana-tax-payments-after-comptroller-warns-of-discrepancies-and-confusion/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T17:41:47+00:00",
+      "collectedAt": "2026-12-29T19:56:41.365494+00:00",
+      "excerpt": "A Republican New York lawmaker has drafted a bill to change how local marijuana tax revenue shares are calculated for communities that host dispensaries, after the state comptroller said the process for distributing…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4298010c9977ad486d6e.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-31.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "6a5479013977d5ccbcf75637205d4065b1373dbbc2c326a56c050254c05ff472",
+        "sourceTitle": "New York Lawmaker’s Bill Aims To Fix Local Marijuana Tax Payments After Comptroller Warns Of ‘Discrepancies And Confusion’",
+        "sourceExcerpt": "A Republican New York lawmaker has drafted a bill to change how local marijuana tax revenue shares are calculated for communities that host dispensaries, after the state comptroller said the process for distributing…",
+        "title": "Le projet de loi du législateur de New York vise à corriger les paiements d’impôts locaux sur la marijuana après que le contrôleur a mis en garde contre « les divergences et la confusion »",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T19:56:43.406907+00:00"
+      }
+    },
     {
       "id": "ace8813153d50747c70c",
       "title": "Lack Of Federal DEA Registration Won’t Trigger State Action Against Medical Marijuana Businesses, Mississippi Officials Say",
@@ -13418,9 +13451,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 352,
-    "eligible": 352,
+    "available": 353,
+    "eligible": 353,
     "status": "ok",
-    "updatedAt": "2026-12-29T16:34:31.396477+00:00"
+    "updatedAt": "2026-12-29T19:56:43.406907+00:00"
   }
 }
