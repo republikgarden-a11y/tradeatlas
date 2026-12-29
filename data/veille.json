@@ -1,13 +1,23 @@
 {
   "schema": 1,
-  "status": "ok",
-  "checked_at": "2026-12-28T19:15:08Z",
-  "last_success": "2026-12-28T19:15:08Z",
+  "status": "partial",
+  "checked_at": "2026-12-29T16:38:23Z",
+  "last_success": "2026-12-29T16:38:23Z",
   "topics_checked": 4,
-  "successful_topics": 4,
+  "successful_topics": 3,
   "new_items": 1,
-  "errors": [],
+  "errors": [
+    "Google News · Fabricants & marques suivis: HTTP 429 HTTP Error 429: Too Many Requests"
+  ],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPck5NenQybW5Pb09DQWVvbV9GU2lzZEt2V0x2ZFRjQ2FPdW1qOUhYTDRYYlRTVEUtdWpUeWt2RkhPLVVWNVdMNEs3aDNVSkFlX0JyVW42ZF9faFNLZFZUTU52NXlXaFNIQmNtb3V3SlQ0bkpBVjZDenBJUnZfTWhsQVd5TkdIckxIMV9vUDRB?oc=5",
+      "title": "The Tempering Step Behind a Consistent Cannabis Chocolate - Cannabis & Tech Today",
+      "topic": "Packaging & chanvre",
+      "domain": "Cannabis & Tech Today",
+      "published_at": "2026-12-29T13:07:06Z",
+      "first_seen": "2026-12-29T16:38:23Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5xcUVKWEIwU1ZUaFlhcHNYT2Fib0hReXp1eWFjc245dUhBQUl6SnpUakpKcjNBWE80OTh2cEtXYw?oc=5",
       "title": "KushCo - Cannabis packaging and distribution - yespress.io",
@@ -21,7 +31,7 @@
       "title": "Large quantity of banned smoking cones and rolling paper seized: 70 boxes found from suspect, total 3,800 s... - Bhaskar English",
       "topic": "Vape & accessoires",
       "domain": "Bhaskar English",
-      "published_at": "2026-12-26T12:52:27Z",
+      "published_at": "2026-12-26T04:44:00Z",
       "first_seen": "2026-12-26T14:59:46Z"
     },
     {
@@ -959,14 +969,6 @@
       "domain": "Bamboo Works",
       "published_at": "2026-11-20T05:16:06Z",
       "first_seen": "2026-11-21T09:08:09Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82STNOX3hUVC10OXB2M3MzdlFuQkVUM3BrU3RORDZNTmpHWFFyQy1JZElMa0FDTkpDbTNhUXVMdFFrUk8wUk9ZNkdiT0oySzVyaDRZdnpGLXRGYXc?oc=5",
-      "title": "The Best 420-Friendly Gifts For Your Stoner Friends - The Daily Beast",
-      "topic": "Vape & accessoires",
-      "domain": "The Daily Beast",
-      "published_at": "2026-11-19T18:57:46Z",
-      "first_seen": "2026-11-22T09:07:53Z"
     }
   ]
 }
