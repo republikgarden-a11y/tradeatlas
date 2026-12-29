@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-29T19:56:41.365494+00:00",
-  "lastSuccess": "2026-12-29T19:56:41.365494+00:00",
+  "attemptedAt": "2026-12-29T22:42:52.781147+00:00",
+  "lastSuccess": "2026-12-29T22:42:52.781147+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,99 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
+      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
+      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
+      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
+      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
+      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
+      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
+      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
+      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T19:56:41.365494+00:00"
+      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
     }
   ],
   "items": [
+    {
+      "id": "c480c196568ba59c304a",
+      "title": "DEA Judge Gives Trump Administration More Time To Object To His Marijuana Rescheduling Recommendation, Potentially Delaying Final Decision",
+      "url": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T21:22:42+00:00",
+      "collectedAt": "2026-12-29T22:42:52.781147+00:00",
+      "excerpt": "A Drug Enforcement Administration (DEA) judge is giving the Trump administration more time to formally object to his recommendation that non-medical marijuana stay in Schedule I—a move that could keep the issue from…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-530cadc537f6f459a3b7.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/09/drug-enforcement-administration-dea-logo.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "20d639c9cc2a49c2af2d1d2b8d0f8cd4fd3f3cd7454acaf26d074d5d29805328",
+        "sourceTitle": "DEA Judge Gives Trump Administration More Time To Object To His Marijuana Rescheduling Recommendation, Potentially Delaying Final Decision",
+        "sourceExcerpt": "A Drug Enforcement Administration (DEA) judge is giving the Trump administration more time to formally object to his recommendation that non-medical marijuana stay in Schedule I—a move that could keep the issue from…",
+        "title": "Un juge de la DEA donne à l’administration Trump plus de temps pour s’opposer à sa recommandation de rééchelonnement de la marijuana, ce qui pourrait retarder la décision finale",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T22:42:54.815526+00:00"
+      }
+    },
     {
       "id": "ea9c782a0e6f85d72059",
       "title": "New York Lawmaker’s Bill Aims To Fix Local Marijuana Tax Payments After Comptroller Warns Of ‘Discrepancies And Confusion’",
@@ -13451,9 +13484,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 353,
-    "eligible": 353,
+    "available": 354,
+    "eligible": 354,
     "status": "ok",
-    "updatedAt": "2026-12-29T19:56:43.406907+00:00"
+    "updatedAt": "2026-12-29T22:42:54.815526+00:00"
   }
 }
