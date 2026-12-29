@@ -1,0 +1,632 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-29T01:05:07.485006+00:00",
+  "lastSuccess": "2026-12-29T01:05:07.485006+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 3,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 10,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 4,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "26d5afb0e5e21223cb19",
+      "title": "Marijuana Legalization And Hemp Regulation On The Agenda For First 100 Days Of Wisconsin’s 2027 Session, New Senate President Says",
+      "url": "https://www.marijuanamoment.net/marijuana-legalization-and-hemp-regulation-on-the-agenda-for-first-100-days-of-wisconsins-2027-session-new-senate-president-says/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T22:28:10+00:00",
+      "collectedAt": "2026-12-29T01:05:07.485006+00:00",
+      "excerpt": "The incoming president of Wisconsin’s Senate says lawmakers will take steps toward legalizing marijuana and regulating hemp within the first 100 days of the new legislative session, as Democrats prepare to take control…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-96c03ff90d4097e4f183.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/roberto-valdivia-HrRm_V-V0sM-unsplash-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "241535d6f165f261bd89111e27906a3a5b2e3516509a781633e64144fc3e33d5",
+        "sourceTitle": "Marijuana Legalization And Hemp Regulation On The Agenda For First 100 Days Of Wisconsin’s 2027 Session, New Senate President Says",
+        "sourceExcerpt": "The incoming president of Wisconsin’s Senate says lawmakers will take steps toward legalizing marijuana and regulating hemp within the first 100 days of the new legislative session, as Democrats prepare to take control…",
+        "title": "La légalisation de la marijuana et la réglementation du chanvre à l'ordre du jour des 100 premiers jours de la session 2027 du Wisconsin, selon le nouveau président du Sénat",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T01:05:11.865156+00:00"
+      }
+    },
+    {
+      "id": "33ccdd4a87aa008b7ed4",
+      "title": "Women Are Using Marijuana, Hemp And CBD To Manage Menopause Symptoms Like Sleep Problems And Anxiety, With Most Describing Positive Experiences, Study Shows",
+      "url": "https://www.marijuanamoment.net/women-are-using-marijuana-hemp-and-cbd-to-manage-menopause-symptoms-like-sleep-problems-and-anxiety-with-most-describing-positive-experiences-study-shows/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T19:59:52+00:00",
+      "collectedAt": "2026-12-28T22:25:26.821958+00:00",
+      "excerpt": "Women are using marijuana, hemp and CBD products to manage menopause symptoms such as sleep problems, anxiety, pain and hot flashes—and most of their posts about it in a large online menopause community describe…",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7bb0ba05fd16c3f6e4c7.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/02/cbd-infos-tCZVzr9TvxQ-unsplash-1-e1739542301633.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9373e17837bb3c523fb7eb00564b6286f2682d685f2ffeae03610de16f48f797",
+        "sourceTitle": "Women Are Using Marijuana, Hemp And CBD To Manage Menopause Symptoms Like Sleep Problems And Anxiety, With Most Describing Positive Experiences, Study Shows",
+        "sourceExcerpt": "Women are using marijuana, hemp and CBD products to manage menopause symptoms such as sleep problems, anxiety, pain and hot flashes—and most of their posts about it in a large online menopause community describe…",
+        "title": "Les femmes utilisent la marijuana, le chanvre et le CBD pour gérer les symptômes de la ménopause comme les problèmes de sommeil et l’anxiété, avec les expériences positives les plus décrites, selon une étude",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T22:25:33.050447+00:00"
+      }
+    },
+    {
+      "id": "6b5b987600894a4fb16b",
+      "title": "Espagne : cinq intoxications et des vapes au CBD retirées du marché",
+      "url": "https://lecannabiste.com/espagne-cinq-intoxications-et-des-vapes-au-cbd-retirees-du-marche/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-28T18:56:00+00:00",
+      "collectedAt": "2026-12-28T22:25:26.821958+00:00",
+      "excerpt": "Cinq intoxications à Logroño poussent l'Espagne à retirer une gamme de vapes vendues comme du CBD, soupçonnées de contenir une substance non déclarée.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-589daef2f798bcaa5151.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/vapes-cbd-retrait-featured.webp"
+    },
+    {
+      "id": "44eeb5dda480dd229aba",
+      "title": "FDA Says It Could Take Until 2028 To Release Records About Federal Hemp THC Ban, New Filing In Industry Lawsuit Shows",
+      "url": "https://www.marijuanamoment.net/fda-says-it-could-take-until-2028-to-release-records-about-federal-hemp-thc-ban-new-filing-in-industry-lawsuit-shows/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T18:32:11+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "The Food and Drug Administration (FDA) is telling a hemp advocacy group that it could take until 2028 to turn over records related to the new federal ban on THC products, according to a filing in a lawsuit seeking to…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7b521a993a739d796ba5.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/06/Hemp-Fields-UK-American-Hemp.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9bd9812f589b6520f6e9a0e6cb3cbb65f8b1ccb46e00c3cb1526edbb7d0374f0",
+        "sourceTitle": "FDA Says It Could Take Until 2028 To Release Records About Federal Hemp THC Ban, New Filing In Industry Lawsuit Shows",
+        "sourceExcerpt": "The Food and Drug Administration (FDA) is telling a hemp advocacy group that it could take until 2028 to turn over records related to the new federal ban on THC products, according to a filing in a lawsuit seeking to…",
+        "title": "La FDA dit qu'il pourrait prendre jusqu'en 2028 pour publier des dossiers sur l'interdiction fédérale de THC de chanvre, nouveau dépôt dans les spectacles de poursuite de l'industrie",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "d5e89e34fd64b1218068",
+      "title": "Plan Druida, vier Monate später: CatFAC meldet kein einziges Verfahren gegen seine Clubs",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-international/plan-druida-catfac-keine-verfahren-barcelona/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-28T16:52:34+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "Im August haben wir berichtet, dass Barcelona unter dem Namen Plan Druida Verfahren gegen fast alle Cannabis Social Clubs der Stadt eröffnet hat. Vier Monate später sagt der katalanische Dachverband CatFAC auf unsere…",
+      "topics": [
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a205c84a11c8fde3eace.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/blueten-im-freien-sonnenlicht-shotbypfand.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "bf6bc24bbe6ec80f856653d8bcd1e7255abca15c7e1860372f58be0d8dad983a",
+        "sourceTitle": "Plan Druida, vier Monate später: CatFAC meldet kein einziges Verfahren gegen seine Clubs",
+        "sourceExcerpt": "Im August haben wir berichtet, dass Barcelona unter dem Namen Plan Druida Verfahren gegen fast alle Cannabis Social Clubs der Stadt eröffnet hat. Vier Monate später sagt der katalanische Dachverband CatFAC auf unsere…",
+        "title": "Plan Druida, quatre mois plus tard : CatFAC ne signale aucun procès contre ses clubs",
+        "excerpt": "En août, nous avons rapporté que Barcelone, sous le nom de Plan Druida, avait ouvert des procédures contre presque tous les clubs de cannabis de la ville […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "9dafc949b467fa147bee",
+      "title": "Missouri Marijuana License Winners Were Paid $10,000 Each By Out-Of-State Company To Apply, Filings In Legal Battle Show",
+      "url": "https://www.marijuanamoment.net/missouri-marijuana-license-winners-were-paid-10000-each-by-out-of-state-company-to-apply-filings-in-legal-battle-show/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T16:28:55+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "“Regulatory authority exists to enforce the law—not to respond to unfavorable press coverage.” By Rebecca Rivas, Missouri Independent Two men who won Missouri marijuana dispensary licenses in 2023 acknowledged being…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-2cc28792e5ed959284fe.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Money-3.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "14cc165391fd8f9406db9c3221e06e3fd6438c14d58f881d54a08c5785deaf58",
+        "sourceTitle": "Missouri Marijuana License Winners Were Paid $10,000 Each By Out-Of-State Company To Apply, Filings In Legal Battle Show",
+        "sourceExcerpt": "“Regulatory authority exists to enforce the law—not to respond to unfavorable press coverage.” By Rebecca Rivas, Missouri Independent Two men who won Missouri marijuana dispensary licenses in 2023 acknowledged being…",
+        "title": "Les gagnants de la licence de marijuana du Missouri ont été payés 10 000 $ chacun par une entreprise hors de l'État pour présenter une demande, lors d'un spectacle de combat juridique",
+        "excerpt": "« L’autorité réglementaire existe pour faire respecter la loi – et non pour répondre à une couverture médiatique défavorable. » […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "9d62ca2d6cf986abdecc",
+      "title": "DEA Judge’s Marijuana Rescheduling Recommendation Shows Why Cannabis Doesn’t Belong In The Controlled Substances Act (Op-Ed)",
+      "url": "https://www.marijuanamoment.net/dea-judges-marijuana-rescheduling-recommendation-shows-why-cannabis-doesnt-belong-in-the-controlled-substances-act-op-ed/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T15:16:10+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "“The evidence favoring rescheduling was not rebutted; it was excluded or discounted because it was not separated by schedule.” By Eric Berlin and Joanne Caceres, Dentons This month, the Drug Enforcement Administration’s…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Opinion",
+      "image": "assets/live-c5a4f4bcc9fdfdb84e99.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-leaf-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "4d2cfa9fb9de65257b27c3a9a5be9617a124b430c4cd31ed2073e8429008611d",
+        "sourceTitle": "DEA Judge’s Marijuana Rescheduling Recommendation Shows Why Cannabis Doesn’t Belong In The Controlled Substances Act (Op-Ed)",
+        "sourceExcerpt": "“The evidence favoring rescheduling was not rebutted; it was excluded or discounted because it was not separated by schedule.” By Eric Berlin and Joanne Caceres, Dentons This month, the Drug Enforcement Administration’s…",
+        "title": "La recommandation du juge de la DEA sur le rééchelonnement de la marijuana montre pourquoi le cannabis n’appartient pas à la Loi sur les substances contrôlées (Tribune)",
+        "excerpt": "\"Les preuves en faveur du rééchelonnement n'ont pas été réfutées; elles ont été exclues ou actualisées parce qu'elles n'étaient pas séparées par un calendrier.\" […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "a7318b3e256efadd82f0",
+      "title": "Michigan Gov. Approves Bill to Allow State-Run Cannabis Lab",
+      "url": "https://ganjapreneur.com/michigan-gov-approves-bill-to-allow-state-run-cannabis-lab/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T14:12:42+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "Michigan Gov. Gretchen Whitmer (D) intends to sign a bill that will allow a state-run cannabis testing laboratory to operate in the state, MLive reports. The lab was ready to operate last summer but it was not legally…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f1678edb02c52d679141.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "94399d8ff894b2dddce5d54c76fd583b8f70b07b552c11ff47fe45d39ace5ef9",
+        "sourceTitle": "Michigan Gov. Approves Bill to Allow State-Run Cannabis Lab",
+        "sourceExcerpt": "Michigan Gov. Gretchen Whitmer (D) intends to sign a bill that will allow a state-run cannabis testing laboratory to operate in the state, MLive reports. The lab was ready to operate last summer but it was not legally…",
+        "title": "Le gouvernement du Michigan approuve le projet de loi autorisant le laboratoire de cannabis géré par l'État",
+        "excerpt": "Le gouverneur du Michigan Gretchen Whitmer (D) a l’intention de signer un projet de loi qui permettra à un laboratoire d’analyse du cannabis géré par l’État d’opérer dans l’État, rapporte MLive […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      },
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/new-york-cannabis-testing.jpg"
+    },
+    {
+      "id": "806e027fa3c1636a1415",
+      "title": "Washington Cannabis Grower Settles Improper COVID-19 Relief Allegations for $400,000",
+      "url": "https://ganjapreneur.com/washington-cannabis-grower-settles-improper-covid-19-relief-allegations-for-400000/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T14:12:17+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "Washington-based Rochester Farms LLC, a licensed cannabis cultivator in Thurston County, has agreed to pay $403,722 to the U.S. Small Business Administration (SBA) to settle allegations that the operator improperly…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-213533a0e2340825c1de.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a8ccd615526dc070d2f0ef66c68b9664ae0c690b9a9fd790b06d00f2f5b188af",
+        "sourceTitle": "Washington Cannabis Grower Settles Improper COVID-19 Relief Allegations for $400,000",
+        "sourceExcerpt": "Washington-based Rochester Farms LLC, a licensed cannabis cultivator in Thurston County, has agreed to pay $403,722 to the U.S. Small Business Administration (SBA) to settle allegations that the operator improperly…",
+        "title": "Un cultivateur de cannabis de Washington règle des allégations inappropriées de soulagement de la COVID-19 pour 400 000 $",
+        "excerpt": "Rochester Farms LLC, un cultivateur de cannabis sous licence basé à Washington dans le comté de Thurston, a accepté de payer 403 722 $ aux États-Unis […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      },
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/handleafcash.jpg"
+    },
+    {
+      "id": "b36419722649b0bd3df9",
+      "title": "Twisty Glass Blunt Gen 2: Was 7Pipe an der Spiralpfeife geändert hat",
+      "url": "https://www.hanf-magazin.com/produktvorstellungen/twisty-glass-blunt-gen-2-was-7pipe-an-der-spiralpfeife-geaendert-hat/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-28T14:00:00+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "Hartholz statt Metall, austauschbares Mundstück, Schutzhülle: Was 7Pipe an der zweiten Generation des Twisty geändert hat, und was gleich geblieben ist. Der Beitrag Twisty Glass Blunt Gen 2: Was 7Pipe an der…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-7509ddd13f3a90e91bed.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/twisty-glass-blunt-gen-2-spiralpfeife-mit-holzmundstueck.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "7ae35ffbb1764229ad9236f228165e9e56721a1d8cbad55b1abecac7547060e8",
+        "sourceTitle": "Twisty Glass Blunt Gen 2: Was 7Pipe an der Spiralpfeife geändert hat",
+        "sourceExcerpt": "Hartholz statt Metall, austauschbares Mundstück, Schutzhülle: Was 7Pipe an der zweiten Generation des Twisty geändert hat, und was gleich geblieben ist. Der Beitrag Twisty Glass Blunt Gen 2: Was 7Pipe an der…",
+        "title": "Twisty Glass Blunt Gen 2 : Ce que 7Pipe a modifié dans la pipe spirale",
+        "excerpt": "Bois dur au lieu de métal, pièce interchangeable, housse de protection : ce que 7Pipe a changé dans la deuxième génération du Twisty, et ce qui reste inchangé […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "3c932d7f46f1f8c846af",
+      "title": "Anti-Tobacco Group’s Plan To Prevent Youth Marijuana Use Calls For Licensing, ID Checks, Taxes And Other Rules Largely Unavailable Under Prohibition",
+      "url": "https://www.marijuanamoment.net/anti-tobacco-groups-plan-to-prevent-youth-marijuana-use-calls-for-licensing-id-checks-taxes-and-other-rules-largely-unavailable-under-prohibition/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T13:36:10+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "A leading anti-tobacco organization is calling on states where marijuana is legal to license retailers, tax cannabis products and ban added flavors to protect young people—steps that are largely unavailable where sales…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9cdf26a33f2a39e294c8.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/10/cigarette-tobacco-marijuana-cannabis-leaf.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0a9c12e06c2c3db412cf42d5f851bead71eef7d348c2abee34fcbcdc8878f6cc",
+        "sourceTitle": "Anti-Tobacco Group’s Plan To Prevent Youth Marijuana Use Calls For Licensing, ID Checks, Taxes And Other Rules Largely Unavailable Under Prohibition",
+        "sourceExcerpt": "A leading anti-tobacco organization is calling on states where marijuana is legal to license retailers, tax cannabis products and ban added flavors to protect young people—steps that are largely unavailable where sales…",
+        "title": "Le plan du groupe anti-tabac visant à prévenir l’utilisation de la marijuana chez les jeunes appelle à l’octroi de licences, à des vérifications d’identité, à des taxes et à d’autres règles largement indisponibles en vertu de la prohibition",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "8cfdfc25416f82aa83d1",
+      "title": "New York Counties Want Governor And Lawmakers To Fix Marijuana Tax System So Communities With Dispensaries Get Their ‘Rightful Share’ Of Revenue",
+      "url": "https://www.marijuanamoment.net/new-york-counties-want-governor-and-lawmakers-to-fix-marijuana-tax-system-so-communities-with-dispensaries-get-their-rightful-share-of-revenue/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T12:58:59+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "New York’s county governments are calling on the governor and lawmakers to change how local marijuana tax revenue is distributed to the communities that host dispensaries, after the state comptroller said the current…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-16faf64b895b966d2e04.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Money-4.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f41f24c4dd3f9a4f2be880553b9a24fd4948f255befccff04cfa75942fa68ce9",
+        "sourceTitle": "New York Counties Want Governor And Lawmakers To Fix Marijuana Tax System So Communities With Dispensaries Get Their ‘Rightful Share’ Of Revenue",
+        "sourceExcerpt": "New York’s county governments are calling on the governor and lawmakers to change how local marijuana tax revenue is distributed to the communities that host dispensaries, after the state comptroller said the current…",
+        "title": "Les comtés de New York veulent que le gouverneur et les législateurs réparent le système fiscal de la marijuana afin que les communautés disposant de dispensaires obtiennent leur «part légitime» de revenus",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "f859dd47ace4a81402f1",
+      "title": "Cannabis research studies on track for new annual record in 2026 (Newsletter: December 28, 2026)",
+      "url": "https://www.marijuanamoment.net/cannabis-research-studies-on-track-for-new-annual-record-in-2026-newsletter-december-28-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T11:10:00+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "HI gov drug pardons; NY hemp THC drink report rewards bill; MI gov to sign marijuana testing lab bill; NH medical cannabis interstate commerce bill Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-acf75773dcce0a611496.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/10/marijuana_1509130862.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "c869c1068bbb92fa4610c73334c9137d1ab2735be48fb6ab37d71aa5204527c6",
+        "sourceTitle": "Cannabis research studies on track for new annual record in 2026 (Newsletter: December 28, 2026)",
+        "sourceExcerpt": "HI gov drug pardons; NY hemp THC drink report rewards bill; MI gov to sign marijuana testing lab bill; NH medical cannabis interstate commerce bill Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+        "title": "Les études de recherche sur le cannabis sur la bonne voie pour un nouveau record annuel en 2026 (Newsletter: 28 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "3b62690443ff6f52caba",
+      "title": "Year in Review: Africa joins the global race to develop industrial hemp",
+      "url": "https://hemptoday.net/05year-in-review-africa-joins-the-global-race-to-develop-industrial-hemp/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T09:50:17+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "First in a five-part countdown of the biggest hemp stories of 2026. Africa continued to stake a claim in the global race to develop industrial hemp in 2026, with activity […]",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1fa74b698163e3718d76.png",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Big-Story-2026-05-150x150.png",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "de7ff506d06df433b80135d06010c4b0f3c368acac0ef47366d2749156473bfb",
+        "sourceTitle": "Year in Review: Africa joins the global race to develop industrial hemp",
+        "sourceExcerpt": "First in a five-part countdown of the biggest hemp stories of 2026. Africa continued to stake a claim in the global race to develop industrial hemp in 2026, with activity […]",
+        "title": "Bilan de l’année : l’Afrique rejoint la course mondiale au développement du chanvre industriel",
+        "excerpt": "Premier dans un compte à rebours en cinq parties des plus grandes histoires de chanvre de 2026 […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "cb1745b93612ec6cc4ab",
+      "title": "One Base, Two Markets: What Brexit Did to Cannabis Supply Chains, and the Northern Ireland Route Around It",
+      "url": "https://cannabishealthnews.co.uk/2026/12/28/one-base-two-markets-what-brexit-did-to-cannabis-supply-chains-and-the-northern/",
+      "source": "Cannabis Health",
+      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
+      "language": "en",
+      "region": "Europe",
+      "publishedAt": "2026-12-28T09:00:00+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "Brexit introduced customs, tax and regulatory barriers that disrupted cannabis-device distribution between the UK and EU. However, Northern Ireland's position under the Windsor Framework offers businesses a potential…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a9bb320449f8e0d45ab9.jpg",
+      "credit": "Cannabis Health · image de l’article",
+      "imageSource": "https://nsaihqfedzpupimnlbra.supabase.co/storage/v1/object/public/article-media/57440daf-4a28-4ca7-971a-8323f67cb531/my05rdue-terre-di-cannabis-JpHggls380c-unsplash.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "37faf51b90befe9307b2f3a738016204d370373a4f01e797521b0884e54f4908",
+        "sourceTitle": "One Base, Two Markets: What Brexit Did to Cannabis Supply Chains, and the Northern Ireland Route Around It",
+        "sourceExcerpt": "Brexit introduced customs, tax and regulatory barriers that disrupted cannabis-device distribution between the UK and EU. However, Northern Ireland's position under the Windsor Framework offers businesses a potential…",
+        "title": "Une base, deux marchés: ce que le Brexit a fait aux chaînes d’approvisionnement en cannabis et la route de l’Irlande du Nord",
+        "excerpt": "Le Brexit a introduit des barrières douanières, fiscales et réglementaires qui ont perturbé la distribution de cannabis entre le Royaume-Uni et l’UE […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    },
+    {
+      "id": "8de1206b6c58060cf0c7",
+      "title": "Michigan : un labo public pour traquer les taux de THC gonflés",
+      "url": "https://lecannabiste.com/michigan-un-labo-public-pour-traquer-les-taux-de-thc-gonfles/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-28T08:13:00+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "Le Michigan monte un laboratoire public pour recontrôler le cannabis vendu en boutique et en finir avec les taux de THC gonflés sur les étiquettes.",
+      "topics": [
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a2310a9621de6f227bfc.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/michigan-thc-featured.webp"
+    },
+    {
+      "id": "02af793ecf5e8af273a0",
+      "title": "Fest verbauter Akku: Was ab dem 18. Februar 2027 für Vape-Pens gilt",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/eu-batterieverordnung-2027-vape-pens-wechselbarer-akku/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "collectedAt": "2026-12-28T19:04:05.279584+00:00",
+      "excerpt": "Am 18. Februar 2027 greift eine EU-Regel, die in der Vape-Diskussion bisher kaum vorkommt, obwohl sie fast jedes Gerät betrifft: Von diesem Tag an muss die Batterie in einem neu auf den Markt gebrachten Produkt vom…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-027aa1cdb36d30e5c36b.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-bluehende-cannabispflanze-im-hellen-gewaec-featured-84499.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "b7c0cd47803a8ae458b9d26e07645bb1611ab39de620844e5999da049a554c69",
+        "sourceTitle": "Fest verbauter Akku: Was ab dem 18. Februar 2027 für Vape-Pens gilt",
+        "sourceExcerpt": "Am 18. Februar 2027 greift eine EU-Regel, die in der Vape-Diskussion bisher kaum vorkommt, obwohl sie fast jedes Gerät betrifft: Von diesem Tag an muss die Batterie in einem neu auf den Markt gebrachten Produkt vom…",
+        "title": "Pile à combustible intégrée : ce qui s'appliquera aux vaporisateurs à piston à partir du 18 février 2027",
+        "excerpt": "Le 18 […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-28T19:04:19.542980+00:00"
+      }
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-29",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 15,
+    "eligible": 15,
+    "status": "ok",
+    "updatedAt": "2026-12-29T01:05:11.865156+00:00"
+  }
+}

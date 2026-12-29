@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-28T22:25:26.821958+00:00",
-  "lastSuccess": "2026-12-28T22:25:26.821958+00:00",
+  "attemptedAt": "2026-12-29T01:05:07.485006+00:00",
+  "lastSuccess": "2026-12-29T01:05:07.485006+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,100 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-28T22:25:26.821958+00:00"
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-28T22:25:26.821958+00:00"
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 9,
-      "checkedAt": "2026-12-28T22:25:26.821958+00:00"
+      "count": 10,
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-28T22:25:26.821958+00:00"
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-28T22:25:26.821958+00:00"
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-28T22:25:26.821958+00:00"
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-28T22:25:26.821958+00:00"
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-28T22:25:26.821958+00:00"
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-28T22:25:26.821958+00:00"
+      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
     }
   ],
   "items": [
+    {
+      "id": "26d5afb0e5e21223cb19",
+      "title": "Marijuana Legalization And Hemp Regulation On The Agenda For First 100 Days Of Wisconsin’s 2027 Session, New Senate President Says",
+      "url": "https://www.marijuanamoment.net/marijuana-legalization-and-hemp-regulation-on-the-agenda-for-first-100-days-of-wisconsins-2027-session-new-senate-president-says/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-28T22:28:10+00:00",
+      "collectedAt": "2026-12-29T01:05:07.485006+00:00",
+      "excerpt": "The incoming president of Wisconsin’s Senate says lawmakers will take steps toward legalizing marijuana and regulating hemp within the first 100 days of the new legislative session, as Democrats prepare to take control…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-96c03ff90d4097e4f183.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/roberto-valdivia-HrRm_V-V0sM-unsplash-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "241535d6f165f261bd89111e27906a3a5b2e3516509a781633e64144fc3e33d5",
+        "sourceTitle": "Marijuana Legalization And Hemp Regulation On The Agenda For First 100 Days Of Wisconsin’s 2027 Session, New Senate President Says",
+        "sourceExcerpt": "The incoming president of Wisconsin’s Senate says lawmakers will take steps toward legalizing marijuana and regulating hemp within the first 100 days of the new legislative session, as Democrats prepare to take control…",
+        "title": "La légalisation de la marijuana et la réglementation du chanvre à l'ordre du jour des 100 premiers jours de la session 2027 du Wisconsin, selon le nouveau président du Sénat",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T01:05:11.865156+00:00"
+      }
+    },
     {
       "id": "33ccdd4a87aa008b7ed4",
       "title": "Women Are Using Marijuana, Hemp And CBD To Manage Menopause Symptoms Like Sleep Problems And Anxiety, With Most Describing Positive Experiences, Study Shows",
@@ -13111,9 +13145,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 343,
-    "eligible": 343,
+    "available": 344,
+    "eligible": 344,
     "status": "ok",
-    "updatedAt": "2026-12-28T22:25:33.050447+00:00"
+    "updatedAt": "2026-12-29T01:05:11.865156+00:00"
   }
 }
