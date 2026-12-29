@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-29T01:05:07.485006+00:00",
-  "lastSuccess": "2026-12-29T01:05:07.485006+00:00",
+  "attemptedAt": "2026-12-29T16:34:27.882855+00:00",
+  "lastSuccess": "2026-12-29T16:34:27.882855+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,426 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 2,
-      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+      "count": 5,
+      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T01:05:07.485006+00:00"
+      "checkedAt": "2026-12-29T16:34:27.882855+00:00"
     }
   ],
   "items": [
+    {
+      "id": "ace8813153d50747c70c",
+      "title": "Lack Of Federal DEA Registration Won’t Trigger State Action Against Medical Marijuana Businesses, Mississippi Officials Say",
+      "url": "https://www.marijuanamoment.net/lack-of-federal-dea-registration-wont-trigger-state-action-against-medical-marijuana-businesses-mississippi-officials-say/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T15:33:17+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "Mississippi medical marijuana regulators are telling state-licensed cannabis businesses that they won’t face state enforcement action against their licenses simply for lacking federal registration from the Drug…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a9d5fa0ecc939da1848f.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/12/dea-badge-marijuana.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "1e472adc2dca7645b4168f4934c50d97e4936c84278e1f2b074dabb008a506e7",
+        "sourceTitle": "Lack Of Federal DEA Registration Won’t Trigger State Action Against Medical Marijuana Businesses, Mississippi Officials Say",
+        "sourceExcerpt": "Mississippi medical marijuana regulators are telling state-licensed cannabis businesses that they won’t face state enforcement action against their licenses simply for lacking federal registration from the Drug…",
+        "title": "L'absence d'enregistrement de la DEA fédérale ne déclenchera pas d'action de l'État contre les entreprises de marijuana médicale, selon des responsables du Mississippi",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
+    {
+      "id": "3f0b0ce6c261b635a173",
+      "title": "Medical Marijuana Has The Potential To ‘Nearly Replace Opioids’ In Chronic Pain Treatment, New Study Finds",
+      "url": "https://www.marijuanamoment.net/medical-marijuana-has-the-potential-to-nearly-replace-opioids-in-chronic-pain-treatment-new-study-finds/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T14:06:19+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "More than eight in 10 chronic pain patients who started using medical marijuana stopped taking opioids completely within six months, a new study shows. “These results suggest that prolonged use of medical cannabis has…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c13bb406ae231a34b526.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/08/pills-painkillers-marijuana-cannabis.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a4fa9a87dc89b8cbb6bbc3777419fc73e7beb82c9f1b55e15ac401ef38810bac",
+        "sourceTitle": "Medical Marijuana Has The Potential To ‘Nearly Replace Opioids’ In Chronic Pain Treatment, New Study Finds",
+        "sourceExcerpt": "More than eight in 10 chronic pain patients who started using medical marijuana stopped taking opioids completely within six months, a new study shows. “These results suggest that prolonged use of medical cannabis has…",
+        "title": "La marijuana médicale a le potentiel de «remplacer presque les opioïdes» dans le traitement de la douleur chronique, selon une nouvelle étude",
+        "excerpt": "Plus de huit patients souffrant de douleur chronique sur dix qui ont commencé à consommer de la marijuana médicale ont complètement arrêté de prendre des opioïdes en six mois, selon une nouvelle étude […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
+    {
+      "id": "cb988c1cc68b1211a0ac",
+      "title": "Massachusetts Lawmakers Reach Deal On Bill To Let Military Veterans Get Medical Marijuana Without A Doctor’s Recommendation And Add New Qualifying Conditions",
+      "url": "https://www.marijuanamoment.net/massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veterans-get-medical-marijuana-without-a-doctors-recommendation-and-add-new-qualifying-conditions/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T13:27:26+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "Massachusetts House and Senate negotiators have reached a deal on legislation that would let military veterans get medical marijuana without a doctor’s recommendation while also adding post-traumatic stress disorder…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9fef0599e1323cdf2178.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517251_1920-e1543923890731.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0ecac85c134012bafee584f76d3006a295f6803e574eab0e683b19b22acd47e6",
+        "sourceTitle": "Massachusetts Lawmakers Reach Deal On Bill To Let Military Veterans Get Medical Marijuana Without A Doctor’s Recommendation And Add New Qualifying Conditions",
+        "sourceExcerpt": "Massachusetts House and Senate negotiators have reached a deal on legislation that would let military veterans get medical marijuana without a doctor’s recommendation while also adding post-traumatic stress disorder…",
+        "title": "Les législateurs du Massachusetts concluent un accord sur le projet de loi pour permettre aux anciens combattants d'obtenir de la marijuana médicale sans la recommandation d'un médecin et ajouter de nouvelles conditions de qualification",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
+    {
+      "id": "751283c401638b876f3f",
+      "title": "2026 Was A Huge Year For Marijuana—From Federal Rescheduling To A Hemp Ban And Elections That Tee Up Reform In 2027",
+      "url": "https://www.marijuanamoment.net/2026-was-a-huge-year-for-marijuana-from-federal-rescheduling-to-a-hemp-ban-and-elections-that-tee-up-reform-in-2027/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T13:02:16+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "2026 brought some of the most significant changes for marijuana policy in decades, with the Trump administration moving medical cannabis out of Schedule I, a federal ban on hemp THC products taking effect and voters…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-775e62771c46e096005a.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cannabis-hand-leaf-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ae9de6a1102d590b2fe2526e2b4457d78c16373e558458929cfd961af8c104e6",
+        "sourceTitle": "2026 Was A Huge Year For Marijuana—From Federal Rescheduling To A Hemp Ban And Elections That Tee Up Reform In 2027",
+        "sourceExcerpt": "2026 brought some of the most significant changes for marijuana policy in decades, with the Trump administration moving medical cannabis out of Schedule I, a federal ban on hemp THC products taking effect and voters…",
+        "title": "2026 a été une année énorme pour la marijuana – du rééchelonnement fédéral à l’interdiction du chanvre et aux élections qui ont donné lieu à une réforme en 2027",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
+    {
+      "id": "2c45aafb8df3eceb4c56",
+      "title": "FDA says hemp policy records search could take a long time (Newsletter: December 29, 2026)",
+      "url": "https://www.marijuanamoment.net/fda-says-hemp-policy-records-search-could-take-a-long-time-newsletter-december-29-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T11:10:00+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "Anti-tobacco group’s marijuana policy stance; NY counties want cannabis tax fix; Study: Menopause, marijuana & hemp; DEA rescheduling op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-35096b3062ea7362c1d1.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2023/07/20230725_192054-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "8ad489cd05569c931bf17ef4ff40ff28de2d4f1f60346038ff402b2b8cc3ad01",
+        "sourceTitle": "FDA says hemp policy records search could take a long time (Newsletter: December 29, 2026)",
+        "sourceExcerpt": "Anti-tobacco group’s marijuana policy stance; NY counties want cannabis tax fix; Study: Menopause, marijuana & hemp; DEA rescheduling op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+        "title": "La FDA dit que la recherche de documents de politique sur le chanvre pourrait prendre beaucoup de temps (Newsletter: 29 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
+    {
+      "id": "3c9efd9e1593957226de",
+      "title": "Minnesota Office of Cannabis Management Awards $10.8M in Grants to Social Development Programs",
+      "url": "https://ganjapreneur.com/minnesota-office-of-cannabis-management-awards-10-8m-in-grants-to-social-development-programs/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T10:54:59+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "Fifty-six Minnesota organizations are set to receive grant funding from the state Office of Cannabis Management’s (OCM) CanRenew program. The grants, which range from $10,000 to $1 million, will help fund a variety of…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-410cccbc4834d6c8783e.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/leafcash.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "3c82ecb961d33ce1c224fb47d401427ea5f6c14fe0e78a76f6a83d7fe5a4c866",
+        "sourceTitle": "Minnesota Office of Cannabis Management Awards $10.8M in Grants to Social Development Programs",
+        "sourceExcerpt": "Fifty-six Minnesota organizations are set to receive grant funding from the state Office of Cannabis Management’s (OCM) CanRenew program. The grants, which range from $10,000 to $1 million, will help fund a variety of…",
+        "title": "Minnesota Office of Cannabis Management octroie 10,8 millions de dollars en subventions aux programmes de développement social",
+        "excerpt": "Cinquante-six organisations du Minnesota devraient recevoir des subventions du programme CanRenew de l’Office of Cannabis Management (OCM) de l’État […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
+    {
+      "id": "da473849427709b88d99",
+      "title": "Organigram Shareholders Approve Aurora Cannabis Acquisition",
+      "url": "https://ganjapreneur.com/organigram-shareholders-approve-aurora-cannabis-acquisition/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T10:53:29+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "Organigram Global Inc. shareholders last week approved the acquisition of Aurora Cannabis. Organigram said the deal was approved by 95.48% of the votes cast by shareholders. In a statement, James Yamanaka, CEO of…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-0e7c3b1ad30e9c40f212.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/votingenvelope.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9e1cd50925a224f711c16ae1b79ffd8bc4e7bec3003a5a16b876fcd03b7c1085",
+        "sourceTitle": "Organigram Shareholders Approve Aurora Cannabis Acquisition",
+        "sourceExcerpt": "Organigram Global Inc. shareholders last week approved the acquisition of Aurora Cannabis. Organigram said the deal was approved by 95.48% of the votes cast by shareholders. In a statement, James Yamanaka, CEO of…",
+        "title": "Les actionnaires d'Organigram approuvent l'acquisition d'Aurora Cannabis",
+        "excerpt": "La semaine dernière, les actionnaires d'Organigram Global Inc. ont approuvé l'acquisition d'Aurora Cannabis. Organigram a déclaré que l'opération avait été approuvée par 95,48% des voix exprimées par les actionnaires […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
+    {
+      "id": "8cf5ae6777920c761768",
+      "title": "Maryland Opens Medical Cannabis Patient Registration to Out-of-State First Responders",
+      "url": "https://ganjapreneur.com/maryland-opens-medical-cannabis-patient-registration-to-out-of-state-first-responders/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T10:53:05+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "Some first responders that work in Maryland but live outside of the state are now able to access the state’s medical cannabis program. The program will allow firefighters, emergency medical technicians, cardiac rescue…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ba469701b18105e6873d.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/fire-response.jpeg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "82b77e326702f68bb79f59317f7e3992895feb08e7c2e2ec6cb4f9c607dcee84",
+        "sourceTitle": "Maryland Opens Medical Cannabis Patient Registration to Out-of-State First Responders",
+        "sourceExcerpt": "Some first responders that work in Maryland but live outside of the state are now able to access the state’s medical cannabis program. The program will allow firefighters, emergency medical technicians, cardiac rescue…",
+        "title": "Maryland ouvre l'enregistrement des patients de cannabis médical aux premiers répondants hors de l'État",
+        "excerpt": "Certains premiers intervenants qui travaillent dans le Maryland mais vivent à l’extérieur de l’État sont maintenant en mesure d’accéder au programme de cannabis médical de l’État […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
+    {
+      "id": "2c7588fd5fd61901a987",
+      "title": "Year in Review: Asia moves slowly toward commercial hemp as licensing delays persist",
+      "url": "https://hemptoday.net/year-in-review-asia-moves-slowly-toward-commercial-hemp-as-licensing-delays-persist/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-29T09:51:06+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "Second in a five-part countdown of the biggest hemp stories of 2026. Asia’s slow march toward commercial hemp continued in 2026 as governments wrestled with licensing, regulatory frameworks and strategies […]",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-ad2b51dc11de3d5dd6b8.jpg",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Big-Story-2026-04-150x150.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "b8725f7860a5a32b5e9d5701d91b5979b6897626368b722132ef1327236a874d",
+        "sourceTitle": "Year in Review: Asia moves slowly toward commercial hemp as licensing delays persist",
+        "sourceExcerpt": "Second in a five-part countdown of the biggest hemp stories of 2026. Asia’s slow march toward commercial hemp continued in 2026 as governments wrestled with licensing, regulatory frameworks and strategies […]",
+        "title": "Bilan de l'année: l'Asie se tourne lentement vers le chanvre commercial alors que les retards de licence persistent",
+        "excerpt": "Deuxième dans un compte à rebours en cinq parties des plus grandes histoires de chanvre de 2026 […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
+    {
+      "id": "806370f4ca9e791b4a86",
+      "title": "Ménopause : près de sept femmes sur dix disent du bien du CBD",
+      "url": "https://lecannabiste.com/menopause-pres-de-sept-femmes-sur-dix-disent-du-bien-du-cbd/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-29T08:21:00+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "Une analyse de 703 discussions en ligne montre que les femmes à la ménopause se tournent vers le CBD et le cannabis, surtout pour le sommeil, avec des témoignages majoritairement positifs.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c92505f719ce9486dae8.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/menopause-cbd-featured.webp"
+    },
+    {
+      "id": "e8e99334e2ab224bf73e",
+      "title": "Cannabis in der Mietwohnung: was erlaubt ist, was der Vermieter kann und wo Gerichte die Grenze ziehen",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/cannabis-mietwohnung-vermieter-nachbarn/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-29T07:00:00+00:00",
+      "collectedAt": "2026-12-29T16:34:27.882855+00:00",
+      "excerpt": "Seit 2024 darf man in Deutschland als Erwachsener Cannabis besitzen, konsumieren und bis zu drei Pflanzen zu Hause anbauen. Nur: Die meisten Menschen wohnen zur Miete, und eine Mietwohnung gehört jemand anderem.…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9e3303a00e02ed8d2c4c.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-junge-cannabispflanze-im-tontopf-auf-balkon-featured-85330.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "5303ce6385ac453cd1bb84ccba64ad293c31c3b9db6d20acf83fed594180db92",
+        "sourceTitle": "Cannabis in der Mietwohnung: was erlaubt ist, was der Vermieter kann und wo Gerichte die Grenze ziehen",
+        "sourceExcerpt": "Seit 2024 darf man in Deutschland als Erwachsener Cannabis besitzen, konsumieren und bis zu drei Pflanzen zu Hause anbauen. Nur: Die meisten Menschen wohnen zur Miete, und eine Mietwohnung gehört jemand anderem.…",
+        "title": "Le cannabis dans un appartement de location : ce qui est autorisé, ce que peut faire le propriétaire et où les tribunaux fixent la limite",
+        "excerpt": "Depuis 2024, en Allemagne, un adulte peut posséder, consommer du cannabis et cultiver jusqu'à trois plantes à la maison. Toutefois : la plupart des gens vivent en location, et un appartement de location appartient à une autre personne […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-29T16:34:31.396477+00:00"
+      }
+    },
     {
       "id": "26d5afb0e5e21223cb19",
       "title": "Marijuana Legalization And Hemp Regulation On The Agenda For First 100 Days Of Wisconsin’s 2027 Session, New Senate President Says",
@@ -624,9 +984,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 15,
-    "eligible": 15,
+    "available": 25,
+    "eligible": 25,
     "status": "ok",
-    "updatedAt": "2026-12-29T01:05:11.865156+00:00"
+    "updatedAt": "2026-12-29T16:34:31.396477+00:00"
   }
 }
