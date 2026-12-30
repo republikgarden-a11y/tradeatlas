@@ -1,15 +1,21 @@
 {
   "schema": 1,
-  "status": "partial",
-  "checked_at": "2026-12-29T16:38:23Z",
-  "last_success": "2026-12-29T16:38:23Z",
+  "status": "ok",
+  "checked_at": "2026-12-30T16:18:34Z",
+  "last_success": "2026-12-30T16:18:34Z",
   "topics_checked": 4,
-  "successful_topics": 3,
+  "successful_topics": 4,
   "new_items": 1,
-  "errors": [
-    "Google News · Fabricants & marques suivis: HTTP 429 HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb2U2czRtdGJzSW9pa052QlB3TXg3ZVg1eXZVOUpPcURqZUtybkhVOXEwRk5yT2YtVUdrcXRPa2FNeVBMTExxbTNmM2hONmtQcncxdmNMTTlOckY0elZBSTFoZlFjMElUOVpRc2NLV3E4Q0dsN0cxWnZwZ1lfZ1NHbmZ1WlBHZlZ4YjdOdUF4Z0lNNVJjaENPNQ?oc=5",
+      "title": "VAPORESSO Named Most Innovative Brand by Vaping360 as Its Products Win Top Honors Across Industry Media - Financial Times",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Financial Times",
+      "published_at": "2026-12-30T12:30:00Z",
+      "first_seen": "2026-12-30T16:18:34Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPck5NenQybW5Pb09DQWVvbV9GU2lzZEt2V0x2ZFRjQ2FPdW1qOUhYTDRYYlRTVEUtdWpUeWt2RkhPLVVWNVdMNEs3aDNVSkFlX0JyVW42ZF9faFNLZFZUTU52NXlXaFNIQmNtb3V3SlQ0bkpBVjZDenBJUnZfTWhsQVd5TkdIckxIMV9vUDRB?oc=5",
       "title": "The Tempering Step Behind a Consistent Cannabis Chocolate - Cannabis & Tech Today",
@@ -31,7 +37,7 @@
       "title": "Large quantity of banned smoking cones and rolling paper seized: 70 boxes found from suspect, total 3,800 s... - Bhaskar English",
       "topic": "Vape & accessoires",
       "domain": "Bhaskar English",
-      "published_at": "2026-12-26T04:44:00Z",
+      "published_at": "2026-12-26T12:52:27Z",
       "first_seen": "2026-12-26T14:59:46Z"
     },
     {
@@ -960,14 +966,6 @@
       "topic": "Fabricants & marques suivis",
       "domain": "2Firsts",
       "published_at": "2026-11-20T13:41:08Z",
-      "first_seen": "2026-11-21T09:08:09Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzJSV1dSaUtFUlRPblZvcWNBM2xHSmdUbG9jbG1BNVVFbHk5aURUc29wZThJSFZHLXpRSTFzeWZuVWtzT2hTTFdhbm41YVNjbkdoOVNhUG1LcWlpOGI0ZmlBdWFEdy1acnVHR2IwSjN1Z3NCVHRCRGtCOThjdzYxclA4dDFMQVRVN2N1Wg?oc=5",
-      "title": "Up in smoke? Boton makes pharma bet as vaping dream fades - Bamboo Works",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Bamboo Works",
-      "published_at": "2026-11-20T05:16:06Z",
       "first_seen": "2026-11-21T09:08:09Z"
     }
   ]
