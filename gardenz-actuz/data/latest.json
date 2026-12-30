@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-29T22:42:52.781147+00:00",
-  "lastSuccess": "2026-12-29T22:42:52.781147+00:00",
+  "attemptedAt": "2026-12-30T16:08:43.671378+00:00",
+  "lastSuccess": "2026-12-30T16:08:43.671378+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,390 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
+      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
+      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
+      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
+      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 4,
-      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
+      "count": 3,
+      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
+      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
+      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
-      "count": 1,
-      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
+      "count": 0,
+      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-29T22:42:52.781147+00:00"
+      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
     }
   ],
   "items": [
+    {
+      "id": "80a42b85d8cb82ee0aa7",
+      "title": "Medical Marijuana Helps Terminally Ill Patients With Nausea, Anxiety, Depression And Sleep, Government Study Shows",
+      "url": "https://www.marijuanamoment.net/medical-marijuana-helps-terminally-ill-patients-with-nausea-anxiety-depression-and-sleep-government-study-shows/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T15:25:15+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "More than half of terminally ill patients struggling with nausea, vomiting, anxiety, depression, disturbed sleep or lack of appetite reported significant relief within four months of starting medical marijuana, new…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-8da97dd51cb007c2b3fd.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-sky-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "22b02812d13f6d887ce9d938350a95fcd86325d774a867616ac5f74b77caf8fb",
+        "sourceTitle": "Medical Marijuana Helps Terminally Ill Patients With Nausea, Anxiety, Depression And Sleep, Government Study Shows",
+        "sourceExcerpt": "More than half of terminally ill patients struggling with nausea, vomiting, anxiety, depression, disturbed sleep or lack of appetite reported significant relief within four months of starting medical marijuana, new…",
+        "title": "La marijuana médicale aide les patients en phase terminale avec la nausée, l'anxiété, la dépression et le sommeil, selon une étude gouvernementale",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T16:08:47.190738+00:00"
+      }
+    },
+    {
+      "id": "58ecabe880b9b48719a7",
+      "title": "Massachusetts Cannabis Agency’s Lead Researcher Says She Was Fired for Whistleblowing",
+      "url": "https://ganjapreneur.com/massachusetts-cannabis-agencys-lead-researcher-says-she-was-fired-for-whistleblowing/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T15:08:35+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "The Massachusetts Cannabis Control Commission’s (CCC) inaugural chief of research, Julie Johnson, said she was fired last month after raising concerns about inconsistencies in the state’s cannabis testing procedures for…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-557d194012e8ad0d32bd.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/02/buds.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "382987d6de463003c879d26611a9259b5adeb6a50bd094c55d2f2c2f065ccd29",
+        "sourceTitle": "Massachusetts Cannabis Agency’s Lead Researcher Says She Was Fired for Whistleblowing",
+        "sourceExcerpt": "The Massachusetts Cannabis Control Commission’s (CCC) inaugural chief of research, Julie Johnson, said she was fired last month after raising concerns about inconsistencies in the state’s cannabis testing procedures for…",
+        "title": "La chercheuse principale de la Massachusetts Cannabis Agency dit qu'elle a été renvoyée pour dénonciation",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T16:08:47.190738+00:00"
+      }
+    },
+    {
+      "id": "ef7ed02177d61c45185b",
+      "title": "Study: Medical Cannabis Provides Relief to Patients with Terminal Illnesses",
+      "url": "https://ganjapreneur.com/study-medical-cannabis-provides-relief-to-patients-with-terminal-illnesses/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T15:08:18+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "Researchers with the Minnesota Office of Cannabis Management (OCM) found in a study of 424 terminally ill patients that medical cannabis offered “clinically significant improvement” in symptom management. Minnesota has…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-08fc11b1bbef0b2f608c.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/cannabis-health-study.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "bb714307eed4979f975f6561ef1abf1a811de69add9a194586b8be29794fca52",
+        "sourceTitle": "Study: Medical Cannabis Provides Relief to Patients with Terminal Illnesses",
+        "sourceExcerpt": "Researchers with the Minnesota Office of Cannabis Management (OCM) found in a study of 424 terminally ill patients that medical cannabis offered “clinically significant improvement” in symptom management. Minnesota has…",
+        "title": "Étude : Le cannabis médical soulage les patients en phase terminale",
+        "excerpt": "Des chercheurs du Minnesota Office of Cannabis Management (OCM) ont découvert dans une étude portant sur 424 patients en phase terminale que le cannabis médical offrait une «amélioration cliniquement significative» de la gestion des symptômes […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T16:08:47.190738+00:00"
+      }
+    },
+    {
+      "id": "6935b3a1fe75dc49c094",
+      "title": "International Athletes Will Be Allowed To Use More Cannabis Compounds Than Just CBD, But THC Is Still Banned Under New Anti-Doping List",
+      "url": "https://www.marijuanamoment.net/international-athletes-will-be-allowed-to-use-more-cannabis-compounds-than-just-cbd-but-thc-is-still-banned-under-new-anti-doping-list/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T14:29:55+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "International athletes will face narrower marijuana-related restrictions under a new policy taking effect on Friday that focuses on THC and substances that mimic it—with one country’s anti-doping agency saying the…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Culture"
+      ],
+      "kind": "Article",
+      "image": "assets/live-afa0a905c5fe34ea5e09.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/12/olympic-athlete-runner-sports-marijuana-cannabis.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "a39bc2c32e253ea6a042c71d3ebe61c36f2aa6a7a2be80c71e28f2e000cde278",
+        "sourceTitle": "International Athletes Will Be Allowed To Use More Cannabis Compounds Than Just CBD, But THC Is Still Banned Under New Anti-Doping List",
+        "sourceExcerpt": "International athletes will face narrower marijuana-related restrictions under a new policy taking effect on Friday that focuses on THC and substances that mimic it—with one country’s anti-doping agency saying the…",
+        "title": "Les athlètes internationaux seront autorisés à utiliser plus de composés du cannabis que le CBD, mais le THC est toujours interdit en vertu de la nouvelle liste antidopage",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T16:08:47.190738+00:00"
+      }
+    },
+    {
+      "id": "919a6ed1d161dc2ee14a",
+      "title": "New Federal Worker Drug Testing Rules Should Account For Medical Marijuana’s Rescheduling, Patient Advocates Tell Trump Officials",
+      "url": "https://www.marijuanamoment.net/new-federal-worker-drug-testing-rules-should-account-for-medical-marijuanas-rescheduling-patient-advocates-tell-trump-officials/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T13:26:14+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "Federal health officials are proposing new drug testing rules for government workers that would keep requiring marijuana tests without ever mentioning that medical cannabis is now in Schedule III—prompting patient…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b36b1358cc8279ff2494.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/cannabis-1382955_1920-e1545996165732.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "0967401c0cbdb2f9a0837d954c8dfdb86bfb77976c15be612ce1d7c44d1bf2c0",
+        "sourceTitle": "New Federal Worker Drug Testing Rules Should Account For Medical Marijuana’s Rescheduling, Patient Advocates Tell Trump Officials",
+        "sourceExcerpt": "Federal health officials are proposing new drug testing rules for government workers that would keep requiring marijuana tests without ever mentioning that medical cannabis is now in Schedule III—prompting patient…",
+        "title": "Les nouvelles règles fédérales sur le dépistage des drogues par les travailleurs devraient tenir compte du rééchelonnement de la marijuana à des fins médicales, disent les défenseurs des patients aux responsables de Trump",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T16:08:47.190738+00:00"
+      }
+    },
+    {
+      "id": "e1f93dba3e319fa3939a",
+      "title": "Cannabis thérapeutique : le Grand-Duché fera venir ses fleurs du Lesotho",
+      "url": "https://lecannabiste.com/cannabis-therapeutique-le-grand-duche-fera-venir-ses-fleurs-du-lesotho/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-30T12:51:00+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "Le ministère luxembourgeois confie ses fleurs de cannabis médical à un producteur installé au Lesotho, en Afrique australe, sur fond de ruptures d'approvisionnement.",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-78535ce81453dff43a5f.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/luxembourg-lesotho-featured.webp"
+    },
+    {
+      "id": "d3f80a2d79383162b8f6",
+      "title": "Military Veterans Could Get Medical Marijuana Without A Doctor’s Recommendation Under Bill On Massachusetts Governor’s Desk",
+      "url": "https://www.marijuanamoment.net/military-veterans-could-get-medical-marijuana-without-a-doctors-recommendation-under-bill-on-massachusetts-governors-desk/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T12:32:50+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "Massachusetts lawmakers have given final approval to a bill that would let military veterans get medical marijuana without a doctor’s recommendation and add post-traumatic stress disorder, chronic pain and opioid use…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3deab65b940210eed367.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517248_1920-e1541068407515.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "fe057f275ebe14d8c6eab8b7711e4c3f59dc8142c6041ed3e4ddad9032f327ed",
+        "sourceTitle": "Military Veterans Could Get Medical Marijuana Without A Doctor’s Recommendation Under Bill On Massachusetts Governor’s Desk",
+        "sourceExcerpt": "Massachusetts lawmakers have given final approval to a bill that would let military veterans get medical marijuana without a doctor’s recommendation and add post-traumatic stress disorder, chronic pain and opioid use…",
+        "title": "Les anciens combattants pourraient obtenir de la marijuana médicale sans la recommandation d'un médecin en vertu du projet de loi sur le bureau du gouverneur du Massachusetts",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T16:08:47.190738+00:00"
+      }
+    },
+    {
+      "id": "2dee2517ef6ba6a139b8",
+      "title": "DEA judge pushes back cannabis rescheduling filing due dates (Newsletter: December 30, 2026)",
+      "url": "https://www.marijuanamoment.net/dea-judge-pushes-back-cannabis-rescheduling-filing-due-dates-newsletter-december-30-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T11:10:00+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "2026 was huge for marijuana; WI Senate leader: legalization a priority; MS officials on DEA rescheduling issues; Study: Cannabis as opioid substitute Subscribe to receive Marijuana Moment’s newsletter in your inbox…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-4193220664c25d89f61d.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-24-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "19fdefbd157ae8b470b814e14a27d5517d0678e6de21461c9a9752d43a7ee59e",
+        "sourceTitle": "DEA judge pushes back cannabis rescheduling filing due dates (Newsletter: December 30, 2026)",
+        "sourceExcerpt": "2026 was huge for marijuana; WI Senate leader: legalization a priority; MS officials on DEA rescheduling issues; Study: Cannabis as opioid substitute Subscribe to receive Marijuana Moment’s newsletter in your inbox…",
+        "title": "Un juge de la DEA repousse les dates limites de dépôt des demandes de cannabis (Newsletter: 30 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T16:08:47.190738+00:00"
+      }
+    },
+    {
+      "id": "49ca153e83ee960e084b",
+      "title": "Year in Review: CBD suffers a transatlantic collapse as regulators close in",
+      "url": "https://hemptoday.net/year-in-review-cbd-suffers-a-transatlantic-collapse-as-regulators-close-in/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T09:51:50+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "Third in a five-part countdown of the biggest hemp stories of 2026. The great CBD experiment came crashing down on both sides of the Atlantic in 2026. In the U.S., […]",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1c415510f692106f2ca0.jpg",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Big-Story-2026-03-150x150.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d1118eb7833dde007fdb8f2f108003f95d4c6da1704643eb787b327e243ed063",
+        "sourceTitle": "Year in Review: CBD suffers a transatlantic collapse as regulators close in",
+        "sourceExcerpt": "Third in a five-part countdown of the biggest hemp stories of 2026. The great CBD experiment came crashing down on both sides of the Atlantic in 2026. In the U.S., […]",
+        "title": "Bilan de l’année: la CDB souffre d’un effondrement transatlantique alors que les régulateurs se rapprochent",
+        "excerpt": "Troisième d'un compte à rebours en cinq parties des plus grandes histoires de chanvre de 2026. La grande expérience de CBD s'est écrasée des deux côtés de l'Atlantique en 2026 […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T16:08:47.190738+00:00"
+      }
+    },
+    {
+      "id": "cc79e4caab53c42ae4c8",
+      "title": "WADA-Verbotsliste 2027: CBG und CBN im Sport nicht mehr verboten",
+      "url": "https://www.hanf-magazin.com/medizin/cannabinoide/wada-verbotsliste-2027-cbg-und-cbn-im-sport-nicht-mehr-verboten/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-30T07:00:00+00:00",
+      "collectedAt": "2026-12-30T16:08:43.671378+00:00",
+      "excerpt": "Ab dem 1. Januar 2027 gilt im Sport eine neue Regel für Cannabinoide. Die Welt-Anti-Doping-Agentur WADA verbietet dann im Wettkampf nur noch THC und solche halbsynthetischen und synthetischen Stoffe, die die Wirkung von…",
+      "topics": [
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c39910d84c3ef7d20630.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-makroaufnahme-einer-cannabisbluete-mit-tr-featured-84537.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "c200a4a0a447aaa14b6da35f4e61fb621de10db0a82653f3eb140eac33949b97",
+        "sourceTitle": "WADA-Verbotsliste 2027: CBG und CBN im Sport nicht mehr verboten",
+        "sourceExcerpt": "Ab dem 1. Januar 2027 gilt im Sport eine neue Regel für Cannabinoide. Die Welt-Anti-Doping-Agentur WADA verbietet dann im Wettkampf nur noch THC und solche halbsynthetischen und synthetischen Stoffe, die die Wirkung von…",
+        "title": "Liste de interdiction du WADA 2027 : le CBG et le CBN ne seront plus interdits dans le sport",
+        "excerpt": "À partir du 1er janvier 2027, une nouvelle règle sur les cannabinoïdes s'applique dans le sport […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-30T16:08:47.190738+00:00"
+      }
+    },
     {
       "id": "c480c196568ba59c304a",
       "title": "DEA Judge Gives Trump Administration More Time To Object To His Marijuana Rescheduling Recommendation, Potentially Delaying Final Decision",
@@ -13058,424 +13382,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-01T10:48:06.461594+00:00"
       }
-    },
-    {
-      "id": "57af107349c1e4449a2b",
-      "title": "GOP Senator Celebrates Big Tobacco While Trying To Ban Hemp THC Products",
-      "url": "https://www.marijuanamoment.net/gop-senator-celebrates-big-tobacco-while-trying-to-ban-hemp-thc-products/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-30T16:08:24+00:00",
-      "collectedAt": "2026-11-30T18:12:33.882999+00:00",
-      "excerpt": "A Republican senator who is leading the charge to federally recriminalize hemp THC products is drawing criticism for celebrating the tobacco industry. Sen. Ted Budd (R-NC), who recently led a letter signed by 13 of his…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-9cdf26a33f2a39e294c8.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/10/cigarette-tobacco-marijuana-cannabis-leaf.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "3915614ef1d3d4dd0e0186135daa83262b873093c4754b7ddc5b26bab487ef89",
-        "sourceTitle": "GOP Senator Celebrates Big Tobacco While Trying To Ban Hemp THC Products",
-        "sourceExcerpt": "A Republican senator who is leading the charge to federally recriminalize hemp THC products is drawing criticism for celebrating the tobacco industry. Sen. Ted Budd (R-NC), who recently led a letter signed by 13 of his…",
-        "title": "GOP Senator célèbre Big Tobacco tout en essayant d'interdire les produits de chanvre THC",
-        "excerpt": "Un sénateur républicain qui dirige l'accusation de recriminaliser les produits de chanvre THC au niveau fédéral est critiqué pour célébrer l'industrie du tabac […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-30T18:12:39.990534+00:00"
-      }
-    },
-    {
-      "id": "2560a674ad2b781e5652",
-      "title": "Colorado Researchers Investigating Effects of Cannabis Impairment on Older Drivers",
-      "url": "https://ganjapreneur.com/colorado-researchers-investigating-effects-of-cannabis-impairment-on-older-drivers/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-30T14:51:01+00:00",
-      "collectedAt": "2026-11-30T18:12:33.882999+00:00",
-      "excerpt": "Researchers at the University of Colorado Anschutz are investigating the effects of cannabis impairment on older drivers, Colorado Public Radio reports. Participants in the study use a driving simulator while sober…",
-      "topics": [
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-45d5d508573c8dd749b6.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/coloradodrive.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "57df51c9ee750bed026f550d9d612b819b1af2590ad5948fd9878039ff97eb8d",
-        "sourceTitle": "Colorado Researchers Investigating Effects of Cannabis Impairment on Older Drivers",
-        "sourceExcerpt": "Researchers at the University of Colorado Anschutz are investigating the effects of cannabis impairment on older drivers, Colorado Public Radio reports. Participants in the study use a driving simulator while sober…",
-        "title": "Des chercheurs du Colorado enquêtent sur les effets de la déficience en cannabis sur les conducteurs âgés",
-        "excerpt": "Des chercheurs de l’Université du Colorado Anschutz étudient les effets de la déficience en cannabis sur les conducteurs plus âgés, rapporte la radio publique du Colorado […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-30T18:12:39.990534+00:00"
-      }
-    },
-    {
-      "id": "f7924f52d8345e5587b5",
-      "title": "Nevada Dispensaries Sold 69% More Cannabis Products on Green Wednesday",
-      "url": "https://ganjapreneur.com/nevada-dispensaries-sold-69-more-cannabis-products-on-green-wednesday/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-30T14:50:51+00:00",
-      "collectedAt": "2026-11-30T18:12:33.882999+00:00",
-      "excerpt": "Nevada cannabis dispensaries sold 69% more products this year on Green Wednesday, the day before Thanksgiving, according to data and analysis by Lit Alerts outlined in a KLAS report. Dispensaries also reported a 47%…",
-      "topics": [
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-a30142531aeb825efbab.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/missouri-sales.jpeg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "a1c05a13e35971675a9002f36fc99a4187a7307f37c8c3c2fb3262f13cf25fdc",
-        "sourceTitle": "Nevada Dispensaries Sold 69% More Cannabis Products on Green Wednesday",
-        "sourceExcerpt": "Nevada cannabis dispensaries sold 69% more products this year on Green Wednesday, the day before Thanksgiving, according to data and analysis by Lit Alerts outlined in a KLAS report. Dispensaries also reported a 47%…",
-        "title": "Les dispensaires du Nevada ont vendu 69% plus de produits à base de cannabis le mercredi vert",
-        "excerpt": "Les dispensaires de cannabis du Nevada ont vendu 69% de produits de plus cette année le mercredi vert, la veille de Thanksgiving, selon les données et l’analyse de Lit Alerts décrites dans un rapport de KLAS […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-30T18:12:39.990534+00:00"
-      }
-    },
-    {
-      "id": "8ca0a074b8a24e95ea1b",
-      "title": "Le cannabis réduit de près de 50% les besoins en morphine, selon un essai clinique",
-      "url": "https://www.newsweed.fr/cannabis-reduit-besoins-morphine/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-30T14:47:02+00:00",
-      "collectedAt": "2026-11-30T18:12:33.882999+00:00",
-      "excerpt": "Une seule dose de cannabis médical pourrait-elle réduire de manière significative la quantité de morphine nécessaire aux patients souffrant de douleurs aiguës sévères ? Une étude clinique menée en Israël suggère qu’une…",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-158d03f88a803fee99eb.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/etude-cannabis-morphine.jpg"
-    },
-    {
-      "id": "70f53915dc1a9282993d",
-      "title": "Cannabis médical : l’Allemagne vers la fin des six mois imposés",
-      "url": "https://lecannabiste.com/cannabis-medical-lallemagne-vers-la-fin-des-six-mois-imposes/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-30T14:40:00+00:00",
-      "collectedAt": "2026-11-30T18:12:33.882999+00:00",
-      "excerpt": "L'Allemagne ouvre une consultation pour supprimer les six mois d'essai imposés avant le cannabis médical non standardisé, mais garde les fleurs hors du remboursement.",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-65a8e0d5afa4a702c580.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/une-cannabis-medical-allemagne.webp"
-    },
-    {
-      "id": "818510fca20e372a53a1",
-      "title": "Indiana Senator Previews Bill To Legalize Medical Marijuana In 2027",
-      "url": "https://www.marijuanamoment.net/indiana-senator-previews-bill-to-legalize-medical-marijuana-in-2027/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-30T14:08:12+00:00",
-      "collectedAt": "2026-11-30T18:12:33.882999+00:00",
-      "excerpt": "An Indiana senator says he plans to file legislation to legalize medical cannabis in the new legislative session. “I am drafting legislation for 2027. The goal of the legislation is to legalize medical cannabis in the…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-7cfe9173b07bbcaad555.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/esteban-lopez-272105-e1544985017556-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "1061c16fbd520706b1ad7287bb3841ba82845fa012381387ee359a2840ca401b",
-        "sourceTitle": "Indiana Senator Previews Bill To Legalize Medical Marijuana In 2027",
-        "sourceExcerpt": "An Indiana senator says he plans to file legislation to legalize medical cannabis in the new legislative session. “I am drafting legislation for 2027. The goal of the legislation is to legalize medical cannabis in the…",
-        "title": "Un sénateur de l'Indiana présente un projet de loi visant à légaliser la marijuana médicale en 2027",
-        "excerpt": "Un sénateur de l’Indiana dit qu’il a l’intention de déposer une loi pour légaliser le cannabis médical lors de la nouvelle session législative […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-30T18:12:39.990534+00:00"
-      }
-    },
-    {
-      "id": "004445333ccc74ff89d6",
-      "title": "Bluttest für Cannabisabhängigkeit? Studie findet Muster aus 88 Blutwerten",
-      "url": "https://www.hanf-magazin.com/wissenschaft/studien/bluttest-fuer-cannabisabhaengigkeit-studie-findet-muster-aus-88-blutwerten/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-30T14:00:00+00:00",
-      "collectedAt": "2026-11-30T18:12:33.882999+00:00",
-      "excerpt": "Lässt sich eine Cannabisabhängigkeit eines Tages im Blut ablesen? Eine neue Studie aus Colorado findet zumindest ein Muster: 88 Blutwerte zusammen erklären rund 35 Prozent der Unterschiede darin, wie stark Konsumierende…",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-98401565fc64dc56a8fa.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-bluehende-cannabispflanze-mit-dichten-blue-featured-84482.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "edbcaf41c37e1e9055138ea0b331e7a8053a5b806daf3678651635ccb2cf7416",
-        "sourceTitle": "Bluttest für Cannabisabhängigkeit? Studie findet Muster aus 88 Blutwerten",
-        "sourceExcerpt": "Lässt sich eine Cannabisabhängigkeit eines Tages im Blut ablesen? Eine neue Studie aus Colorado findet zumindest ein Muster: 88 Blutwerte zusammen erklären rund 35 Prozent der Unterschiede darin, wie stark Konsumierende…",
-        "title": "Test sanguin pour la dépendance au cannabis ? Étude repère des motifs parmi 88 paramètres sanguins",
-        "excerpt": "Peut-on un jour lire la dépendance au cannabis dans le sang ? […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-11-30T18:12:39.990534+00:00"
-      }
-    },
-    {
-      "id": "4e91ccb2c2f1bf6f86bc",
-      "title": "Wisconsin Democrats Weigh Options For Marijuana And Hemp Legislation In Caucus Meeting",
-      "url": "https://www.marijuanamoment.net/wisconsin-democrats-weigh-options-for-marijuana-and-hemp-legislation-in-caucus-meeting/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-30T13:22:17+00:00",
-      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
-      "excerpt": "Wisconsin’s new top senator says lawmakers are actively considering multiple paths forward for marijuana and hemp legislation, and recently discussed the issue behind closed doors at a recent caucus meeting. Sen. Dianne…",
-      "topics": [
-        "Lois & société",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-9677e072b4ea68ccfff5.jpg",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-sky-scaled.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "0428c1693d52225f34533ac734ae5832be2d3d98dd1db0b382f539afc9ee7aef",
-        "sourceTitle": "Wisconsin Democrats Weigh Options For Marijuana And Hemp Legislation In Caucus Meeting",
-        "sourceExcerpt": "Wisconsin’s new top senator says lawmakers are actively considering multiple paths forward for marijuana and hemp legislation, and recently discussed the issue behind closed doors at a recent caucus meeting. Sen. Dianne…",
-        "title": "Les démocrates du Wisconsin évaluent les options pour la législation sur la marijuana et le chanvre lors d'une réunion du caucus",
-        "excerpt": "Le nouveau premier sénateur du Wisconsin a déclaré que les législateurs envisageaient activement de multiples voies pour la législation sur la marijuana et le chanvre, et ont récemment discuté de la question à huis clos lors d'une récente réunion du caucus […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-30T13:31:34.050335+00:00"
-      }
-    },
-    {
-      "id": "fe2b58e1634d52e819ad",
-      "title": "Notes from a Scaling Healthcare Business: Regulation is the Engine, Not the Obstacle",
-      "url": "https://businessofcannabis.com/notes-from-a-scaling-healthcare-business-regulation-is-the-engine-not-the-obstacle/",
-      "source": "Business of Cannabis",
-      "sourceFeed": "https://businessofcannabis.com/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-11-30T12:04:32+00:00",
-      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
-      "excerpt": "In the third and final part of this Notes from a Scaling Health Care Business series, Graham Woodward, Chief Medical Officer at Releaf, takes Business of Cannabis through the suppliers, regulators and professional…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-af7401df2e223617988c.webp",
-      "credit": "Business of Cannabis · image de l’article",
-      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/11/BofC-Main-Images-43.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "a146dfc33178845758e02647b9f7cacd87e8835cc357defb0943b4f3a3073f27",
-        "sourceTitle": "Notes from a Scaling Healthcare Business: Regulation is the Engine, Not the Obstacle",
-        "sourceExcerpt": "In the third and final part of this Notes from a Scaling Health Care Business series, Graham Woodward, Chief Medical Officer at Releaf, takes Business of Cannabis through the suppliers, regulators and professional…",
-        "title": "Notes d'une entreprise de soins de santé à grande échelle: la réglementation est le moteur, pas l'obstacle",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-30T13:31:34.050335+00:00"
-      }
-    },
-    {
-      "id": "8c6c1840e9524adea735",
-      "title": "Italie : le budget 2027 prévoit la légalisation du cannabis assortie d’une taxe de 37%",
-      "url": "https://www.newsweed.fr/italie-budget-2027-legalisation-cannabis/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-30T11:14:07+00:00",
-      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
-      "excerpt": "L’Italie pourrait relancer le débat sur la légalisation du cannabis par le biais d’un vecteur législatif inattendu : son budget 2027. Plusieurs amendements déposés à la Chambre des députés italienne proposent de mettre…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-5805db34be2cffadf37a.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/11/italie-projet-legalisation-cannabis.jpg"
-    },
-    {
-      "id": "5bc8881e56d0e285866e",
-      "title": "GOP senators float hemp product compromise (Newsletter: November 30, 2026)",
-      "url": "https://www.marijuanamoment.net/gop-senators-float-hemp-product-compromise-newsletter-november-30-2026/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-11-30T11:12:53+00:00",
-      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
-      "excerpt": "NH marijuana & psychedelics bills for 2027; Cannabis trademark dispute op-ed; MN continued hemp sales; WI legalization & criminal justice reform Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
-      "topics": [
-        "Lois & société",
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-10457cc4ceb08206fc3b.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/elsa-olofsson-2HGA_mHtPtg-unsplash-1-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "e5979607866cd209de59a868593db360580e54ca676291d17bfcbf909027a3b5",
-        "sourceTitle": "GOP senators float hemp product compromise (Newsletter: November 30, 2026)",
-        "sourceExcerpt": "NH marijuana & psychedelics bills for 2027; Cannabis trademark dispute op-ed; MN continued hemp sales; WI legalization & criminal justice reform Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
-        "title": "Les sénateurs du GOP font flotter un compromis sur les produits du chanvre (Newsletter: 30 novembre 2026)",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-30T13:31:34.050335+00:00"
-      }
-    },
-    {
-      "id": "536d80bbc993e35f80eb",
-      "title": "‘Don’t Use Our Pain to Make Profit’: Cannabis Health Symposium London – Part Two",
-      "url": "https://cannabishealthnews.co.uk/2026/11/30/dont-use-our-pain-to-make-profit-cannabis-health-symposium-london-part-two/",
-      "source": "Cannabis Health",
-      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-11-30T11:00:10+00:00",
-      "collectedAt": "2026-11-30T13:31:30.817491+00:00",
-      "excerpt": "From the debate over cannabis and psychosis and the role of real-world evidence to gaps in women’s health research and calls for better patient care, we round up the key discussions from the afternoon sessions at the…",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-271684d546e0925cd9e9.webp",
-      "credit": "Cannabis Health · image de l’article",
-      "imageSource": "https://cannabishealthnews.co.uk/wp-content/uploads/2026/11/london-hero-scaled-1.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "99e5b545603b6f6a5c2a302b67fdbd99296601c54a87602cac67c53b38700d6e",
-        "sourceTitle": "‘Don’t Use Our Pain to Make Profit’: Cannabis Health Symposium London – Part Two",
-        "sourceExcerpt": "From the debate over cannabis and psychosis and the role of real-world evidence to gaps in women’s health research and calls for better patient care, we round up the key discussions from the afternoon sessions at the…",
-        "title": "« N’utilisez pas notre douleur pour faire du profit »: Cannabis Health Symposium London – Deuxième partie",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-11-30T13:31:34.050335+00:00"
-      }
-    },
-    {
-      "id": "89c56475d7ef88fc1a1a",
-      "title": "Cannabis cultivé à domicile : la puissance varie du simple au douze",
-      "url": "https://lecannabiste.com/cannabis-cultive-a-domicile-la-puissance-varie-du-simple-au-douze/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-11-30T07:16:00+00:00",
-      "collectedAt": "2026-11-30T09:41:28.511017+00:00",
-      "excerpt": "Partis d'une même graine, 23 cultivateurs amateurs allemands ont obtenu un THC de 1 à 12,75 % : une étude citoyenne mesure l'imprévisibilité du cannabis cultivé chez soi.",
-      "topics": [
-        "CBD & molécules",
-        "Culture"
-      ],
-      "kind": "Article",
-      "image": "assets/live-0b6a1fcf50f26f782178.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/11/recolte-variable.webp"
-    },
-    {
-      "id": "c99ef2e63c3ea283ead1",
-      "title": "Buds and Beats 2027 in Zürich ist abgesagt: Das war geplant",
-      "url": "https://www.hanf-magazin.com/termine/buds-and-beats-2027-zuerich-halle-622/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-11-30T07:00:00+00:00",
-      "collectedAt": "2026-11-30T09:41:28.511017+00:00",
-      "excerpt": "Am 28. und 29. Mai 2027 findet das Buds and Beats Festival in der Halle 622 in Zuerich statt, erstmals ueber zwei Tage. Zonen, Zutritt ab 18, Rabattcode und was Gaeste aus Deutschland und Oesterreich zur Einfuhr wissen…",
-      "topics": [
-        "Culture"
-      ],
-      "kind": "Article",
-      "image": "assets/live-0c96e39536841aee3839.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/10/bb-2025-einlass-halle-622.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "8393eee42078969a1b50739b552c9c4f3696d0164aa3a06b26ca78f1d2925c71",
-        "sourceTitle": "Buds and Beats 2027 in Zürich ist abgesagt: Das war geplant",
-        "sourceExcerpt": "Am 28. und 29. Mai 2027 findet das Buds and Beats Festival in der Halle 622 in Zuerich statt, erstmals ueber zwei Tage. Zonen, Zutritt ab 18, Rabattcode und was Gaeste aus Deutschland und Oesterreich zur Einfuhr wissen…",
-        "title": "Buds and Beats 2027 à Zurich est annulé : c'était prévu",
-        "excerpt": "Le festival Buds and Beats aura lieu les 28 et 29 mai 2027 à la salle 622 à Zurich, pour la première fois sur deux jours […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-12-01T14:16:32.479059+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13484,9 +13390,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 354,
-    "eligible": 354,
+    "available": 353,
+    "eligible": 353,
     "status": "ok",
-    "updatedAt": "2026-12-29T22:42:54.815526+00:00"
+    "updatedAt": "2026-12-30T16:08:47.190738+00:00"
   }
 }
