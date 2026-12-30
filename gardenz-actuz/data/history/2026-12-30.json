@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-30T19:29:40.273414+00:00",
-  "lastSuccess": "2026-12-30T19:29:40.273414+00:00",
+  "attemptedAt": "2026-12-30T22:46:17.789700+00:00",
+  "lastSuccess": "2026-12-30T22:46:17.789700+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,100 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
+      "checkedAt": "2026-12-30T22:46:17.789700+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
+      "checkedAt": "2026-12-30T22:46:17.789700+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
+      "checkedAt": "2026-12-30T22:46:17.789700+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
+      "checkedAt": "2026-12-30T22:46:17.789700+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
+      "checkedAt": "2026-12-30T22:46:17.789700+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
+      "checkedAt": "2026-12-30T22:46:17.789700+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
+      "checkedAt": "2026-12-30T22:46:17.789700+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
+      "checkedAt": "2026-12-30T22:46:17.789700+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
+      "checkedAt": "2026-12-30T22:46:17.789700+00:00"
     }
   ],
   "items": [
+    {
+      "id": "b8d777bedeae9444cabe",
+      "title": "DEA’s Refusal To Approve California Medical Marijuana Businesses Should Be Addressed With New Rules And Legislation, Advocates Say",
+      "url": "https://www.marijuanamoment.net/deas-refusal-to-approve-california-medical-marijuana-businesses-should-be-addressed-with-new-rules-and-legislation-advocates-say/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T20:45:16+00:00",
+      "collectedAt": "2026-12-30T22:46:17.789700+00:00",
+      "excerpt": "A marijuana reform advocacy group is pushing California to adopt new rules that would apply only to companies seeking federal registration—and is also working on legislation—in an effort to resolve the Drug Enforcement…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-10457cc4ceb08206fc3b.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/elsa-olofsson-2HGA_mHtPtg-unsplash-1-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d1f3bc43a2b807c0fc24b9d25cc6fc9e5d273d8464370fc885663965da20b6ab",
+        "sourceTitle": "DEA’s Refusal To Approve California Medical Marijuana Businesses Should Be Addressed With New Rules And Legislation, Advocates Say",
+        "sourceExcerpt": "A marijuana reform advocacy group is pushing California to adopt new rules that would apply only to companies seeking federal registration—and is also working on legislation—in an effort to resolve the Drug Enforcement…",
+        "title": "Le refus de la DEA d’approuver les entreprises de marijuana médicale en Californie devrait être traité avec de nouvelles règles et lois, selon les avocats",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T22:46:19.686341+00:00"
+      }
+    },
     {
       "id": "03ff814ea53919c3e6bb",
       "title": "Marijuana Would Be Legalized Without Possession Limits Or Regulated Sales Under New Hampshire Bill",
@@ -522,9 +556,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 12,
-    "eligible": 12,
+    "available": 13,
+    "eligible": 13,
     "status": "ok",
-    "updatedAt": "2026-12-30T19:29:43.965549+00:00"
+    "updatedAt": "2026-12-30T22:46:19.686341+00:00"
   }
 }
