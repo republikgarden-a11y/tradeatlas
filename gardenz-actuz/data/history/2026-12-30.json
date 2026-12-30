@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-30T16:08:43.671378+00:00",
-  "lastSuccess": "2026-12-30T16:08:43.671378+00:00",
+  "attemptedAt": "2026-12-30T19:29:40.273414+00:00",
+  "lastSuccess": "2026-12-30T19:29:40.273414+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,120 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
+      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
+      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
+      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
+      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
-      "count": 3,
-      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
+      "count": 2,
+      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
+      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
+      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
+      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-30T16:08:43.671378+00:00"
+      "checkedAt": "2026-12-30T19:29:40.273414+00:00"
     }
   ],
   "items": [
+    {
+      "id": "03ff814ea53919c3e6bb",
+      "title": "Marijuana Would Be Legalized Without Possession Limits Or Regulated Sales Under New Hampshire Bill",
+      "url": "https://www.marijuanamoment.net/marijuana-would-be-legalized-without-possession-limits-or-regulated-sales-under-new-hampshire-bill/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T16:58:26+00:00",
+      "collectedAt": "2026-12-30T19:29:40.273414+00:00",
+      "excerpt": "New Hampshire would legalize marijuana by removing it from the state’s list of controlled drugs, with no possession limits or regulated market, under a Democratic lawmaker’s proposal for the 2027 session—while separate…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1547b06d018ff29739f6.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/esteban-lopez-234022-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "cc9f661218a458f118abf98c064a657d1e64dee8bb29885a4c75dc47dc71cd51",
+        "sourceTitle": "Marijuana Would Be Legalized Without Possession Limits Or Regulated Sales Under New Hampshire Bill",
+        "sourceExcerpt": "New Hampshire would legalize marijuana by removing it from the state’s list of controlled drugs, with no possession limits or regulated market, under a Democratic lawmaker’s proposal for the 2027 session—while separate…",
+        "title": "La marijuana serait légalisée sans limites de possession ou de ventes réglementées en vertu du projet de loi du New Hampshire",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T19:29:43.965549+00:00"
+      }
+    },
+    {
+      "id": "68423b6ce5fc3a51335e",
+      "title": "Tennessee : un cannabis médical en pharmacie et sans fumée",
+      "url": "https://lecannabiste.com/tennessee-un-cannabis-medical-en-pharmacie-et-sans-fumee/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-30T16:41:00+00:00",
+      "collectedAt": "2026-12-30T19:29:40.273414+00:00",
+      "excerpt": "Le Tennessee recommande un cannabis médical délivré en pharmacie, sur ordonnance et sans produit à fumer, un modèle qui rappelle celui de la France.",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-fb0ad2f013165c836a76.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/pharmacie-facade.webp"
+    },
     {
       "id": "80a42b85d8cb82ee0aa7",
       "title": "Medical Marijuana Helps Terminally Ill Patients With Nausea, Anxiety, Depression And Sleep, Government Study Shows",
@@ -468,9 +522,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 11,
-    "eligible": 11,
+    "available": 12,
+    "eligible": 12,
     "status": "ok",
-    "updatedAt": "2026-12-30T16:08:47.190738+00:00"
+    "updatedAt": "2026-12-30T19:29:43.965549+00:00"
   }
 }
