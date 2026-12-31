@@ -1,0 +1,515 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2026-12-31T16:27:00.942238+00:00",
+  "lastSuccess": "2026-12-31T16:27:00.942238+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-31T16:27:00.942238+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-31T16:27:00.942238+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 10,
+      "checkedAt": "2026-12-31T16:27:00.942238+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 5,
+      "checkedAt": "2026-12-31T16:27:00.942238+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 3,
+      "checkedAt": "2026-12-31T16:27:00.942238+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-31T16:27:00.942238+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2026-12-31T16:27:00.942238+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-31T16:27:00.942238+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2026-12-31T16:27:00.942238+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "a835f3cffcbda670bf90",
+      "title": "Senior Citizens Will Get Free Shuttle Rides To Marijuana Dispensaries Under New Pilot Program In Arizona",
+      "url": "https://www.marijuanamoment.net/senior-citizens-will-get-free-shuttle-rides-to-marijuana-dispensaries-under-new-pilot-program-in-arizona/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-31T15:59:29+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "Senior citizens at some independent living communities in Arizona will soon be able to take free shuttle rides to marijuana dispensaries under a company’s pilot program aimed at older adults who are interested in…",
+      "topics": [
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-9503bde2a7408edc2a80.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/get-budding-72798-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e70ed5b359bba1f236ebe1fcb17eee334db87aedb7582157ea12833692b4ca9b",
+        "sourceTitle": "Senior Citizens Will Get Free Shuttle Rides To Marijuana Dispensaries Under New Pilot Program In Arizona",
+        "sourceExcerpt": "Senior citizens at some independent living communities in Arizona will soon be able to take free shuttle rides to marijuana dispensaries under a company’s pilot program aimed at older adults who are interested in…",
+        "title": "Les personnes âgées bénéficieront de navettes gratuites vers les dispensaires de marijuana dans le cadre d'un nouveau programme pilote en Arizona",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "322d69a53e1b009243b8",
+      "title": "Michigan Governor Signs Marijuana Testing Bill To Let Officials Audit Private Labs And Combat THC ‘Potency Inflation’",
+      "url": "https://www.marijuanamoment.net/michigan-governor-signs-marijuana-testing-bill-to-let-officials-audit-private-labs-and-combat-thc-potency-inflation/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-31T13:55:22+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "With just days left in office, Michigan’s governor has signed a bill allowing state regulators to run their own marijuana testing laboratory and audit results from private facilities amid concerns about contaminated…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-be8b258ef8f5ec2a3f1b.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-8.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "ea6a2986a656713caf2542ca727fdb9c57f832dc170035a3e5ae71be054cbbcd",
+        "sourceTitle": "Michigan Governor Signs Marijuana Testing Bill To Let Officials Audit Private Labs And Combat THC ‘Potency Inflation’",
+        "sourceExcerpt": "With just days left in office, Michigan’s governor has signed a bill allowing state regulators to run their own marijuana testing laboratory and audit results from private facilities amid concerns about contaminated…",
+        "title": "Le gouverneur du Michigan signe un projet de loi sur la marijuana pour permettre aux responsables d'auditer les laboratoires privés et de lutter contre l'inflation de potentiel du THC",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "688812bb804326c2a246",
+      "title": "White House Asked Hemp Industry To Hold Off On Suing Over THC Product Ban, Businesses Say After DOJ Faults Them For Filing Too Late",
+      "url": "https://www.marijuanamoment.net/white-house-asked-hemp-industry-to-hold-off-on-suing-over-thc-product-ban-businesses-say-after-doj-faults-them-for-filing-too-late/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-31T12:56:56+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "The Trump administration’s Department of Justice is urging a federal judge to stand by his refusal to block the new ban on hemp THC products, saying that businesses challenging the policy “offer only excuses” for suing…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-d890e1cdbe056bcdba92.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2024/03/white-house-marijuana-1.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "6f19841744ad8886cc5dce8c1ac9535bd75fa3bc4698a0fa26dd44872743ee85",
+        "sourceTitle": "White House Asked Hemp Industry To Hold Off On Suing Over THC Product Ban, Businesses Say After DOJ Faults Them For Filing Too Late",
+        "sourceExcerpt": "The Trump administration’s Department of Justice is urging a federal judge to stand by his refusal to block the new ban on hemp THC products, saying that businesses challenging the policy “offer only excuses” for suing…",
+        "title": "La Maison Blanche a demandé à l'industrie du chanvre de s'abstenir de poursuivre en justice l'interdiction des produits à base de THC, les entreprises disent après que le ministère de la Justice leur a reproché de déposer trop tard",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "46a627064975c7929b73",
+      "title": "Fed worker drug testing plan ignores medical cannabis rescheduling (Newsletter: December 31, 2026)",
+      "url": "https://www.marijuanamoment.net/fed-worker-drug-testing-plan-ignores-medical-cannabis-rescheduling-newsletter-december-31-2026/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-31T11:10:00+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "NH legalization bill; MA medical marijuana reforms to gov; Looser cannabinoid restrictions for athletes; Study: Medical cannabis for terminally ill patients Subscribe to receive Marijuana Moment’s newsletter in your…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-c2d839ac1a8d391c5b9c.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/07/7691494420_d23972b01c_b.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "b7bc1580e97ed647fc04c140fb591d7206d05ce080b4e2853301cabe847f18b3",
+        "sourceTitle": "Fed worker drug testing plan ignores medical cannabis rescheduling (Newsletter: December 31, 2026)",
+        "sourceExcerpt": "NH legalization bill; MA medical marijuana reforms to gov; Looser cannabinoid restrictions for athletes; Study: Medical cannabis for terminally ill patients Subscribe to receive Marijuana Moment’s newsletter in your…",
+        "title": "Le plan de dépistage de la drogue des travailleurs de la Fed ignore le rééchelonnement du cannabis médical (Newsletter: 31 décembre 2026)",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "8fea7f0d337b393e2d07",
+      "title": "Seit 1996 im Hanf: Was ein thüringischer Verbund über den Faserhanfmarkt gelernt hat",
+      "url": "https://www.hanf-magazin.com/nutzhanf/rohstoffe-aus-hanf/seit-1996-im-hanf-was-ein-thueringischer-verbund-ueber-den-faserhanfmarkt-gelernt-hat/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-31T10:00:00+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "Wenn in Deutschland über Nutzhanf gestritten wird, geht es fast immer um Grenzwerte. Um die 0,3 Prozent THC, um den Entwurf, der daraus ein Prozent machen würde, um die Missbrauchsklausel. Wer mit Betrieben spricht, die…",
+      "topics": [
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-0d70655c62bd5b8d3b19.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/pahren-hanfernte-maehdrescher.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "1c8b51acc50eef4e6c75ba23e01babbb05089662af809f35a07d897ccd652678",
+        "sourceTitle": "Seit 1996 im Hanf: Was ein thüringischer Verbund über den Faserhanfmarkt gelernt hat",
+        "sourceExcerpt": "Wenn in Deutschland über Nutzhanf gestritten wird, geht es fast immer um Grenzwerte. Um die 0,3 Prozent THC, um den Entwurf, der daraus ein Prozent machen würde, um die Missbrauchsklausel. Wer mit Betrieben spricht, die…",
+        "title": "Depuis 1996 dans le chanvre : ce que connaît un consortium thüringien sur le marché du chanvre à fibres",
+        "excerpt": "Lorsque en Allemagne on discute du chanvre utile, c'est presque toujours sur les seuils. Sur les 0,3 pour cent de THC, sur le projet qui en ferait 1 pour cent, sur la clause relative à l'abus […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "2574ab8decc8693a9a3d",
+      "title": "Ohio Municipalities Say Cannabis Revenues Meeting Expectations; No Unforeseen Issues Post-Legalization",
+      "url": "https://ganjapreneur.com/ohio-municipalities-say-cannabis-revenues-meeting-expectations-no-unforeseen-issues-post-legalization/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-31T08:08:39+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "A report issued last month by the Ohio State University Moritz College of Law Drug Enforcement Policy Center found 84% of municipalities that responded to the study indicated cannabis tax revenues was either meeting…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-b6a19151fd4c5697b659.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/10/baggyweed-1.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "e1ef8dc0f26453c58ad88489527d48cc7a79402803cb34f94b5c0cde9533dd63",
+        "sourceTitle": "Ohio Municipalities Say Cannabis Revenues Meeting Expectations; No Unforeseen Issues Post-Legalization",
+        "sourceExcerpt": "A report issued last month by the Ohio State University Moritz College of Law Drug Enforcement Policy Center found 84% of municipalities that responded to the study indicated cannabis tax revenues was either meeting…",
+        "title": "Les municipalités de l'Ohio disent que les revenus du cannabis répondent aux attentes; Aucun problème imprévu après la légalisation",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "981b1346705dd13dd479",
+      "title": "Pennsylvania State Sen. Announces Plans to Reintroduce Adult-Use Cannabis Bill",
+      "url": "https://ganjapreneur.com/pennsylvania-state-sen-announces-plans-to-reintroduce-adult-use-cannabis-bill/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-31T08:07:51+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "Pennsylvania state Sen. Dan Laughlin (R) has announced plans to reintroduce legislation to legalize adult-use cannabis in the state. It’s the fourth straight session that Laughlin has introduced a bill to enact the…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f7a74f118a0eb8a326bf.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2026/05/penn-cap.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "50d449bb94768c0b434c7fb522eda4aa33b83d08a21821c4f1f7c3a213246033",
+        "sourceTitle": "Pennsylvania State Sen. Announces Plans to Reintroduce Adult-Use Cannabis Bill",
+        "sourceExcerpt": "Pennsylvania state Sen. Dan Laughlin (R) has announced plans to reintroduce legislation to legalize adult-use cannabis in the state. It’s the fourth straight session that Laughlin has introduced a bill to enact the…",
+        "title": "Pennsylvania State Sen. annonce son intention de réintroduire le projet de loi sur le cannabis pour adultes",
+        "excerpt": "Le sénateur de l’État de Pennsylvanie, Dan Laughlin, a annoncé son intention de réintroduire une législation visant à légaliser le cannabis à usage adulte dans l’État […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "bb521929689b143e301b",
+      "title": "Connecticut Cannabis Cultivator Gets Permission to Sue Regulators Over 2024 Product Recall",
+      "url": "https://ganjapreneur.com/connecticut-cannabis-cultivator-gets-permission-to-sue-regulators-over-2024-product-recall/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-31T08:07:30+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "A Connecticut cannabis cultivator is set to pursue a $1 million lawsuit against the state Department of Consumer Protection (DCP) over a 2024 product recall after the state claims commissioner concluded that the lawsuit…",
+      "topics": [
+        "Lois & société"
+      ],
+      "kind": "Article",
+      "image": "assets/live-883f6d331a404c32dbf4.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/12/lawsuit-2.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "1ca8fba00b49ced1fdf9c367899b1d0ffb72e550d4d8edd1faf9b5fb5a142f24",
+        "sourceTitle": "Connecticut Cannabis Cultivator Gets Permission to Sue Regulators Over 2024 Product Recall",
+        "sourceExcerpt": "A Connecticut cannabis cultivator is set to pursue a $1 million lawsuit against the state Department of Consumer Protection (DCP) over a 2024 product recall after the state claims commissioner concluded that the lawsuit…",
+        "title": "Connecticut Cannabis Cultivator obtient la permission de poursuivre les régulateurs au-delà du rappel de produit de 2024",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "dc7fd499cbaeab9a89d9",
+      "title": "Year in Review: Public, private investors back hemp fiber processing projects",
+      "url": "https://hemptoday.net/year-in-review-public-private-investors-back-hemp-fiber-processing-projects/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-31T07:11:55+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "Fourth in a five-part countdown of the biggest hemp stories of 2026. Public and private investors put money behind efforts to close one of the hemp industry’s most persistent gaps […]",
+      "topics": [
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f13484a8e030ad0b19ea.jpg",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Big-Story-2026-02-150x150.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "bcd0290d824eea5774ccefac13d9033d5901503424c274a9ce825a656ee85747",
+        "sourceTitle": "Year in Review: Public, private investors back hemp fiber processing projects",
+        "sourceExcerpt": "Fourth in a five-part countdown of the biggest hemp stories of 2026. Public and private investors put money behind efforts to close one of the hemp industry’s most persistent gaps […]",
+        "title": "Bilan de l'année: Des investisseurs publics et privés soutiennent des projets de traitement de la fibre de chanvre",
+        "excerpt": "Quatrième dans un compte à rebours en cinq parties des plus grandes histoires de chanvre de 2026 […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "b30c775e19257fcb4c5e",
+      "title": "44 Gehirne im PET-Scan: Studie verknüpft Cannabis-Craving mit weniger MAO-B",
+      "url": "https://www.hanf-magazin.com/wissenschaft/studien/44-gehirne-im-pet-scan-studie-verknuepft-cannabis-craving-mit-weniger-mao-b/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2026-12-31T07:00:00+00:00",
+      "collectedAt": "2026-12-31T16:27:00.942238+00:00",
+      "excerpt": "Wer viel kifft und starkes Verlangen nach Cannabis verspürt, hat in bestimmten Hirnregionen weniger von einem Enzym namens Monoaminoxidase B. Das berichtet ein Team der McGill University in Montreal im „American Journal…",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-daeaa2b545a8e3282708.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-makroaufnahme-einer-cannabisbluete-mit-gl-featured-85243.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "c2857b27b636f3daeb9829696108bb0240cd7edb5950792bc15f29368b732e71",
+        "sourceTitle": "44 Gehirne im PET-Scan: Studie verknüpft Cannabis-Craving mit weniger MAO-B",
+        "sourceExcerpt": "Wer viel kifft und starkes Verlangen nach Cannabis verspürt, hat in bestimmten Hirnregionen weniger von einem Enzym namens Monoaminoxidase B. Das berichtet ein Team der McGill University in Montreal im „American Journal…",
+        "title": "44 cerveaux analysés par scan PET : étude qui relie le désir de cannabis à une baisse de l'enzyme MAO-B",
+        "excerpt": "Les personnes qui consomment beaucoup de cannabis et qui éprouvent un fort désir de cannabis ont en certaines régions du cerveau moins de l'enzyme appelée monoaminoxidase B […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2026-12-31T16:27:11.875598+00:00"
+      }
+    },
+    {
+      "id": "b8d777bedeae9444cabe",
+      "title": "DEA’s Refusal To Approve California Medical Marijuana Businesses Should Be Addressed With New Rules And Legislation, Advocates Say",
+      "url": "https://www.marijuanamoment.net/deas-refusal-to-approve-california-medical-marijuana-businesses-should-be-addressed-with-new-rules-and-legislation-advocates-say/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T20:45:16+00:00",
+      "collectedAt": "2026-12-30T22:46:17.789700+00:00",
+      "excerpt": "A marijuana reform advocacy group is pushing California to adopt new rules that would apply only to companies seeking federal registration—and is also working on legislation—in an effort to resolve the Drug Enforcement…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-10457cc4ceb08206fc3b.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/elsa-olofsson-2HGA_mHtPtg-unsplash-1-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "d1f3bc43a2b807c0fc24b9d25cc6fc9e5d273d8464370fc885663965da20b6ab",
+        "sourceTitle": "DEA’s Refusal To Approve California Medical Marijuana Businesses Should Be Addressed With New Rules And Legislation, Advocates Say",
+        "sourceExcerpt": "A marijuana reform advocacy group is pushing California to adopt new rules that would apply only to companies seeking federal registration—and is also working on legislation—in an effort to resolve the Drug Enforcement…",
+        "title": "Le refus de la DEA d’approuver les entreprises de marijuana médicale en Californie devrait être traité avec de nouvelles règles et lois, selon les avocats",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T22:46:19.686341+00:00"
+      }
+    },
+    {
+      "id": "03ff814ea53919c3e6bb",
+      "title": "Marijuana Would Be Legalized Without Possession Limits Or Regulated Sales Under New Hampshire Bill",
+      "url": "https://www.marijuanamoment.net/marijuana-would-be-legalized-without-possession-limits-or-regulated-sales-under-new-hampshire-bill/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-30T16:58:26+00:00",
+      "collectedAt": "2026-12-30T19:29:40.273414+00:00",
+      "excerpt": "New Hampshire would legalize marijuana by removing it from the state’s list of controlled drugs, with no possession limits or regulated market, under a Democratic lawmaker’s proposal for the 2027 session—while separate…",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-1547b06d018ff29739f6.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/esteban-lopez-234022-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "cc9f661218a458f118abf98c064a657d1e64dee8bb29885a4c75dc47dc71cd51",
+        "sourceTitle": "Marijuana Would Be Legalized Without Possession Limits Or Regulated Sales Under New Hampshire Bill",
+        "sourceExcerpt": "New Hampshire would legalize marijuana by removing it from the state’s list of controlled drugs, with no possession limits or regulated market, under a Democratic lawmaker’s proposal for the 2027 session—while separate…",
+        "title": "La marijuana serait légalisée sans limites de possession ou de ventes réglementées en vertu du projet de loi du New Hampshire",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-30T19:29:43.965549+00:00"
+      }
+    },
+    {
+      "id": "68423b6ce5fc3a51335e",
+      "title": "Tennessee : un cannabis médical en pharmacie et sans fumée",
+      "url": "https://lecannabiste.com/tennessee-un-cannabis-medical-en-pharmacie-et-sans-fumee/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2026-12-30T16:41:00+00:00",
+      "collectedAt": "2026-12-30T19:29:40.273414+00:00",
+      "excerpt": "Le Tennessee recommande un cannabis médical délivré en pharmacie, sur ordonnance et sans produit à fumer, un modèle qui rappelle celui de la France.",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-fb0ad2f013165c836a76.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/pharmacie-facade.webp"
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2026-12-31",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 12,
+    "eligible": 12,
+    "status": "ok",
+    "updatedAt": "2026-12-31T16:27:11.875598+00:00"
+  }
+}

@@ -2,6 +2,12 @@
   "version": 1,
   "editions": [
     {
+      "date": "2026-12-31",
+      "path": "data/history/2026-12-31.json",
+      "count": 13,
+      "lastSuccess": "2026-12-31T16:27:00.942238+00:00"
+    },
+    {
       "date": "2026-12-30",
       "path": "data/history/2026-12-30.json",
       "count": 15,
