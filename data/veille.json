@@ -1,13 +1,21 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-30T16:18:34Z",
-  "last_success": "2026-12-30T16:18:34Z",
+  "checked_at": "2026-12-31T16:32:34Z",
+  "last_success": "2026-12-31T16:32:34Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 1,
+  "new_items": 2,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzdNS2ZTc253WTFVRmtVQzlyRkdlWjhMMFhMNnMtTlNDZm12MWZ5eG5Ed3BZSEVnX3d6dV9mV2FUWVl4Ny12eFd1R2tzN1pMZl9iUjl3alUwNmRyZG1KMVZBaUZoMG5nMnNuMERCczJYdzRRY2w1WXRSellZclF1VFl0YjZuNFB3MENOajFnc1I5Mmc?oc=5",
+      "title": "Task Force arrests four in Hyderabad MDMA and OG ganja network - Telangana Today",
+      "topic": "Vape & accessoires",
+      "domain": "Telangana Today",
+      "published_at": "2026-12-31T09:38:44Z",
+      "first_seen": "2026-12-31T16:32:34Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb2U2czRtdGJzSW9pa052QlB3TXg3ZVg1eXZVOUpPcURqZUtybkhVOXEwRk5yT2YtVUdrcXRPa2FNeVBMTExxbTNmM2hONmtQcncxdmNMTTlOckY0elZBSTFoZlFjMElUOVpRc2NLV3E4Q0dsN0cxWnZwZ1lfZ1NHbmZ1WlBHZlZ4YjdOdUF4Z0lNNVJjaENPNQ?oc=5",
       "title": "VAPORESSO Named Most Innovative Brand by Vaping360 as Its Products Win Top Honors Across Industry Media - Financial Times",
@@ -23,6 +31,14 @@
       "domain": "Cannabis & Tech Today",
       "published_at": "2026-12-29T13:07:06Z",
       "first_seen": "2026-12-29T16:38:23Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNS1BQk90eXFkRFdLV3RQV2JDSHFBSW4xX3N1RzRDR3pBbDUzeEE5dmRpZkZXbUIyWkhhVU1JQ2ZEX3ltTklReGU5bjBLbFNSTUhodTJ1eGVZWnpPckJpLTUydlBuZFdGbnlxN1hEVVlMV01IYTJJREpMd2J1MGFyQWN6akdVeFZPQ1lKVEdGOEdJZFg3ZHNWb2VqUTVja2ZtM2dvNmw1UXpQbWVWOUtvWkRIU19oTHRQZl9GZWd5SUxxaXJ3azNmQncyTVRDdw?oc=5",
+      "title": "🏭 Multiple Manufacturing & Production Jobs in Albuquerque, NM - NewsBreak: Local News & Alerts",
+      "topic": "Packaging & chanvre",
+      "domain": "NewsBreak: Local News & Alerts",
+      "published_at": "2026-12-28T10:51:17Z",
+      "first_seen": "2026-12-31T16:32:34Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5xcUVKWEIwU1ZUaFlhcHNYT2Fib0hReXp1eWFjc245dUhBQUl6SnpUakpKcjNBWE80OTh2cEtXYw?oc=5",
@@ -951,22 +967,6 @@
       "domain": "Yahoo Finance Singapore",
       "published_at": "2026-11-20T21:00:00Z",
       "first_seen": "2026-11-24T09:34:32Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NYnhfZUhoeXFnZ3F4VDBocnlBWTExM2U4bDhLMms2aGlWUF92SGpCOHBNbi1CamN4enNyME54UjBTN0diZW0wWmNHN1pOVkJtM3JZb0t4dTU4TjBhUnFVdTAwNWlCdw?oc=5",
-      "title": "Republic Technologies Inc (7FM0.SG) Seasonal returns chart - Yahoo Finance Australia",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo Finance Australia",
-      "published_at": "2026-11-20T20:55:39Z",
-      "first_seen": "2026-11-24T09:34:32Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU0ctSjFXVVE5bW5CRjJIUnF6aUtHUU95WVVwUUNOVjA1QnNoaTJHOVZOWGZ4S3NEUmlPSVRXcmNTajY0Q3VoWTZDODRHNTEwcnNmUGhKdllXZVpSNVo2VDB2RlFLdm5sU0l2WTQtOE1iejFMNGtMdUhOczRtUURMTHRPdXBJV3p5OEFRYWxmM3lPS0Z3WEtMdGdiT01XOGdHZVJvN2V0VTk3Q21LT2w1VnFxY1d6alZJcGRqQXFvRTRGQk1BdHNOUUk1UmNpc0ZRR3BmRjF3eTdRUjFpZ1BRU1BnUnRNVHNwQzg1Qw?oc=5",
-      "title": "Special Report｜RLX Technology Consolidates European Distribution Business for First Time: Q3 2026 Revenue Rises Nearly 70%, Gross Margin Falls to 23.3% - 2Firsts",
-      "topic": "Fabricants & marques suivis",
-      "domain": "2Firsts",
-      "published_at": "2026-11-20T13:41:08Z",
-      "first_seen": "2026-11-21T09:08:09Z"
     }
   ]
 }
