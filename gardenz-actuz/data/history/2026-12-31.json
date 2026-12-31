@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-31T19:49:30.471959+00:00",
-  "lastSuccess": "2026-12-31T19:49:30.471959+00:00",
+  "attemptedAt": "2026-12-31T22:39:43.409720+00:00",
+  "lastSuccess": "2026-12-31T22:39:43.409720+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,100 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-31T19:49:30.471959+00:00"
+      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-31T19:49:30.471959+00:00"
+      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-31T19:49:30.471959+00:00"
+      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-12-31T19:49:30.471959+00:00"
+      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-31T19:49:30.471959+00:00"
+      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-31T19:49:30.471959+00:00"
+      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-31T19:49:30.471959+00:00"
+      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-31T19:49:30.471959+00:00"
+      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-31T19:49:30.471959+00:00"
+      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
     }
   ],
   "items": [
+    {
+      "id": "e4a3ab35a611b0adf496",
+      "title": "Feds And Marijuana Opponents Seek Delay In Rescheduling Lawsuit, With Arguments On Same Day As Medical Cannabis Companies’ Case Against DEA",
+      "url": "https://www.marijuanamoment.net/feds-and-marijuana-opponents-seek-delay-in-rescheduling-lawsuit-with-arguments-on-same-day-as-medical-cannabis-companies-case-against-dea/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2026-12-31T22:06:14+00:00",
+      "collectedAt": "2026-12-31T22:39:43.409720+00:00",
+      "excerpt": "The Justice Department wants two more weeks to prepare its defense of the Trump administration’s marijuana rescheduling move in court, and it has joined with the reform’s opponents in asking that their lawsuit be argued…",
+      "topics": [
+        "Santé & recherche",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-a6f5e12bd8e18999a2b1.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/marijuana-legislation-bill-leaf-gavel.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "7b204f2f32ec7ae6b06cab08c105b77e56509e2bdd777b5e77e65d9aede0660f",
+        "sourceTitle": "Feds And Marijuana Opponents Seek Delay In Rescheduling Lawsuit, With Arguments On Same Day As Medical Cannabis Companies’ Case Against DEA",
+        "sourceExcerpt": "The Justice Department wants two more weeks to prepare its defense of the Trump administration’s marijuana rescheduling move in court, and it has joined with the reform’s opponents in asking that their lawsuit be argued…",
+        "title": "Les autorités fédérales et les opposants à la marijuana demandent un report de la procédure judiciaire, avec des arguments le même jour que l’affaire des sociétés de cannabis médical contre la DEA",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2026-12-31T22:39:45.057747+00:00"
+      }
+    },
     {
       "id": "1da06818cd4d66574db7",
       "title": "South Carolina Will Reschedule Medical Marijuana Next Week And Move To Implement Decades-Old Patient Access Law, Health Officials Tell Marijuana Moment",
@@ -594,9 +628,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 14,
-    "eligible": 14,
+    "available": 15,
+    "eligible": 15,
     "status": "ok",
-    "updatedAt": "2026-12-31T19:49:33.171470+00:00"
+    "updatedAt": "2026-12-31T22:39:45.057747+00:00"
   }
 }
