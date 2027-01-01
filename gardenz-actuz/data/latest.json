@@ -1,75 +1,111 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2027-01-01T16:44:01.403691+00:00",
-  "lastSuccess": "2027-01-01T16:44:01.403691+00:00",
-  "status": "ok",
+  "attemptedAt": "2027-01-01T19:50:45.663345+00:00",
+  "lastSuccess": "2027-01-01T19:50:45.663345+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Newsweed",
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
+      "checkedAt": "2027-01-01T19:50:45.663345+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
-      "ok": true,
-      "count": 3,
-      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
+      "ok": false,
+      "count": 0,
+      "checkedAt": "2027-01-01T19:50:45.663345+00:00",
+      "error": "HTTP 415"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
+      "checkedAt": "2027-01-01T19:50:45.663345+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
+      "checkedAt": "2027-01-01T19:50:45.663345+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
+      "checkedAt": "2027-01-01T19:50:45.663345+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
+      "checkedAt": "2027-01-01T19:50:45.663345+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
+      "checkedAt": "2027-01-01T19:50:45.663345+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
+      "checkedAt": "2027-01-01T19:50:45.663345+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
+      "checkedAt": "2027-01-01T19:50:45.663345+00:00"
     }
   ],
   "items": [
+    {
+      "id": "23b5f1bc615377e7bb74",
+      "title": "Top GOP And Democratic Lawmakers In Indiana Team Up On Bill To Keep Hemp THC Products Legal In State As Federal Ban Takes Hold",
+      "url": "https://www.marijuanamoment.net/top-gop-and-democratic-lawmakers-in-indiana-team-up-on-bill-to-keep-hemp-thc-products-legal-in-state-as-federal-ban-takes-hold/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2027-01-01T19:28:25+00:00",
+      "collectedAt": "2027-01-01T19:50:45.663345+00:00",
+      "excerpt": "Top Republican and Democratic leaders in Indiana’s House of Representatives are teaming up on legislation to license and regulate hemp THC product sellers in the state, urging fellow lawmakers to move quickly in…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5508c2dc929386fbeead.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/06/hemp-4438794-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "32d37d5413e885b75903575f9d11acebc396b88c49d556c3b815baa44fe269f9",
+        "sourceTitle": "Top GOP And Democratic Lawmakers In Indiana Team Up On Bill To Keep Hemp THC Products Legal In State As Federal Ban Takes Hold",
+        "sourceExcerpt": "Top Republican and Democratic leaders in Indiana’s House of Representatives are teaming up on legislation to license and regulate hemp THC product sellers in the state, urging fellow lawmakers to move quickly in…",
+        "title": "Les principaux législateurs républicains et démocrates de l'Indiana font équipe avec Bill pour garder les produits à base de chanvre THC légaux dans l'État alors que l'interdiction fédérale s'impose",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2027-01-01T19:50:47.238487+00:00"
+      }
+    },
     {
       "id": "88af2df5796dd6bfaeff",
       "title": "Cannabis : l’Ohio a reversé 73,8 millions de dollars de taxe aux collectivités en 2026",
@@ -13090,75 +13126,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-03T10:53:43.276173+00:00"
       }
-    },
-    {
-      "id": "8abe7848757248152af5",
-      "title": "The Synthetic Cannabis Compound HHC Is Federally Legal Hemp, Court Rules, Overturning DEA Stance",
-      "url": "https://www.marijuanamoment.net/the-synthetic-cannabis-compound-hhc-is-federally-legal-hemp-federal-court-rules-overturning-dea-stance/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-12-02T17:35:41+00:00",
-      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
-      "excerpt": "A federal court has overturned a Drug Enforcement Administration (DEA) rule based on the agency’s stance that a cannabinoid produced synthetically from components of the cannabis plant is federally illegal and doesn’t…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-3deab65b940210eed367.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517248_1920-e1541068407515.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "53abca9f58f638d4cdf3a4376ccba61f45d8a7a9bbbc478386fcfef2fdf2cad5",
-        "sourceTitle": "The Synthetic Cannabis Compound HHC Is Federally Legal Hemp, Court Rules, Overturning DEA Stance",
-        "sourceExcerpt": "A federal court has overturned a Drug Enforcement Administration (DEA) rule based on the agency’s stance that a cannabinoid produced synthetically from components of the cannabis plant is federally illegal and doesn’t…",
-        "title": "Le HHC, composé de cannabis synthétique, est un chanvre légal au niveau fédéral, les règles de la Cour, renversant la position de la DEA",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
-      }
-    },
-    {
-      "id": "3f7b34640141a071aa75",
-      "title": "Don’t Forget The People Behind America’s $38 Billion Hemp Debate As A Federal Ban Looms (Op-Ed)",
-      "url": "https://www.marijuanamoment.net/dont-forget-the-people-behind-americas-38-billion-hemp-debate-as-a-federal-ban-looms-op-ed/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-12-02T17:05:19+00:00",
-      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
-      "excerpt": "“The question isn’t what happens to an industry. It’s what happens to the people who depend on it.” By Bill Morachnick, Charlotte’s Web A sweeping federal restriction on hemp is poised to dramatically change what…",
-      "topics": [
-        "Lois & société",
-        "Chanvre"
-      ],
-      "kind": "Opinion",
-      "image": "assets/live-c148b11cb6db0cdfdc17.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/hemp-plant-3661210_1920.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "d6a8be5c9f2cfb30c78ad96d529dd05ca6f1ad0586cbe9c537d45168c40ec224",
-        "sourceTitle": "Don’t Forget The People Behind America’s $38 Billion Hemp Debate As A Federal Ban Looms (Op-Ed)",
-        "sourceExcerpt": "“The question isn’t what happens to an industry. It’s what happens to the people who depend on it.” By Bill Morachnick, Charlotte’s Web A sweeping federal restriction on hemp is poised to dramatically change what…",
-        "title": "N'oubliez pas les gens derrière le débat sur le chanvre de 38 milliards de dollars en tant que projet d'interdiction fédérale (Tribune)",
-        "excerpt": "« La question n’est pas ce qui arrive à une industrie, mais ce qui arrive aux gens qui en dépendent. » […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13167,9 +13134,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 348,
-    "eligible": 348,
+    "available": 347,
+    "eligible": 347,
     "status": "ok",
-    "updatedAt": "2027-01-01T16:44:06.623134+00:00"
+    "updatedAt": "2027-01-01T19:50:47.238487+00:00"
   }
 }
