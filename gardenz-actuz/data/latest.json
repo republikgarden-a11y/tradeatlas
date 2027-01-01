@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2026-12-31T22:39:43.409720+00:00",
-  "lastSuccess": "2026-12-31T22:39:43.409720+00:00",
+  "attemptedAt": "2027-01-01T16:44:01.403691+00:00",
+  "lastSuccess": "2027-01-01T16:44:01.403691+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,277 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
+      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
+      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
+      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
-      "count": 5,
-      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
+      "count": 4,
+      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 3,
-      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
+      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
+      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
+      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
+      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2026-12-31T22:39:43.409720+00:00"
+      "checkedAt": "2027-01-01T16:44:01.403691+00:00"
     }
   ],
   "items": [
+    {
+      "id": "88af2df5796dd6bfaeff",
+      "title": "Cannabis : l’Ohio a reversé 73,8 millions de dollars de taxe aux collectivités en 2026",
+      "url": "https://lecannabiste.com/cannabis-lohio-a-reverse-738-millions-de-dollars-de-taxe-aux-collectivites-en-2026/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2027-01-01T15:35:00+00:00",
+      "collectedAt": "2027-01-01T16:44:01.403691+00:00",
+      "excerpt": "L'Ohio a redistribué 73,8 millions de dollars de taxe sur le cannabis récréatif à ses collectivités en 2026, mais la part promise à l'équité sociale a changé de destination.",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-8480a2e5eed96905fdf0.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2027/01/ohio-mairie-dollars.webp"
+    },
+    {
+      "id": "139bcfd7a7c6db7b39b6",
+      "title": "New York Should Prepare For Federal Marijuana And Hemp Policy Changes And Weigh Social Consumption Rules, Officials Say In Annual Report",
+      "url": "https://www.marijuanamoment.net/new-york-should-prepare-for-federal-marijuana-and-hemp-policy-changes-and-weigh-social-consumption-rules-officials-say-in-annual-report/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2027-01-01T15:26:21+00:00",
+      "collectedAt": "2027-01-01T16:44:01.403691+00:00",
+      "excerpt": "New York marijuana regulators are calling on the state to develop a strategy to respond to shifting federal cannabis and hemp policies and consider rules for on-site consumption businesses, in an annual review that also…",
+      "topics": [
+        "Lois & société",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-2bbbc27ef7ab43bf7c6d.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/03/Grow_Max-Jackson_0023.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "8d51c1ddc250f752a1e4b895ba22c536f0d71e863b7b963b97521454699048e3",
+        "sourceTitle": "New York Should Prepare For Federal Marijuana And Hemp Policy Changes And Weigh Social Consumption Rules, Officials Say In Annual Report",
+        "sourceExcerpt": "New York marijuana regulators are calling on the state to develop a strategy to respond to shifting federal cannabis and hemp policies and consider rules for on-site consumption businesses, in an annual review that also…",
+        "title": "New York devrait se préparer aux changements de politique fédéraux sur la marijuana et le chanvre et peser les règles de consommation sociale, selon des responsables dans un rapport annuel",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2027-01-01T16:44:06.623134+00:00"
+      }
+    },
+    {
+      "id": "c5047ada0eb52b5a44ed",
+      "title": "FDA Set to Rule on Psilocybin-Based Depression Drug in July 2027",
+      "url": "https://ganjapreneur.com/fda-set-to-rule-on-psilocybin-based-depression-drug-in-july-2027/",
+      "source": "Ganjapreneur",
+      "sourceFeed": "https://www.ganjapreneur.com/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2027-01-01T14:40:24+00:00",
+      "collectedAt": "2027-01-01T16:44:01.403691+00:00",
+      "excerpt": "The federal Food and Drug Administration (FDA) will decide in July 2027 whether to approve a new medication for treating depression made from psilocybin, the naturally occurring psychedelic in magic mushrooms, the…",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-598d0824fc30373c3502.jpg",
+      "credit": "Ganjapreneur · image de l’article",
+      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2025/06/dmt-study.jpeg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "87e656bfe259472f6aaf1da17fd50b04d9f4ed39a1dec8148e13104a519336e9",
+        "sourceTitle": "FDA Set to Rule on Psilocybin-Based Depression Drug in July 2027",
+        "sourceExcerpt": "The federal Food and Drug Administration (FDA) will decide in July 2027 whether to approve a new medication for treating depression made from psilocybin, the naturally occurring psychedelic in magic mushrooms, the…",
+        "title": "La FDA s'apprête à réglementer les médicaments contre la dépression à base de psilocybine en juillet 2027",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2027-01-01T16:44:06.623134+00:00"
+      }
+    },
+    {
+      "id": "355c72685aeb1589e506",
+      "title": "New Marijuana And Hemp Laws Take Effect In More Than A Dozen States With Start Of New Year—Impacting Patients, Consumers, Businesses And People With Convictions",
+      "url": "https://www.marijuanamoment.net/new-marijuana-and-hemp-laws-take-effect-in-more-than-a-dozen-states-with-start-of-new-year-impacting-patients-consumers-businesses-and-people-with-convictions/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2027-01-01T12:15:25+00:00",
+      "collectedAt": "2027-01-01T16:44:01.403691+00:00",
+      "excerpt": "Terminally ill patients in Washington State hospitals will be able to use medical marijuana, some Alaskans with past convictions can have their records shielded and California consumers can demand to see lab results…",
+      "topics": [
+        "Santé & recherche",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-3deab65b940210eed367.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517248_1920-e1541068407515.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "b601faeb2c318456a6a6a7af303206d3a34e9d84f44d196e95bcd9f31d0b617f",
+        "sourceTitle": "New Marijuana And Hemp Laws Take Effect In More Than A Dozen States With Start Of New Year—Impacting Patients, Consumers, Businesses And People With Convictions",
+        "sourceExcerpt": "Terminally ill patients in Washington State hospitals will be able to use medical marijuana, some Alaskans with past convictions can have their records shielded and California consumers can demand to see lab results…",
+        "title": "De nouvelles lois sur la marijuana et le chanvre entrent en vigueur dans plus d’une douzaine d’États avec le début de la nouvelle année – mettant en œuvre des patients, des consommateurs, des entreprises et des personnes condamnées",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2027-01-01T16:44:06.623134+00:00"
+      }
+    },
+    {
+      "id": "562459783089182798c2",
+      "title": "Épilepsie : le CBD double presque les chances de réduire les crises de moitié",
+      "url": "https://lecannabiste.com/epilepsie-le-cbd-double-presque-les-chances-de-reduire-les-crises-de-moitie/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2027-01-01T07:49:00+00:00",
+      "collectedAt": "2027-01-01T16:44:01.403691+00:00",
+      "excerpt": "Une méta-analyse de quatre essais et 714 patients chiffre l'effet du CBD purifié sur les crises du syndrome de Dravet et du syndrome de Lennox-Gastaut.",
+      "topics": [
+        "Santé & recherche",
+        "CBD & molécules"
+      ],
+      "kind": "Article",
+      "image": "assets/live-6bf267cb979224025e5c.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2027/01/cbd-epilepsie-featured.webp"
+    },
+    {
+      "id": "dcdb3e9bc5f3bcb7e9d8",
+      "title": "Year in Review: Europe emerges as hemp fiber leader as France aims to double acreage",
+      "url": "https://hemptoday.net/year-in-review-europe-emerges-as-hemp-fiber-leader-as-france-aims-to-double-acreage/",
+      "source": "HempToday",
+      "sourceFeed": "https://hemptoday.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2027-01-01T07:03:56+00:00",
+      "collectedAt": "2027-01-01T16:44:01.403691+00:00",
+      "excerpt": "Fifth and final installment in our countdown of the biggest hemp stories of 2026. Europe strengthened its position as a global leader in hemp fiber in 2026, with ambitious plans […]",
+      "topics": [
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-80881f31d9eceadbc040.jpg",
+      "credit": "HempToday · image de l’article",
+      "imageSource": "https://hemptoday.net/wp-content/uploads/2026/12/Big-Story-2026-01-150x150.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "5304abc0a26d21500c1da07d43e9d82e48e4e11eb686660d85065251ce0629cd",
+        "sourceTitle": "Year in Review: Europe emerges as hemp fiber leader as France aims to double acreage",
+        "sourceExcerpt": "Fifth and final installment in our countdown of the biggest hemp stories of 2026. Europe strengthened its position as a global leader in hemp fiber in 2026, with ambitious plans […]",
+        "title": "Bilan de l'année: l'Europe émerge en tant que leader de la fibre de chanvre alors que la France vise à doubler la superficie",
+        "excerpt": "Cinquième et dernier épisode de notre compte à rebours des plus grandes histoires de chanvre de 2026 […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2027-01-01T16:44:06.623134+00:00"
+      }
+    },
+    {
+      "id": "86ff1704e55b2a608b80",
+      "title": "Was sich 2027 ändert: Fristen, Verfahren und offene Entscheidungen",
+      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/cannabis-2027-fristen-verfahren-offene-entscheidungen/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2027-01-01T07:00:00+00:00",
+      "collectedAt": "2027-01-01T16:44:01.403691+00:00",
+      "excerpt": "Beim Blick auf das kommende Jahr wird schnell alles in einen Topf geworfen: Gesetze, die schon beschlossen sind, Entwürfe, die noch nirgends stehen, und Forderungen aus Verbandspapieren. Für die Praxis ist der…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-f6ac361fe460d219f609.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-hanffeld-im-morgenlicht-unter-hellem-win-featured-84498.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "ec8855d8c0d439647ce1a4a6a53946f1ec52d13ac4518d8415b0a11b4e300d0f",
+        "sourceTitle": "Was sich 2027 ändert: Fristen, Verfahren und offene Entscheidungen",
+        "sourceExcerpt": "Beim Blick auf das kommende Jahr wird schnell alles in einen Topf geworfen: Gesetze, die schon beschlossen sind, Entwürfe, die noch nirgends stehen, und Forderungen aus Verbandspapieren. Für die Praxis ist der…",
+        "title": "Ce qui changera en 2027 : délais, procédures et décisions encore ouvertes",
+        "excerpt": "En regardant l'année à venir, tout est rapidement regroupé dans un seul tas : des lois déjà adoptées, des projets encore non présentés, et des demandes issues de documents des associations […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2027-01-01T16:44:06.623134+00:00"
+      }
+    },
     {
       "id": "e4a3ab35a611b0adf496",
       "title": "Feds And Marijuana Opponents Seek Delay In Rescheduling Lawsuit, With Arguments On Same Day As Medical Cannabis Companies’ Case Against DEA",
@@ -12948,456 +13159,6 @@
         "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
         "translatedAt": "2026-12-02T19:08:21.957791+00:00"
       }
-    },
-    {
-      "id": "8511ac50d864b12ff534",
-      "title": "St. Louis, Missouri, Uses Cannabis Tax Revenue to Fund Cold-Weather Shelters",
-      "url": "https://ganjapreneur.com/st-louis-missouri-uses-cannabis-tax-revenue-to-fund-cold-weather-shelters/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-12-02T16:22:10+00:00",
-      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
-      "excerpt": "St. Louis Mayor Cara Spencer on Tuesday signed a bill to put the city’s local adult-use cannabis tax revenue toward services and programs that support people living on the streets during severe weather conditions. The…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "",
-      "credit": "",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "b68340f9b3f56b92d057f2a3dec77e34f9b51b06b0723388d92319d6e0c87ba9",
-        "sourceTitle": "St. Louis, Missouri, Uses Cannabis Tax Revenue to Fund Cold-Weather Shelters",
-        "sourceExcerpt": "St. Louis Mayor Cara Spencer on Tuesday signed a bill to put the city’s local adult-use cannabis tax revenue toward services and programs that support people living on the streets during severe weather conditions. The…",
-        "title": "St. Louis, Missouri, utilise les recettes fiscales du cannabis pour financer des abris par temps froid",
-        "excerpt": "La mairesse de St. Louis, Cara Spencer, a signé mardi un projet de loi visant à affecter les recettes fiscales locales de la ville pour la consommation de cannabis par les adultes à des services et des programmes qui soutiennent les personnes vivant dans la rue dans des conditions météorologiques extrêmes […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
-      }
-    },
-    {
-      "id": "1e9e22bb0df52466abf0",
-      "title": "Ayr Wellness Reaches Agreement to Acquire Edibles Maker Wana Brands",
-      "url": "https://ganjapreneur.com/ayr-wellness-reaches-agreement-to-acquire-edibles-maker-wana-brands/",
-      "source": "Ganjapreneur",
-      "sourceFeed": "https://www.ganjapreneur.com/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-12-02T16:21:54+00:00",
-      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
-      "excerpt": "The multi-state cannabis operator (MSO) Ayr Wellness has announced an agreement to acquire Wana Brands, one of North America’s largest and most recognized cannabis edibles manufacturers. The purchase price for Wana has…",
-      "topics": [
-        "Autres actualités"
-      ],
-      "kind": "Article",
-      "image": "assets/live-dba32f3f3820822c5e43.jpg",
-      "credit": "Ganjapreneur · image de l’article",
-      "imageSource": "https://ganjapreneur.com/wp-content/uploads/2024/10/washington-hiring.jpeg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "0bac217cf250f4c8a6b0973d49c3c5094c1d58eaab46d197ede1f8637bf93102",
-        "sourceTitle": "Ayr Wellness Reaches Agreement to Acquire Edibles Maker Wana Brands",
-        "sourceExcerpt": "The multi-state cannabis operator (MSO) Ayr Wellness has announced an agreement to acquire Wana Brands, one of North America’s largest and most recognized cannabis edibles manufacturers. The purchase price for Wana has…",
-        "title": "Ayr Wellness conclut un accord pour acquérir le fabricant de produits comestibles Wana Brands",
-        "excerpt": "L’exploitant de cannabis multi-états (MSO) Ayr Wellness a annoncé une entente pour acquérir Wana Brands, l’un des fabricants de produits comestibles de cannabis les plus importants et les plus reconnus en Amérique du Nord […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
-      }
-    },
-    {
-      "id": "272dbae3d80fe3f2825a",
-      "title": "Germany’s Cannabis Imports Keep Breaking Records. Are They About to Break the Market?",
-      "url": "https://businessofcannabis.com/germanys-cannabis-imports-keep-breaking-records-are-they-about-to-break-the-market/",
-      "source": "Business of Cannabis",
-      "sourceFeed": "https://businessofcannabis.com/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-12-02T16:18:31+00:00",
-      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
-      "excerpt": "Germany’s official medical cannabis import figures have finally been published by the Federal Institute for Drugs and Medical Devices (BfArM), three months behind schedule. While these newly published statistics show…",
-      "topics": [
-        "Santé & recherche",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-de71b109cffcab557aa3.webp",
-      "credit": "Business of Cannabis · image de l’article",
-      "imageSource": "https://wp.businessofcannabis.com/wp-content/uploads/2026/12/daniel-lerman-GBkssTODNT0-unsplash-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "c691ed1c2e136f76e47a631f533ee2315050f69f045221aa2b6f727f5e15591c",
-        "sourceTitle": "Germany’s Cannabis Imports Keep Breaking Records. Are They About to Break the Market?",
-        "sourceExcerpt": "Germany’s official medical cannabis import figures have finally been published by the Federal Institute for Drugs and Medical Devices (BfArM), three months behind schedule. While these newly published statistics show…",
-        "title": "Les importations de cannabis en Allemagne battent des records. Sont-elles sur le point de casser le marché?",
-        "excerpt": "Les chiffres officiels des importations de cannabis médical en Allemagne ont finalement été publiés par l’Institut fédéral des médicaments et des dispositifs médicaux (BfArM), avec trois mois de retard […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T19:08:21.957791+00:00"
-      }
-    },
-    {
-      "id": "41112d5677e8353ff407",
-      "title": "Cannabis et vieillissement cérébral : une étude portant sur près de 24 000 adultes révèle des résultats inattendus",
-      "url": "https://www.newsweed.fr/cannabis-et-vieillissement-cerebral-une-etude-portant-sur-pres-de-24-000-adultes-revele-des-resultats-inattendus/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-12-02T15:30:20+00:00",
-      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
-      "excerpt": "La relation entre la consommation de cannabis et le vieillissement cérébral serait-elle plus complexe qu’on ne le pensait auparavant ? Une étude de neuroimagerie à grande échelle a montré que les adultes d’âge mûr et…",
-      "topics": [
-        "Autres actualités"
-      ],
-      "kind": "Article",
-      "image": "assets/live-763931df5c0fd359aea8.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/cannabis-vieillissement-cerebral.jpg"
-    },
-    {
-      "id": "2d91976a018e5c32eaaf",
-      "title": "Douleur aiguë : une dose de cannabis réduit de moitié le besoin de morphine",
-      "url": "https://lecannabiste.com/douleur-aigue-une-dose-de-cannabis-reduit-de-moitie-le-besoin-de-morphine/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-12-02T14:44:00+00:00",
-      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
-      "excerpt": "Un essai clinique israélien sur 69 patients montre qu'une dose unique de THC, CBD et terpènes réduit de 47,6 % la morphine nécessaire en douleur aiguë, à douleur égale.",
-      "topics": [
-        "Santé & recherche",
-        "CBD & molécules"
-      ],
-      "kind": "Article",
-      "image": "assets/live-b19deeb68a0608e76df6.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/cannabis-morphine-hopital.webp"
-    },
-    {
-      "id": "819d0d628a8f8984ed2d",
-      "title": "Bipartisan Pennsylvania Lawmakers Announce New Marijuana Bills For 2027",
-      "url": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-new-marijuana-bills-for-2027/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-12-02T14:21:05+00:00",
-      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
-      "excerpt": "Bipartisan lawmakers in the Pennsylvania House and Senate have begun circulating memos seeking support for forthcoming marijuana legislation they intend to file for the 2027 session—including bills to legalize cannabis…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-fe0c81f79fbe10176871.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/Wild-Creek-Visit_Max-Jackson_ILCE-7RM3_0014.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "fcf28722dd50afbbd0582dab8c41ed2595978554b3735dfcceee3a79fecf5a60",
-        "sourceTitle": "Bipartisan Pennsylvania Lawmakers Announce New Marijuana Bills For 2027",
-        "sourceExcerpt": "Bipartisan lawmakers in the Pennsylvania House and Senate have begun circulating memos seeking support for forthcoming marijuana legislation they intend to file for the 2027 session—including bills to legalize cannabis…",
-        "title": "Les législateurs bipartites de Pennsylvanie annoncent de nouvelles factures de marijuana pour 2027",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
-      }
-    },
-    {
-      "id": "7eea291958f0d1eebb72",
-      "title": "Zwei Wörter, die das KCanG nie erreicht haben: die Akten zum Stecklingsstreit",
-      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/kcang-stecklinge-akten-bmel-jki-begriffsbestimmung/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-12-02T14:00:00+00:00",
-      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
-      "excerpt": "Freigegebene Ministeriumsakten zeigen: Für die umstrittene Abgrenzung von Stecklingen lag ein ausformulierter Vorschlag vor. Er umfasst zwei Wörter und steht bis heute nicht im Gesetz. Der Beitrag Zwei Wörter, die das…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-1ae214d0c511c61b4122.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-junger-cannabis-steckling-in-einem-klein-featured-84523.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "dc3b24c50a94bbd3f49cb2f6183faf97aa524be1480289f4edb837186d18469a",
-        "sourceTitle": "Zwei Wörter, die das KCanG nie erreicht haben: die Akten zum Stecklingsstreit",
-        "sourceExcerpt": "Freigegebene Ministeriumsakten zeigen: Für die umstrittene Abgrenzung von Stecklingen lag ein ausformulierter Vorschlag vor. Er umfasst zwei Wörter und steht bis heute nicht im Gesetz. Der Beitrag Zwei Wörter, die das…",
-        "title": "Deux mots que le KCanG n'a jamais atteints : les dossiers sur le conflit des plants",
-        "excerpt": "Des documents ministériels dévoilés montrent qu'un projet de formule existait pour la délimitation controversée des plants. Il comporte deux mots et n'est toujours pas inscrit dans la loi […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
-      }
-    },
-    {
-      "id": "ef5801f2e77a76cedb4d",
-      "title": "Is the randomised controlled trial the wrong yardstick for medical cannabis?",
-      "url": "https://cannabishealthnews.co.uk/2026/12/02/is-the-randomised-controlled-trial-the-wrong-yardstick-for-medical-cannabis/",
-      "source": "Cannabis Health",
-      "sourceFeed": "https://cannabishealthnews.co.uk/feed/",
-      "language": "en",
-      "region": "Europe",
-      "publishedAt": "2026-12-02T13:54:33+00:00",
-      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
-      "excerpt": "Leading cannabis researchers clashed at the Cannabis Health Symposium over the value of clinical trials, real-world evidence and what constitutes sufficient evidence to prescribe medical cannabis.",
-      "topics": [
-        "Santé & recherche"
-      ],
-      "kind": "Article",
-      "image": "assets/live-9c0623b362296e076180.webp",
-      "credit": "Cannabis Health · image de l’article",
-      "imageSource": "https://cannabishealthnews.co.uk/wp-content/uploads/2026/11/london-hero-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "df16da10c2062f1d23801003662fd99c23bbb22c2217d7b6f2c51d75e54b7d41",
-        "sourceTitle": "Is the randomised controlled trial the wrong yardstick for medical cannabis?",
-        "sourceExcerpt": "Leading cannabis researchers clashed at the Cannabis Health Symposium over the value of clinical trials, real-world evidence and what constitutes sufficient evidence to prescribe medical cannabis.",
-        "title": "L’essai contrôlé randomisé est-il le mauvais critère pour le cannabis médical?",
-        "excerpt": "Les principaux chercheurs sur le cannabis se sont affrontés au Cannabis Health Symposium sur la valeur des essais cliniques, des preuves du monde réel et de ce qui constitue des preuves suffisantes pour prescrire du cannabis médical.",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
-      }
-    },
-    {
-      "id": "81b1777f0e3f7433c20c",
-      "title": "Ayr Wellness va acquérir la marque d’edibles Wana Brands",
-      "url": "https://www.newsweed.fr/ayr-wellness-acqusition-wana-brands/",
-      "source": "Newsweed",
-      "sourceFeed": "https://www.newsweed.fr/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-12-02T13:40:02+00:00",
-      "collectedAt": "2026-12-02T19:08:16.557712+00:00",
-      "excerpt": "Cinq ans après avoir fait l’objet d’un investissement de près de 300 millions de dollars de la part du géant canadien du cannabis Canopy Growth, Wana Brands s’apprête à changer de mains une nouvelle fois. L’opérateur…",
-      "topics": [
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-22f53fcb302d74b24c86.jpg",
-      "credit": "Newsweed · image de l’article",
-      "imageSource": "https://www.newsweed.fr/wp-content/uploads/2026/12/acquistion-ayr-welness-wana-brands.jpg"
-    },
-    {
-      "id": "3053af5f48e1b11979a6",
-      "title": "Federal Hemp THC Product Ban Won’t Change What’s Legal In Colorado, State Officials Say",
-      "url": "https://www.marijuanamoment.net/federal-hemp-thc-product-ban-wont-change-whats-legal-in-colorado-state-officials-says/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-12-02T13:06:48+00:00",
-      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
-      "excerpt": "Colorado officials are seeking to clarify that the currently scheduled federal recriminalization of hemp THC products that’s set to take effect next week won’t have any impact on what is legal to produce, sell, purchase…",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules",
-        "Chanvre"
-      ],
-      "kind": "Article",
-      "image": "assets/live-35096b3062ea7362c1d1.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2023/07/20230725_192054-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "2f4d40e283423a8b28b509d837ddb922e3126db774f9dfedb13824a76472a659",
-        "sourceTitle": "Federal Hemp THC Product Ban Won’t Change What’s Legal In Colorado, State Officials Say",
-        "sourceExcerpt": "Colorado officials are seeking to clarify that the currently scheduled federal recriminalization of hemp THC products that’s set to take effect next week won’t have any impact on what is legal to produce, sell, purchase…",
-        "title": "L'interdiction fédérale des produits à base de chanvre THC ne changera pas ce qui est légal dans le Colorado, selon des responsables de l'État",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
-      }
-    },
-    {
-      "id": "365d3008ad858ed9d194",
-      "title": "North Carolina Governor Supports Legalizing Marijuana Sales Through Government-Run Stores",
-      "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-12-02T12:28:54+00:00",
-      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
-      "excerpt": "“This idea of an ABC system of sales really has appeal, because we shouldn’t be marketing the products aggressively to promote more sales.” By Clayton Henkel, NC Newsline The North Carolina Advisory Council on Cannabis…",
-      "topics": [
-        "Lois & société",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-402c91116619d8ee6365.jpg",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/cannabis-marijuana-hand-leaf-scaled.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "41b63f052ce2879af4998fcc18c2beacd613a5ff195c8148db6e371a5e4b8bf7",
-        "sourceTitle": "North Carolina Governor Supports Legalizing Marijuana Sales Through Government-Run Stores",
-        "sourceExcerpt": "“This idea of an ABC system of sales really has appeal, because we shouldn’t be marketing the products aggressively to promote more sales.” By Clayton Henkel, NC Newsline The North Carolina Advisory Council on Cannabis…",
-        "title": "Le gouverneur de la Caroline du Nord soutient la légalisation des ventes de marijuana dans les magasins gérés par le gouvernement",
-        "excerpt": "« Cette idée d’un système de vente ABC a vraiment de l’attrait, car nous ne devrions pas commercialiser les produits de manière agressive pour promouvoir plus de ventes. » […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
-      }
-    },
-    {
-      "id": "c7baeb67076fe482486f",
-      "title": "Feds defend Medicare hemp CBD program in court (Newsletter: December 2, 2026)",
-      "url": "https://www.marijuanamoment.net/feds-defend-medicare-hemp-cbd-program-in-court-newsletter-december-2-2026/",
-      "source": "Marijuana Moment",
-      "sourceFeed": "https://www.marijuanamoment.net/feed/",
-      "language": "en",
-      "region": "Monde",
-      "publishedAt": "2026-12-02T11:12:42+00:00",
-      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
-      "excerpt": "Marijuana company petitions for hospital protections; Schumer’s cannabis record; Hemp farmers urge Congress to delay ban; DEA rescheduling op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
-      "topics": [
-        "Lois & société",
-        "Santé & recherche",
-        "CBD & molécules",
-        "Chanvre",
-        "Économie"
-      ],
-      "kind": "Article",
-      "image": "assets/live-b0e0a5ebaed405d4583e.webp",
-      "credit": "Marijuana Moment · image de l’article",
-      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-32-scaled.webp",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "en",
-        "sourceHash": "c663c2a3dc8d460b96ea1ff2e506292ef65078422bbc0d8c2a19252835cbaee0",
-        "sourceTitle": "Feds defend Medicare hemp CBD program in court (Newsletter: December 2, 2026)",
-        "sourceExcerpt": "Marijuana company petitions for hospital protections; Schumer’s cannabis record; Hemp farmers urge Congress to delay ban; DEA rescheduling op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
-        "title": "Les fédéraux défendent le programme Medicare chanvre CBD devant les tribunaux (Newsletter: 2 décembre 2026)",
-        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "OPUS-MT · Helsinki-NLP",
-        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
-        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
-        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
-      }
-    },
-    {
-      "id": "aab975201fac4c605788",
-      "title": "Franziska Katterbach im Interview: „Ein Gesetz wird nicht dadurch europarechtsfest, dass man den Gesundheitsschutz in seine Begründung schreibt“",
-      "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/franziska-katterbach-interview-medcang-novelle-europarecht-versandverbot/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-12-02T10:50:43+00:00",
-      "collectedAt": "2026-12-02T14:21:37.230634+00:00",
-      "excerpt": "Die Novelle des Medizinal-Cannabisgesetzes liegt seit Dezember 2025 im Gesundheitsausschuss. Sie soll die Erstverschreibung von Cannabisblüten an einen persönlichen Arztkontakt binden und den Versand verbieten. Wir…",
-      "topics": [
-        "Lois & société"
-      ],
-      "kind": "Article",
-      "image": "assets/live-1e137a83a258a1f2746f.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/hm-franziska-katterbach-portraet-featured-83973.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "30b0fd6ab49e4a77a269537935237acfca50446fa977b3dbf2d0749d76f46b84",
-        "sourceTitle": "Franziska Katterbach im Interview: „Ein Gesetz wird nicht dadurch europarechtsfest, dass man den Gesundheitsschutz in seine Begründung schreibt“",
-        "sourceExcerpt": "Die Novelle des Medizinal-Cannabisgesetzes liegt seit Dezember 2025 im Gesundheitsausschuss. Sie soll die Erstverschreibung von Cannabisblüten an einen persönlichen Arztkontakt binden und den Versand verbieten. Wir…",
-        "title": "Franziska Katterbach en interview : « Une loi n'est pas rendue conforme au droit européen simplement parce qu'on inscrit la protection de la santé dans sa justification », « La réforme du règlement médical du cannabis se trouve depuis décembre 2025 au sein du comité de santé. Elle vise à lier la première prescription de fleurs de cannabis à un contact direct avec un médecin et à interdire leur envoi.",
-        "excerpt": "La réforme du règlement médical du cannabis se trouve depuis décembre 2025 au sein du comité de santé. Elle vise à lier la première prescription de fleurs de cannabis à un contact direct avec un médecin et à interdire leur envoi […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-12-02T14:21:42.229244+00:00"
-      }
-    },
-    {
-      "id": "33bc88049b2395d71e89",
-      "title": "Dopage : le CBN et le CBG ne seront plus interdits chez les sportifs en 2027",
-      "url": "https://lecannabiste.com/dopage-le-cbn-et-le-cbg-ne-seront-plus-interdits-chez-les-sportifs-en-2027/",
-      "source": "Le Cannabiste",
-      "sourceFeed": "https://lecannabiste.com/feed/",
-      "language": "fr",
-      "region": "France",
-      "publishedAt": "2026-12-02T07:39:00+00:00",
-      "collectedAt": "2026-12-02T10:45:34.201265+00:00",
-      "excerpt": "L'Agence mondiale antidopage sort le CBN et le CBG de sa liste des substances interdites au 1er janvier 2027, tandis que le THC reste banni en compétition.",
-      "topics": [
-        "Lois & société",
-        "CBD & molécules"
-      ],
-      "kind": "Article",
-      "image": "assets/live-347a611a3a520d9b5378.webp",
-      "credit": "Le Cannabiste · image de l’article",
-      "imageSource": "https://lecannabiste.com/wp-content/uploads/2026/12/antidopage-liste.webp"
-    },
-    {
-      "id": "2c38daedbbcd3077caaa",
-      "title": "Der Cannabis-Bus nach Ulm: Warum Münchner für legales Cannabis einen ganzen Tag einplanen",
-      "url": "https://www.hanf-magazin.com/politik/deutschland/der-cannabis-bus-nach-ulm-warum-muenchner-fuer-legales-cannabis-einen-ganzen-tag-einplanen/",
-      "source": "Hanf Magazin",
-      "sourceFeed": "https://www.hanf-magazin.com/feed/",
-      "language": "de",
-      "region": "Europe",
-      "publishedAt": "2026-12-02T07:01:48+00:00",
-      "collectedAt": "2026-12-02T10:45:34.201265+00:00",
-      "excerpt": "Treffpunkt ist der Drogeriemarkt am Pasinger Bahnhof, kurz vor elf. Der Bus steht auf der anderen Straßenseite, meistens einer mit der Aufschrift eines oberbayerischen Reiseunternehmens. Dann geht es gut zwei Stunden…",
-      "topics": [
-        "Lois & société",
-        "Chanvre",
-        "Culture"
-      ],
-      "kind": "Article",
-      "image": "assets/live-9e811f27e7071169c046.jpg",
-      "credit": "Hanf Magazin · image de l’article",
-      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/11/cantura-cannabis-bus-muenchen-ulm-mitfahrende.jpg",
-      "translation": {
-        "targetLanguage": "fr",
-        "sourceLanguage": "de",
-        "sourceHash": "b0e9406cdbcddc55145742cac3b48adc9a0ae74c7dc99bae76afc0791b43ef6a",
-        "sourceTitle": "Der Cannabis-Bus nach Ulm: Warum Münchner für legales Cannabis einen ganzen Tag einplanen",
-        "sourceExcerpt": "Treffpunkt ist der Drogeriemarkt am Pasinger Bahnhof, kurz vor elf. Der Bus steht auf der anderen Straßenseite, meistens einer mit der Aufschrift eines oberbayerischen Reiseunternehmens. Dann geht es gut zwei Stunden…",
-        "title": "Le bus du cannabis jusqu'à Ulm : pourquoi les Münichens prévoient un jour entier pour le cannabis légal",
-        "excerpt": "Le point de rencontre est le marché des drogueries près de la gare de Pasing, à 11 heures. Le bus se trouve de l'autre côté de la rue, souvent avec une affiche d'une entreprise de tourisme bavaroise […]",
-        "excerptPolicy": "complete-sentences-v1",
-        "engine": "Qwen3 · traduction contextuelle locale",
-        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
-        "translatedAt": "2026-12-02T10:45:39.197069+00:00"
-      }
     }
   ],
   "windowHours": 24,
@@ -13406,9 +13167,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 354,
-    "eligible": 354,
+    "available": 348,
+    "eligible": 348,
     "status": "ok",
-    "updatedAt": "2026-12-31T22:39:45.057747+00:00"
+    "updatedAt": "2027-01-01T16:44:06.623134+00:00"
   }
 }
