@@ -1,13 +1,29 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2026-12-31T16:32:34Z",
-  "last_success": "2026-12-31T16:32:34Z",
+  "checked_at": "2027-01-01T16:49:25Z",
+  "last_success": "2027-01-01T16:49:25Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 2,
+  "new_items": 3,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0dMRlJtRFpDbThHaGRkV292dlQ4bHFPdEE0WmlWVWZwZ0ZkTTBob183NTFSQnNZb19FNjVPQzVacURudnVmaG9rVmxhbmZkRUk3eGZaejJ5Y1g3LWVGLTV5RHh2QndQeGtybXBBSER5M3ZJZUVGRXhoNUxmT0xPMl9QUmtOM2VfX0Y1T3Bxb3EyOVU2MHlqYmNBRzM0WVFCaldyeW5CU3Z3RFZnNkN3R0FTMA?oc=5",
+      "title": "How Cannabis Brands Can Weigh Cost, Compliance, Shelf Appeal, and Waste in Every Package - Cannabis & Tech Today",
+      "topic": "Packaging & chanvre",
+      "domain": "Cannabis & Tech Today",
+      "published_at": "2027-01-01T13:07:12Z",
+      "first_seen": "2027-01-01T16:49:25Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FSTJlam5sTm5FNURUbHVvVkVCaHB6eDAzaENrTGluN194eWs5dDVZdHowc183aktBNlFaR2VLTk1keFB4TkRrNHprTFJIclA2eVRSYld2Qk9ld0wxVlM1dXVMVQ?oc=5",
+      "title": "ITC Limited (ITCTY) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Yahoo! Finance Canada",
+      "published_at": "2027-01-01T13:00:39Z",
+      "first_seen": "2027-01-01T16:49:25Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzdNS2ZTc253WTFVRmtVQzlyRkdlWjhMMFhMNnMtTlNDZm12MWZ5eG5Ed3BZSEVnX3d6dV9mV2FUWVl4Ny12eFd1R2tzN1pMZl9iUjl3alUwNmRyZG1KMVZBaUZoMG5nMnNuMERCczJYdzRRY2w1WXRSellZclF1VFl0YjZuNFB3MENOajFnc1I5Mmc?oc=5",
       "title": "Task Force arrests four in Hyderabad MDMA and OG ganja network - Telangana Today",
@@ -15,6 +31,14 @@
       "domain": "Telangana Today",
       "published_at": "2026-12-31T09:38:44Z",
       "first_seen": "2026-12-31T16:32:34Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc241b3ItOFV5VUZGMjhVN0pLbHJCcHB2WkJSQldHZHZPdnctakphbDRQU09WMU1fWVh1RFI3UFNheWxaZEcwbUlZdFhxcHNLSzlJWmh3UXhQRXFMV25SdU5ISTNrN1RxWlpCbkhLU09SSHpKb0trZnBOQUdMbFNtZWxtMVg5WlY5S2NmWURvZVMzZW1LUXc?oc=5",
+      "title": "VAPORESSO Named Most Innovative Brand by Vaping360 as Its Products Win Top Honors Across Industry Media - Financial Times",
+      "topic": "Fabricants & marques suivis",
+      "domain": "Financial Times",
+      "published_at": "2026-12-30T12:30:00Z",
+      "first_seen": "2027-01-01T16:49:25Z"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb2U2czRtdGJzSW9pa052QlB3TXg3ZVg1eXZVOUpPcURqZUtybkhVOXEwRk5yT2YtVUdrcXRPa2FNeVBMTExxbTNmM2hONmtQcncxdmNMTTlOckY0elZBSTFoZlFjMElUOVpRc2NLV3E4Q0dsN0cxWnZwZ1lfZ1NHbmZ1WlBHZlZ4YjdOdUF4Z0lNNVJjaENPNQ?oc=5",
@@ -943,30 +967,6 @@
       "domain": "openPR.com",
       "published_at": "2026-11-23T07:01:44Z",
       "first_seen": "2026-11-23T09:44:25Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd1J2NFBnVlE4RmhFQ25UelRRbGxfejA2QzNqX1JEeWlxcVdsT2F0MHdKa2pfVDlpak1FVVl2aFFjNVRSSElrd3NwdGhybWpzQmxYNFhhcF9CM3k3dWpyd2kxek9JOHRMMVQyTmNReE12U1JLanRoZWRkMHcwMldCRUs0anJuLXlBbGtzOEdKOTdfZ1BsVkpSaXByNmowQTJDU1hYY3V1YjI2SnU5Q0xuekZJYXRVZW5XZ1hrbUJtc1A?oc=5",
-      "title": "Former vape seller issues survival warning - MSN",
-      "topic": "Vape & accessoires",
-      "domain": "MSN",
-      "published_at": "2026-11-23T04:23:31Z",
-      "first_seen": "2026-11-24T09:34:32Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkdHNm1PYjYwSDNOUmdHLTBjNVdJUFNwa1ktb2tBVVRIb2QydlRaMXVzdVdxVEpEak8yYS1XQ3BOSUx1bnAyVHFMWDR4WkRkR2d0TUxQUVZheEx5ck4yOGl1V09QcW5tdkdWbWNNZ1BaWGNQQUdSOXl0LXQ2bXVHam9KQ01kQlZkTW0w?oc=5",
-      "title": "Former vape seller issues survival warning - TheStreet",
-      "topic": "Vape & accessoires",
-      "domain": "TheStreet",
-      "published_at": "2026-11-23T02:11:03Z",
-      "first_seen": "2026-11-23T09:44:25Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BMG5Oc1o5RXh4VDlWd0JLWVFBTzZTUnhQb2FQZmhUUHZoU25GeGk1aEpSNk9leU5TZS1Rb3Ita21oaEVuOU01SnRrRmtiWndiUmV4b2F1Tjh6T2cwM0psVU9WSHdNY1M4VFE?oc=5",
-      "title": "Republic Technologies Inc. (DOCKF) Analyst insights, Price targets and Recommendations - Yahoo Finance - Yahoo Finance Singapore",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Yahoo Finance Singapore",
-      "published_at": "2026-11-20T21:00:00Z",
-      "first_seen": "2026-11-24T09:34:32Z"
     }
   ]
 }
