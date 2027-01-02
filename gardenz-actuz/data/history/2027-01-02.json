@@ -1,0 +1,265 @@
+{
+  "version": 3,
+  "mode": "public-rss",
+  "attemptedAt": "2027-01-02T15:22:22.375924+00:00",
+  "lastSuccess": "2027-01-02T15:22:22.375924+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "name": "Newsweed",
+      "url": "https://www.newsweed.fr/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+    },
+    {
+      "name": "Le Cannabiste",
+      "url": "https://lecannabiste.com/feed/",
+      "ok": true,
+      "count": 4,
+      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+    },
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 8,
+      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+    },
+    {
+      "name": "Ganjapreneur",
+      "url": "https://www.ganjapreneur.com/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+    },
+    {
+      "name": "Hanf Magazin",
+      "url": "https://www.hanf-magazin.com/feed/",
+      "ok": true,
+      "count": 2,
+      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+    },
+    {
+      "name": "HempToday",
+      "url": "https://hemptoday.net/feed/",
+      "ok": true,
+      "count": 1,
+      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+    },
+    {
+      "name": "Cannabis Health",
+      "url": "https://cannabishealthnews.co.uk/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 0,
+      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "f80c8bacb22b957025b6",
+      "title": "DEA Ignores Marijuana Rescheduling In Roundup Of 2026 Accomplishments And Look Ahead To 2027, As Agency Head Is Set To Decide On Broader Reform",
+      "url": "https://www.marijuanamoment.net/dea-ignores-marijuana-rescheduling-in-roundup-of-2026-accomplishments-and-look-ahead-to-2027-as-agency-head-is-set-to-decide-on-broader-reform/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2027-01-02T15:20:54+00:00",
+      "collectedAt": "2027-01-02T15:22:22.375924+00:00",
+      "excerpt": "As the head of the Drug Enforcement Administration (DEA) prepares to decide whether to move non-medical marijuana out of Schedule I, the agency is touting its 2026 accomplishments in a year-end roundup that doesn’t…",
+      "topics": [
+        "Santé & recherche"
+      ],
+      "kind": "Article",
+      "image": "assets/live-530cadc537f6f459a3b7.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/09/drug-enforcement-administration-dea-logo.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "f8c3bf295b639535567701ff80c48536b7266d8f77efaf1cca35f12793c4aaee",
+        "sourceTitle": "DEA Ignores Marijuana Rescheduling In Roundup Of 2026 Accomplishments And Look Ahead To 2027, As Agency Head Is Set To Decide On Broader Reform",
+        "sourceExcerpt": "As the head of the Drug Enforcement Administration (DEA) prepares to decide whether to move non-medical marijuana out of Schedule I, the agency is touting its 2026 accomplishments in a year-end roundup that doesn’t…",
+        "title": "La DEA ignore le report de la marijuana en 2026 et regarde vers 2027, alors que le chef de l'agence est sur le point de décider d'une réforme plus large",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2027-01-02T15:22:25.661295+00:00"
+      }
+    },
+    {
+      "id": "9074679d230c2ed68354",
+      "title": "États-Unis : l’interdiction du chanvre fait fermer une grande marque de CBD",
+      "url": "https://lecannabiste.com/etats-unis-linterdiction-du-chanvre-fait-fermer-une-grande-marque-de-cbd/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2027-01-02T10:14:00+00:00",
+      "collectedAt": "2027-01-02T15:22:22.375924+00:00",
+      "excerpt": "Une des marques de CBD les plus vendues aux États-Unis disparaît : Village Farms ferme Balanced Health Botanicals après l'interdiction fédérale du chanvre du 11 décembre 2026.",
+      "topics": [
+        "Lois & société",
+        "Santé & recherche",
+        "CBD & molécules",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-8fa10ba61dfca0732542.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2027/01/cbd-fermeture-etats-unis-featured.webp"
+    },
+    {
+      "id": "5e8c7bbae49bc9e36f7b",
+      "title": "Vom Steckling zur Mutterpflanze: wie eine Sorte über Jahre erhalten bleibt",
+      "url": "https://www.hanf-magazin.com/growing/indoor-growing/mutterpflanze-steckling-sorte-erhalten/",
+      "source": "Hanf Magazin",
+      "sourceFeed": "https://www.hanf-magazin.com/feed/",
+      "language": "de",
+      "region": "Europe",
+      "publishedAt": "2027-01-02T07:00:00+00:00",
+      "collectedAt": "2027-01-02T15:22:22.375924+00:00",
+      "excerpt": "Ein Samen ist ein Versprechen, keine Garantie. Selbst aus feminisierten Samen derselben Packung wachsen Pflanzen, die sich in Wuchs, Geruch, Blütezeit und Ertrag unterscheiden. Wer eine davon besonders gelungen findet…",
+      "topics": [
+        "Autres actualités"
+      ],
+      "kind": "Article",
+      "image": "assets/live-e821b424d173a355f492.jpg",
+      "credit": "Hanf Magazin · image de l’article",
+      "imageSource": "https://www.hanf-magazin.com/wp-content/uploads/2026/12/hm-kraeftige-cannabis-mutterpflanze-im-veget-featured-85327.jpg",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "de",
+        "sourceHash": "9b921812e51f0691d3de27a4e22af3ab6cb28f6fecb017d0868887f415dddb2e",
+        "sourceTitle": "Vom Steckling zur Mutterpflanze: wie eine Sorte über Jahre erhalten bleibt",
+        "sourceExcerpt": "Ein Samen ist ein Versprechen, keine Garantie. Selbst aus feminisierten Samen derselben Packung wachsen Pflanzen, die sich in Wuchs, Geruch, Blütezeit und Ertrag unterscheiden. Wer eine davon besonders gelungen findet…",
+        "title": "De la graine à la plante mère : comment une variété est conservée pendant des années",
+        "excerpt": "Une graine est une promesse, pas une garantie. Même à partir de graines féminisées de la même boîte, des plantes poussent qui se distinguent par leur croissance, leur odeur, leur période de floraison et leur rendement […]",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "Qwen3 · traduction contextuelle locale",
+        "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "modelRevision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "translatedAt": "2027-01-02T15:22:25.661295+00:00"
+      }
+    },
+    {
+      "id": "23b5f1bc615377e7bb74",
+      "title": "Top GOP And Democratic Lawmakers In Indiana Team Up On Bill To Keep Hemp THC Products Legal In State As Federal Ban Takes Hold",
+      "url": "https://www.marijuanamoment.net/top-gop-and-democratic-lawmakers-in-indiana-team-up-on-bill-to-keep-hemp-thc-products-legal-in-state-as-federal-ban-takes-hold/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2027-01-01T19:28:25+00:00",
+      "collectedAt": "2027-01-01T19:50:45.663345+00:00",
+      "excerpt": "Top Republican and Democratic leaders in Indiana’s House of Representatives are teaming up on legislation to license and regulate hemp THC product sellers in the state, urging fellow lawmakers to move quickly in…",
+      "topics": [
+        "Lois & société",
+        "CBD & molécules",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-5508c2dc929386fbeead.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2025/06/hemp-4438794-scaled.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "32d37d5413e885b75903575f9d11acebc396b88c49d556c3b815baa44fe269f9",
+        "sourceTitle": "Top GOP And Democratic Lawmakers In Indiana Team Up On Bill To Keep Hemp THC Products Legal In State As Federal Ban Takes Hold",
+        "sourceExcerpt": "Top Republican and Democratic leaders in Indiana’s House of Representatives are teaming up on legislation to license and regulate hemp THC product sellers in the state, urging fellow lawmakers to move quickly in…",
+        "title": "Les principaux législateurs républicains et démocrates de l'Indiana font équipe avec Bill pour garder les produits à base de chanvre THC légaux dans l'État alors que l'interdiction fédérale s'impose",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2027-01-01T19:50:47.238487+00:00"
+      }
+    },
+    {
+      "id": "88af2df5796dd6bfaeff",
+      "title": "Cannabis : l’Ohio a reversé 73,8 millions de dollars de taxe aux collectivités en 2026",
+      "url": "https://lecannabiste.com/cannabis-lohio-a-reverse-738-millions-de-dollars-de-taxe-aux-collectivites-en-2026/",
+      "source": "Le Cannabiste",
+      "sourceFeed": "https://lecannabiste.com/feed/",
+      "language": "fr",
+      "region": "France",
+      "publishedAt": "2027-01-01T15:35:00+00:00",
+      "collectedAt": "2027-01-01T16:44:01.403691+00:00",
+      "excerpt": "L'Ohio a redistribué 73,8 millions de dollars de taxe sur le cannabis récréatif à ses collectivités en 2026, mais la part promise à l'équité sociale a changé de destination.",
+      "topics": [
+        "Lois & société",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-8480a2e5eed96905fdf0.webp",
+      "credit": "Le Cannabiste · image de l’article",
+      "imageSource": "https://lecannabiste.com/wp-content/uploads/2027/01/ohio-mairie-dollars.webp"
+    },
+    {
+      "id": "139bcfd7a7c6db7b39b6",
+      "title": "New York Should Prepare For Federal Marijuana And Hemp Policy Changes And Weigh Social Consumption Rules, Officials Say In Annual Report",
+      "url": "https://www.marijuanamoment.net/new-york-should-prepare-for-federal-marijuana-and-hemp-policy-changes-and-weigh-social-consumption-rules-officials-say-in-annual-report/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2027-01-01T15:26:21+00:00",
+      "collectedAt": "2027-01-01T16:44:01.403691+00:00",
+      "excerpt": "New York marijuana regulators are calling on the state to develop a strategy to respond to shifting federal cannabis and hemp policies and consider rules for on-site consumption businesses, in an annual review that also…",
+      "topics": [
+        "Lois & société",
+        "Chanvre",
+        "Économie"
+      ],
+      "kind": "Article",
+      "image": "assets/live-2bbbc27ef7ab43bf7c6d.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/03/Grow_Max-Jackson_0023.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "8d51c1ddc250f752a1e4b895ba22c536f0d71e863b7b963b97521454699048e3",
+        "sourceTitle": "New York Should Prepare For Federal Marijuana And Hemp Policy Changes And Weigh Social Consumption Rules, Officials Say In Annual Report",
+        "sourceExcerpt": "New York marijuana regulators are calling on the state to develop a strategy to respond to shifting federal cannabis and hemp policies and consider rules for on-site consumption businesses, in an annual review that also…",
+        "title": "New York devrait se préparer aux changements de politique fédéraux sur la marijuana et le chanvre et peser les règles de consommation sociale, selon des responsables dans un rapport annuel",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2027-01-01T16:44:06.623134+00:00"
+      }
+    }
+  ],
+  "windowHours": 24,
+  "schedule": "09h17, 13h17 et 18h17 · Paris",
+  "notice": "Revue de presse automatique. Titres et courts extraits dans la langue des sources ; articles à lire chez leurs éditeurs. Les rubriques sont un classement automatique, pas une validation des informations.",
+  "date": "2027-01-02",
+  "translationStatus": {
+    "engine": "Traduction neuronale locale",
+    "targetLanguage": "fr",
+    "available": 4,
+    "eligible": 4,
+    "status": "ok",
+    "updatedAt": "2027-01-02T15:22:25.661295+00:00"
+  }
+}
