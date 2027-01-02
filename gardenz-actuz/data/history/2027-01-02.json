@@ -1,8 +1,8 @@
 {
   "version": 3,
   "mode": "public-rss",
-  "attemptedAt": "2027-01-02T15:22:22.375924+00:00",
-  "lastSuccess": "2027-01-02T15:22:22.375924+00:00",
+  "attemptedAt": "2027-01-02T18:21:58.277896+00:00",
+  "lastSuccess": "2027-01-02T18:21:58.277896+00:00",
   "status": "ok",
   "sources": [
     {
@@ -10,66 +10,100 @@
       "url": "https://www.newsweed.fr/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+      "checkedAt": "2027-01-02T18:21:58.277896+00:00"
     },
     {
       "name": "Le Cannabiste",
       "url": "https://lecannabiste.com/feed/",
       "ok": true,
       "count": 4,
-      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+      "checkedAt": "2027-01-02T18:21:58.277896+00:00"
     },
     {
       "name": "Marijuana Moment",
       "url": "https://www.marijuanamoment.net/feed/",
       "ok": true,
-      "count": 8,
-      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+      "count": 7,
+      "checkedAt": "2027-01-02T18:21:58.277896+00:00"
     },
     {
       "name": "Ganjapreneur",
       "url": "https://www.ganjapreneur.com/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+      "checkedAt": "2027-01-02T18:21:58.277896+00:00"
     },
     {
       "name": "Hanf Magazin",
       "url": "https://www.hanf-magazin.com/feed/",
       "ok": true,
       "count": 2,
-      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+      "checkedAt": "2027-01-02T18:21:58.277896+00:00"
     },
     {
       "name": "Business of Cannabis",
       "url": "https://businessofcannabis.com/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+      "checkedAt": "2027-01-02T18:21:58.277896+00:00"
     },
     {
       "name": "HempToday",
       "url": "https://hemptoday.net/feed/",
       "ok": true,
       "count": 1,
-      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+      "checkedAt": "2027-01-02T18:21:58.277896+00:00"
     },
     {
       "name": "Cannabis Health",
       "url": "https://cannabishealthnews.co.uk/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+      "checkedAt": "2027-01-02T18:21:58.277896+00:00"
     },
     {
       "name": "NORML",
       "url": "https://norml.org/feed/",
       "ok": true,
       "count": 0,
-      "checkedAt": "2027-01-02T15:22:22.375924+00:00"
+      "checkedAt": "2027-01-02T18:21:58.277896+00:00"
     }
   ],
   "items": [
+    {
+      "id": "c707245f7b8ec2ec49ec",
+      "title": "Wisconsin’s New Senate President Hopes To Quickly Pass A Comprehensive Marijuana Bill Instead Of Focusing On Narrow Hemp Legislation First",
+      "url": "https://www.marijuanamoment.net/wisconsins-new-senate-president-hopes-to-quickly-pass-a-comprehensive-marijuana-bill-instead-of-focusing-on-narrow-hemp-legislation-first/",
+      "source": "Marijuana Moment",
+      "sourceFeed": "https://www.marijuanamoment.net/feed/",
+      "language": "en",
+      "region": "Monde",
+      "publishedAt": "2027-01-02T17:46:12+00:00",
+      "collectedAt": "2027-01-02T18:21:58.277896+00:00",
+      "excerpt": "The incoming president of Wisconsin’s Senate tells Marijuana Moment that he hopes to quickly pass a comprehensive cannabis bill instead of handling hemp separately, as the chamber’s next majority leader is separately…",
+      "topics": [
+        "Lois & société",
+        "Chanvre"
+      ],
+      "kind": "Article",
+      "image": "assets/live-fe0c81f79fbe10176871.webp",
+      "credit": "Marijuana Moment · image de l’article",
+      "imageSource": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/Wild-Creek-Visit_Max-Jackson_ILCE-7RM3_0014.webp",
+      "translation": {
+        "targetLanguage": "fr",
+        "sourceLanguage": "en",
+        "sourceHash": "9a3164266e6ae7e8c2d2ebdd46012f2c27e9b5480410843020a37ce26e5d274b",
+        "sourceTitle": "Wisconsin’s New Senate President Hopes To Quickly Pass A Comprehensive Marijuana Bill Instead Of Focusing On Narrow Hemp Legislation First",
+        "sourceExcerpt": "The incoming president of Wisconsin’s Senate tells Marijuana Moment that he hopes to quickly pass a comprehensive cannabis bill instead of handling hemp separately, as the chamber’s next majority leader is separately…",
+        "title": "Le nouveau président du Sénat du Wisconsin espère adopter rapidement un projet de loi complet sur la marijuana au lieu de se concentrer sur une législation étroite sur le chanvre",
+        "excerpt": "Extrait source coupé en cours de phrase. Lis la suite avec « Lire en français ».",
+        "excerptPolicy": "complete-sentences-v1",
+        "engine": "OPUS-MT · Helsinki-NLP",
+        "model": "Helsinki-NLP/opus-mt-tc-big-en-fr",
+        "modelRevision": "6e062862ced6f5622a589ab2aadc2a1d4978db78",
+        "translatedAt": "2027-01-02T18:21:59.875241+00:00"
+      }
+    },
     {
       "id": "f80c8bacb22b957025b6",
       "title": "DEA Ignores Marijuana Rescheduling In Roundup Of 2026 Accomplishments And Look Ahead To 2027, As Agency Head Is Set To Decide On Broader Reform",
@@ -257,9 +291,9 @@
   "translationStatus": {
     "engine": "Traduction neuronale locale",
     "targetLanguage": "fr",
-    "available": 4,
-    "eligible": 4,
+    "available": 5,
+    "eligible": 5,
     "status": "ok",
-    "updatedAt": "2027-01-02T15:22:25.661295+00:00"
+    "updatedAt": "2027-01-02T18:21:59.875241+00:00"
   }
 }
