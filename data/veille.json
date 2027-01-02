@@ -1,13 +1,29 @@
 {
   "schema": 1,
   "status": "ok",
-  "checked_at": "2027-01-01T16:49:25Z",
-  "last_success": "2027-01-01T16:49:25Z",
+  "checked_at": "2027-01-02T15:32:17Z",
+  "last_success": "2027-01-02T15:32:17Z",
   "topics_checked": 4,
   "successful_topics": 4,
-  "new_items": 3,
+  "new_items": 2,
   "errors": [],
   "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxON3BiYS1yRV8wRHlNU20zSzN0dXJ1T3NETThzQWg4dnZBWmE0SXRYUExYcTJwek1VYXl2T3hDTHNTX2lCcFRubzRPV2hOTUx0QjdySEwxQ1Z1SXUzVlY5ejA3QW5VVVA5bVhyZXlzbmxBQjJrenlQZGczWHpPOVRDOGlRUGpPWmQyVWFNNlNmN0dGV2EydGpfTTBhZUdCbXFYYXNHUjA2MlcxY1daUHJMbUc5NkNjellEbV9zUTN4b0lMZUtKUnVIdVhGdG9qRnNSdTZSYzRwTFRMV1V5X05DdU9FTlVSaXR0Ylp0TURMT3JoVk9Wd0tHRUJKd2lXUXpCakFKdmN5TmM?oc=5",
+      "title": "Banksy, anonymous no more, carries on with his cheeky street art - Lee News Central",
+      "topic": "Vape & accessoires",
+      "domain": "Lee News Central",
+      "published_at": "2027-01-01T20:30:00Z",
+      "first_seen": "2027-01-02T15:32:17Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hWFVvRkZMeS1Oakp2R0dia1REeUtDTjBhdkVVd0ZJc0ozNWdudGF0S0xubmlJU3RxZl9JQnFPNXZXVXZXUklTdkZ2bzBsdi16dTdxUXlnM3hCTzlWMUF6S1NyM1dNWEw3OHZnWTFnZzlrcV84akE?oc=5",
+      "title": "Super Tobacco Hut opens on Walton Drive in Texarkana with cigars, vapes and coffee - Texarkana Today",
+      "topic": "Vape & accessoires",
+      "domain": "Texarkana Today",
+      "published_at": "2027-01-01T17:41:27Z",
+      "first_seen": "2027-01-02T15:32:17Z"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0dMRlJtRFpDbThHaGRkV292dlQ4bHFPdEE0WmlWVWZwZ0ZkTTBob183NTFSQnNZb19FNjVPQzVacURudnVmaG9rVmxhbmZkRUk3eGZaejJ5Y1g3LWVGLTV5RHh2QndQeGtybXBBSER5M3ZJZUVGRXhoNUxmT0xPMl9QUmtOM2VfX0Y1T3Bxb3EyOVU2MHlqYmNBRzM0WVFCaldyeW5CU3Z3RFZnNkN3R0FTMA?oc=5",
       "title": "How Cannabis Brands Can Weigh Cost, Compliance, Shelf Appeal, and Waste in Every Package - Cannabis & Tech Today",
@@ -951,22 +967,6 @@
       "domain": "Cigar Coop",
       "published_at": "2026-11-23T14:38:35Z",
       "first_seen": "2026-11-24T09:34:32Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVcwai1OVDVEaXExdkx3QVJtY3ZMV1F4Ui1iLTdyQy1OQ04wZFlaS21qY2dYbGtrcjZZSkJqcTlFSWdmZTBFQXRhaU41blBHbC1wRWtKbF9XWG5CTHFzcGh6NzNZNkdlVHUxRlVnWXRTcmlKYU1CSW5UNFJnbDdPNHBmOVV3ZUFHSnVSME93RVhJLXAwS2hoUzRnN0g5ay1yQlgyMmx5X3lVTjN2RUNNU180NDVJUnJSUkNTVGpmZTAzU19Ra2Nr?oc=5",
-      "title": "Cold, snowy start to Thanksgiving week. What you can expect - Times Herald",
-      "topic": "Fabricants & marques suivis",
-      "domain": "Times Herald",
-      "published_at": "2026-11-23T14:30:00Z",
-      "first_seen": "2026-11-24T09:34:32Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLUZ6YnZjbUJ2RTNxWjJSWERfRnJVSVE5bTNlRG5MNW9HWlB4a3JJc3BSLXNBbGNCQTJOYmh1ZG05WTdLVVUxWFB1bVJzWnRDcEJQcWdJbWE4Tzc4aEpTUlFVcjhsZW5XeXpBdjZMX1BYMk1ydlh3TTdOSWZOeV9ZWGFjXzVCSHh6MHFsbXZCLUlCc2p2UFdpcWdLY2Q?oc=5",
-      "title": "Rolling Papers Market to Reach US$ 2.5 Billion at 4.9% CAGR as - openPR.com",
-      "topic": "Papier & cônes",
-      "domain": "openPR.com",
-      "published_at": "2026-11-23T07:01:44Z",
-      "first_seen": "2026-11-23T09:44:25Z"
     }
   ]
 }
